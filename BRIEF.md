@@ -38,6 +38,7 @@ Inside a group, do not stop for small questions: choose, and note it.
 - `play.js`: plays a clip on any rigged animal in Three.js. `maps/`: which library bone is which bone in a model.
 - `view.html`: preview page. `make_clip.py`: turns an animation from a `.glb` into a clip, and makes pictures and films of a clip (run it without anything after it for help).
 - `pose.py` and `moves/`: movements made by hand. You say where the body, head and feet are, `pose.py` works out the joints and keeps the feet on the ground. `python3 pose.py moves/group1.py lion walk`.
+- `make_film.py` and `film.html`: the film of a group. `python3 make_film.py 1 OUT.mp4`.
 - `make_sound.py`: cuts a sound and brings it to -19 LUFS. `sounds/eat/`: eating sounds that animals share.
 - `check.py`: finds faults and counts. `python3 check.py --credits` also writes `CREDITS.md`.
 - `test_models/`: fox, dog, horse, eagle, snake (CC0), elephant (CC BY 4.0). `starter/mesh2motion/`: free fox, horse, bird and snake movements. `lib/three`: Three.js, MIT.

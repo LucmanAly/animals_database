@@ -46,7 +46,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Arctic fox, run: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Arctic fox, eat: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Arctic fox, sleep: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
-- Arctic fox, special: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
+- Arctic fox, special: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Arctic fox, call: gadzooks (red fox), CC0, https://freesound.org/s/397655
 - Arctic fox, eat: jmcv, CC0, https://freesound.org/s/382007
 - Arctic fox, move: HighPeakEmma, CC0, https://freesound.org/s/670680

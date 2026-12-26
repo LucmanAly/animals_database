@@ -464,10 +464,10 @@
     "special": {
      "status": "draft",
      "file": "animals/fox/special.json",
-     "seconds": 4.125,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 4,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true,
      "what": "play bow"
     }

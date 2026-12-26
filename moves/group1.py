@@ -157,4 +157,12 @@ def _(t):  # nibbles berries: quick small bites at the ground, then looks up and
     q = reach(SOLVE['fox'], p, 'mouth_tip', 'head', .03 + .025 * nib, {'neck': .8, 'head': .2}); p['neck'] = [a * d + b * up for a, b in zip(q['neck'], [0, 0, 0])]; p['head'] = [a * d + b * up for a, b in zip(q['head'], [-.05, .3 * W(t, 5, 1, .5), .1 * W(t, 5, 1)])]
     p['jaw'] = [.02 + .30 * nib, 0, 0]; p['ear_l'] = [0, .25 * max(0, W(t, 5, 4)), 0]; p['tail'] = [-.35, .15 * W(t, 5, 2), 0]; p['tail_tip'] = [.2, .3 * W(t, 5, 2, .2), 0]; return p
 
+@make('fox', 'special', 'fox', 4, False, what='play bow')
+def _(t):  # elbows down, hips up, tail wagging, two small bounces, then up again
+    a = curve([(0, 0), (.45, 1), (3.1, 1), (3.7, 0), (4, 0)])(t); b = curve([(0, 0), (1.1, 0), (1.3, 1), (1.5, 0), (1.9, 0), (2.1, 1), (2.3, 0), (4, 0)])(t); w = sin(t * 15) * a
+    p = {n: dict(at=[(.03 if n[-1] == 'l' else -.03) * a, 0, .36 * a if n[0] == 'f' else -.03 * a], shank=-.95 * a if n[0] == 'f' else 0) for n in FEET}
+    p['move'] = [0, -.05 - .04 * a + .04 * b, -.08 * a]; p['body'] = [.36 * a - .05 * b, .05 * w, .04 * w]; p['chest'] = [.08 * a - .05 * b, -.04 * w, -.04 * w]
+    p['neck'] = [-.50 * a - .10 * b, 0, 0]; p['head'] = [.05 * a, .15 * sin(3 * t) * a, .22 * sin(2.2 * t) * a]; p['jaw'] = [.22 * a, 0, 0]
+    p['tail'] = [-.25 + .55 * a, .45 * w, 0]; p['tail_tip'] = [.15, .5 * sin(t * 15 - 1) * a, 0]; return p
+
 SOLVE = {m: Rig(m, m + '_rig') for m in ('fox', 'horse', 'elephant')}
