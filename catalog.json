@@ -522,7 +522,7 @@
    "food": "grass",
    "motions": {
     "idle": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/idle.json",
      "seconds": 5.55,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -531,7 +531,7 @@
      "public_ok": true
     },
     "walk": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/walk.json",
      "seconds": 1.56,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -540,7 +540,7 @@
      "public_ok": true
     },
     "run": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/run.json",
      "seconds": 0.86,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -549,7 +549,7 @@
      "public_ok": true
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/eat.json",
      "seconds": 4.7,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -558,7 +558,7 @@
      "public_ok": true
     },
     "sleep": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/sleep.json",
      "seconds": 4.5,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -567,7 +567,7 @@
      "public_ok": true
     },
     "special": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/special.json",
      "seconds": 3.2,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -579,7 +579,7 @@
    },
    "sounds": {
     "call": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/call.mp3",
      "seconds": 3.004,
      "by": "OpenAI Sound",
@@ -590,7 +590,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/baby.mp3",
      "seconds": 1.541,
      "by": "OpenAI Sound",
@@ -601,7 +601,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/eat.mp3",
      "seconds": 3.239,
      "by": "OpenAI Sound",
@@ -612,7 +612,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/cow/move.mp3",
      "seconds": 3.944,
      "by": "OpenAI Sound",
@@ -629,7 +629,7 @@
    "habitat": "farm",
    "model": "test_models/cow.glb",
    "model_credit": {
-    "status": "draft",
+    "status": "ready",
     "file": "test_models/cow.glb",
     "map": "maps/cow.json",
     "by": "Grab3D, AI-assisted mesh, aligned and rigged here",
@@ -649,7 +649,7 @@
    "food": "hay",
    "motions": {
     "idle": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/idle.json",
      "seconds": 5.55,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -658,7 +658,7 @@
      "public_ok": true
     },
     "walk": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/walk.json",
      "seconds": 1.1,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -667,7 +667,7 @@
      "public_ok": true
     },
     "run": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/run.json",
      "seconds": 0.66,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -676,7 +676,7 @@
      "public_ok": true
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/eat.json",
      "seconds": 4.7,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -685,7 +685,7 @@
      "public_ok": true
     },
     "sleep": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/sleep.json",
      "seconds": 4.5,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -694,7 +694,7 @@
      "public_ok": true
     },
     "special": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/special.json",
      "seconds": 2.7,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -706,7 +706,7 @@
    },
    "sounds": {
     "call": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/call.mp3",
      "seconds": 1.411,
      "by": "Wikimedia Commons",
@@ -717,7 +717,7 @@
      "source": "Pitch-shifted and levelled from earlier call. Adult and young variants use the same recording."
     },
     "baby": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/baby.mp3",
      "seconds": 1.123,
      "by": "Wikimedia Commons",
@@ -728,7 +728,7 @@
      "source": "Pitch-shifted and levelled from earlier call. Adult and young variants use the same recording."
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/eat.mp3",
      "seconds": 2.769,
      "by": "OpenAI Sound",
@@ -739,7 +739,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/sheep/move.mp3",
      "seconds": 2.638,
      "by": "OpenAI Sound",
@@ -756,7 +756,7 @@
    "habitat": "farm",
    "model": "test_models/sheep.glb",
    "model_credit": {
-    "status": "draft",
+    "status": "ready",
     "file": "test_models/sheep.glb",
     "map": "maps/sheep.json",
     "by": "Grab3D, AI-assisted mesh, aligned and rigged here",
@@ -765,7 +765,7 @@
     "public_ok": true
    },
    "voice": {
-    "status": "draft",
+    "status": "ready",
     "file": "animals/sheep/voice.mp3",
     "seconds": 8.438,
     "by": "OpenAI Sound",
@@ -783,7 +783,7 @@
    "food": "leaves",
    "motions": {
     "idle": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/idle.json",
      "seconds": 5.55,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -792,7 +792,7 @@
      "public_ok": true
     },
     "walk": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/walk.json",
      "seconds": 1.01,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -801,7 +801,7 @@
      "public_ok": true
     },
     "run": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/run.json",
      "seconds": 0.61,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -810,7 +810,7 @@
      "public_ok": true
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/eat.json",
      "seconds": 4.7,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -819,7 +819,7 @@
      "public_ok": true
     },
     "sleep": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/sleep.json",
      "seconds": 4.5,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -828,7 +828,7 @@
      "public_ok": true
     },
     "special": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/special.json",
      "seconds": 1.45,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -840,7 +840,7 @@
    },
    "sounds": {
     "call": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/call.mp3",
      "seconds": 1.75,
      "by": "Technopeasant",
@@ -851,7 +851,7 @@
      "source": "Pitch-shifted and levelled from earlier call. Adult and young variants use the same recording."
     },
     "baby": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/baby.mp3",
      "seconds": 1.28,
      "by": "Technopeasant",
@@ -862,7 +862,7 @@
      "source": "Pitch-shifted and levelled from earlier call. Adult and young variants use the same recording."
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/eat.mp3",
      "seconds": 2.847,
      "by": "OpenAI Sound",
@@ -873,7 +873,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/goat/move.mp3",
      "seconds": 3.5,
      "by": "OpenAI Sound",
@@ -890,7 +890,7 @@
    "habitat": "farm",
    "model": "test_models/goat.glb",
    "model_credit": {
-    "status": "draft",
+    "status": "ready",
     "file": "test_models/goat.glb",
     "map": "maps/goat.json",
     "by": "Grab3D, AI-assisted mesh, aligned and rigged here",
@@ -899,7 +899,7 @@
     "public_ok": true
    },
    "voice": {
-    "status": "draft",
+    "status": "ready",
     "file": "animals/goat/voice.mp3",
     "seconds": 8.438,
     "by": "OpenAI Sound",
@@ -917,7 +917,7 @@
    "food": "grass",
    "motions": {
     "idle": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/idle.json",
      "seconds": 5.55,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -926,7 +926,7 @@
      "public_ok": true
     },
     "walk": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/walk.json",
      "seconds": 1.22,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -935,7 +935,7 @@
      "public_ok": true
     },
     "run": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/run.json",
      "seconds": 0.7,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -944,7 +944,7 @@
      "public_ok": true
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/eat.json",
      "seconds": 4.7,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -953,7 +953,7 @@
      "public_ok": true
     },
     "sleep": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/sleep.json",
      "seconds": 4.5,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -962,7 +962,7 @@
      "public_ok": true
     },
     "special": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/special.json",
      "seconds": 2.55,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -974,7 +974,7 @@
    },
    "sounds": {
     "call": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/call.mp3",
      "seconds": 2.9,
      "by": "OpenAI Sound",
@@ -985,7 +985,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/baby.mp3",
      "seconds": 3.187,
      "by": "OpenAI Sound",
@@ -996,7 +996,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/eat.mp3",
      "seconds": 3.318,
      "by": "OpenAI Sound",
@@ -1007,7 +1007,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/zebra/move.mp3",
      "seconds": 3.579,
      "by": "OpenAI Sound",
@@ -1024,7 +1024,7 @@
    "habitat": "savanna",
    "model": "test_models/zebra.glb",
    "model_credit": {
-    "status": "draft",
+    "status": "ready",
     "file": "test_models/zebra.glb",
     "map": "maps/zebra.json",
     "by": "Grab3D, AI-assisted mesh, aligned and rigged here",
@@ -1033,7 +1033,7 @@
     "public_ok": true
    },
    "voice": {
-    "status": "draft",
+    "status": "ready",
     "file": "animals/zebra/voice.mp3",
     "seconds": 8.438,
     "by": "OpenAI Sound",
@@ -1051,7 +1051,7 @@
    "food": "fish",
    "motions": {
     "idle": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/idle.json",
      "seconds": 5.55,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -1060,7 +1060,7 @@
      "public_ok": true
     },
     "walk": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/walk.json",
      "seconds": 1.65,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -1069,7 +1069,7 @@
      "public_ok": true
     },
     "run": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/run.json",
      "seconds": 0.88,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -1078,7 +1078,7 @@
      "public_ok": true
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/eat.json",
      "seconds": 4.7,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -1087,7 +1087,7 @@
      "public_ok": true
     },
     "sleep": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/sleep.json",
      "seconds": 4.5,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -1096,7 +1096,7 @@
      "public_ok": true
     },
     "special": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/special.json",
      "seconds": 3.7,
      "source": "Hand-authored in moves/group2.py using pose.py",
@@ -1108,7 +1108,7 @@
    },
    "sounds": {
     "call": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/call.mp3",
      "seconds": 3.239,
      "by": "OpenAI Sound",
@@ -1119,7 +1119,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/baby.mp3",
      "seconds": 1.802,
      "by": "OpenAI Sound",
@@ -1130,7 +1130,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/eat.mp3",
      "seconds": 1.802,
      "by": "OpenAI Sound",
@@ -1141,7 +1141,7 @@
      "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "draft",
+     "status": "ready",
      "file": "animals/bear/move.mp3",
      "seconds": 3.37,
      "by": "OpenAI Sound",
@@ -1158,7 +1158,7 @@
    "habitat": "ice",
    "model": "test_models/bear.glb",
    "model_credit": {
-    "status": "draft",
+    "status": "ready",
     "file": "test_models/bear.glb",
     "map": "maps/bear.json",
     "by": "Grab3D, AI-assisted mesh, aligned and rigged here",
@@ -1167,7 +1167,7 @@
     "public_ok": true
    },
    "voice": {
-    "status": "draft",
+    "status": "ready",
     "file": "animals/bear/voice.mp3",
     "seconds": 8.438,
     "by": "OpenAI Sound",
