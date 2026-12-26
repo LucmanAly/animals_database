@@ -101,7 +101,8 @@
    "look_at": [
     "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
    ],
-   "habitat": "savanna"
+   "habitat": "savanna",
+   "model": "test_models/lion.glb"
   },
   {
    "id": "tiger",
@@ -203,7 +204,8 @@
    "look_at": [
     "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
    ],
-   "habitat": "jungle"
+   "habitat": "jungle",
+   "model": "test_models/tiger.glb"
   },
   {
    "id": "elephant",
@@ -316,28 +318,28 @@
     "idle": {
      "status": "draft",
      "file": "animals/horse/idle.json",
-     "seconds": 2.6333,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 7,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true
     },
     "walk": {
      "status": "draft",
      "file": "animals/horse/walk.json",
-     "seconds": 0.9333,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 1.25,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true
     },
     "run": {
      "status": "draft",
      "file": "animals/horse/run.json",
-     "seconds": 0.4333,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 0.6,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true
     },
     "eat": {
@@ -347,8 +349,7 @@
      "source": "made for this database with pose.py (moves/group1.py)",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true,
-     "note": "the model has a short neck: the lips reach long grass, not the soil"
+     "public_ok": true
     },
     "sleep": {
      "status": "draft",
@@ -362,10 +363,10 @@
     "special": {
      "status": "draft",
      "file": "animals/horse/special.json",
-     "seconds": 2.9,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 4,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true,
      "what": "rears up on its back legs"
     }
@@ -408,7 +409,8 @@
    "look_at": [
     "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
    ],
-   "habitat": "farm"
+   "habitat": "farm",
+   "model": "test_models/horse.glb"
   },
   {
    "id": "fox",
@@ -419,28 +421,28 @@
     "idle": {
      "status": "draft",
      "file": "animals/fox/idle.json",
-     "seconds": 1.625,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 6,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true
     },
     "walk": {
      "status": "draft",
      "file": "animals/fox/walk.json",
-     "seconds": 0.9167,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 0.95,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true
     },
     "run": {
      "status": "draft",
      "file": "animals/fox/run.json",
-     "seconds": 0.5417,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 0.48,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true
     },
     "eat": {
@@ -455,10 +457,10 @@
     "sleep": {
      "status": "draft",
      "file": "animals/fox/sleep.json",
-     "seconds": 7.5,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 5,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true
     },
     "special": {
@@ -510,7 +512,8 @@
    "look_at": [
     "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
    ],
-   "habitat": "ice"
+   "habitat": "ice",
+   "model": "test_models/fox.glb"
   },
   {
    "id": "cow",
