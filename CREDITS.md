@@ -14,7 +14,15 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Lion, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg
 - Lion, eat: craigsmith, CC0, https://freesound.org/s/675434
 - Lion, move: Nox_Sound, CC0, https://freesound.org/s/559082
+- Tiger, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tiger, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tiger, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tiger, eat: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tiger, sleep: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tiger, special: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Tiger, call: videog, CC BY 4.0, https://freesound.org/s/149190
+- Tiger, eat: craigsmith, CC0, https://freesound.org/s/675434
+- Tiger, move: melle_teich, CC0, https://freesound.org/s/628400
 - Elephant, idle: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 - Elephant, walk: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 - Elephant, run: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender

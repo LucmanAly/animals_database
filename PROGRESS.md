@@ -5,7 +5,7 @@
 ## Group 1
 All filled places are `draft`.
 - lion: 6 movements, hand-made (special: roar). Sounds: call, eat (a real lion), move (high grass, foley). No cub sound.
-- tiger: to do
+- tiger: 6 movements, hand-made (special: stretch and yawn). Sounds: call, eat (the lion recording), move (an animal on dry leaves). No cub sound.
 - elephant: to do
 - horse: to do
 - fox: to do
