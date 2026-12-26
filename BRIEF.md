@@ -41,12 +41,13 @@ Inside a group, do not stop for small questions: choose, and note it.
 - `make_film.py` and `film.html`: the film of a group. `python3 make_film.py 1 OUT.mp4`.
 - `make_sound.py`: cuts a sound and brings it to -19 LUFS. `sounds/eat/`: eating sounds that animals share.
 - `check.py`: finds faults and counts. `python3 check.py --credits` also writes `CREDITS.md`.
-- `test_models/`: fox, dog, horse, eagle, snake (CC0), elephant (CC BY 4.0). `starter/mesh2motion/`: free fox, horse, bird and snake movements. `lib/three`: Three.js, MIT.
+- `test_models/`: lion, tiger, horse, arctic fox (CC0, see Models), elephant (CC BY 4.0), and simple ones: fox_simple, horse_simple, dog, eagle, snake (CC0).
+- `rigging/`: gives a still model bones, a mouth that opens and eyelids that close. `starter/mesh2motion/`: free fox, horse, bird and snake movements. `lib/three`: Three.js, MIT.
 
 ## Clip format
 JSON: `animal`, `action`, `seconds`, `loop`, `bones: { name: [[time, x, y, z], ...] }`, and `move` if the body shifts. Turns in radians away from the resting pose, about the animal's own axes: x to its left, y up, z forward. In `move`, 1 is the height of the body bone above the ground.
 
-Four legs: `body chest neck head jaw ear_l ear_r tail tail_tip`, for each leg from top to bottom `front_leg front_elbow front_knee front_foot` and `back_leg back_knee back_hock back_foot` with `_l` or `_r` behind it, and `trunk_1` to `trunk_6` for the elephant. Bones that a model does not have are skipped.
+Four legs: `body chest neck neck_2 head jaw lid_l lid_r ear_l ear_r tail tail_2 tail_3 tail_tip`, for each leg from top to bottom `front_leg front_elbow front_knee front_foot` and `back_leg back_knee back_hock back_foot` with `_l` or `_r` behind it, and `trunk_1` to `trunk_6` for the elephant. Bones that a model does not have are skipped.
 
 A walk or run stays in one place. `stride`, if it is there, is how far the animal should travel in one loop (1 = the height of the body bone), so that the feet do not slide.
 
@@ -61,9 +62,15 @@ Before the first bird, snake or sea animal: choose a small set of names for that
 | Kirin / AiM3D, github.com/briannlongzhao/kirin | only to look at how a real animal steps | dataset licence not stated: **nothing made from it goes in here** |
 | freesound.org, Wikimedia Commons, NPS, NOAA | sounds | differs for each file |
 
-- No model of an animal? Fit the nearest one and change the character of the movement: lion and tiger from the fox (slower, heavier, lower head), cow, zebra, sheep and goat from the horse. Do not only copy it.
+- No movement for an animal? Begin from the nearest one in `moves/` and change its character: cow, zebra, sheep and goat from the horse. Do not only copy it, and fit it to the animal's own model.
 - Do not use MoCapAnything (a part is for non-commercial use only) or AnimalSyn3D (no licence). Ask Luqman before installing UniMate.
 - Real animals step back foot, then the front foot of the same side about a quarter of a cycle later, then the other side.
+
+## Models
+Luqman wants animals that **look like the real animal: face, proportions, tail**. Do not paint one animal as another and do not use cartoon models in what you show him (his feedback of 2026-12-26). The elephant is the measure.
+- Good free still models: grab3d.com (CC0; `https://grab3d.com/dl/<name>/<name>.glb`, the licence is in the zip). They are AI-assisted: say so in the credits. Check the licence of each one again.
+- Steps: make it light (`rigging/prepare/simp.mjs`), make it stand straight with the head forward (`straight.py`; `fox.py` turned the wolf into an arctic fox), collect (`collect.py`), then `python3 rigging/body.py <id>`: joints, mouth line and eyes of each animal are in the table `A` at the top. It writes `test_models/<id>.glb` and `maps/<id>.json`. The scripts in `prepare/` were used once and are kept as an example.
+- In these models the mouth rests closed. Eyes close with `lid_l` and `lid_r`: x -0.55, for the horse y 0.55 and -0.55.
 
 ## A movement is good when
 - `check.py` shows no faults, and you looked at the 8 pictures of `make_clip.py pictures`: feet on the ground, no broken joint, mouth right, no jump where it loops.

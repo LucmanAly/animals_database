@@ -2,7 +2,7 @@
 <script type="module">
 // Used by make_clip.py: reads an animation out of a .glb and gives it back as a clip of this library
 import * as T from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'; import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'; import { bind } from './play.js';
-const L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder); const UP = { chest: 'body', neck: 'chest', head: 'neck', jaw: 'head', ear_l: 'head', ear_r: 'head', tail: 'body', tail_tip: 'tail', trunk_1: 'head', trunk_2: 'trunk_1', trunk_3: 'trunk_2', trunk_4: 'trunk_3', trunk_5: 'trunk_4', trunk_6: 'trunk_5' };
+const L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder); const UP = { chest: 'body', neck: 'chest', neck_2: 'neck', head: 'neck_2', jaw: 'head', ear_l: 'head', ear_r: 'head', tail: 'body', tail_2: 'tail', tail_3: 'tail_2', tail_tip: 'tail_3', trunk_1: 'head', trunk_2: 'trunk_1', trunk_3: 'trunk_2', trunk_4: 'trunk_3', trunk_5: 'trunk_4', trunk_6: 'trunk_5' };
 for (const s of 'lr') Object.assign(UP, { ['front_leg_' + s]: 'chest', ['front_elbow_' + s]: 'front_leg_' + s, ['front_knee_' + s]: 'front_elbow_' + s, ['front_foot_' + s]: 'front_knee_' + s, ['back_leg_' + s]: 'body', ['back_knee_' + s]: 'back_leg_' + s, ['back_hock_' + s]: 'back_knee_' + s, ['back_foot_' + s]: 'back_hock_' + s });
 window.convert = async o => { // o: model, file, name, map, animal, action, loop, fps
   const map = await (await fetch(`maps/${o.map}.json`)).json(), r = (await L.loadAsync(o.model)).scene, l = (await L.loadAsync(o.file)).animations, c = l.find(a => a.name === o.name) || l[0]; if (!c) throw Error('no animation in ' + o.file);

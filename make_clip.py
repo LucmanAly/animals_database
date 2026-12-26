@@ -1,7 +1,7 @@
 """Turns an animation from a .glb into a clip, and takes pictures or a film of any clip. Needs: pip install playwright (with Chromium or Chrome), and ffmpeg for films.
 
 python3 make_clip.py clip MODEL.glb FILE.glb[#ANIMATION] MAP ANIMAL ACTION [once]
-    e.g. clip test_models/fox.glb starter/mesh2motion/fox/sleep.glb fox_rig fox sleep
+    e.g. clip test_models/fox_simple.glb starter/mesh2motion/fox/sleep.glb fox_rig fox sleep
 python3 make_clip.py pictures ANIMAL ACTION TEST_MODEL OUT.jpg      8 moments of the clip in one picture
 python3 make_clip.py film ANIMAL ACTION TEST_MODEL OUT.mp4 [SECONDS]
 Afterwards add or change the place in catalog.json by hand."""

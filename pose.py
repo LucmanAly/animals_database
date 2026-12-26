@@ -12,10 +12,10 @@ A pose is a dict. Turns are in radians [x, y, z] about the animal's own axes (x 
 import importlib.util, json, math, os, struct, sys
 import numpy as np
 R = os.path.dirname(os.path.abspath(__file__))
-UP = dict(chest='body', neck='chest', head='neck', jaw='head', ear_l='head', ear_r='head', tail='body', tail_tip='tail', trunk_1='head', **{f'trunk_{i}': f'trunk_{i - 1}' for i in range(2, 7)})
+UP = dict(chest='body', neck='chest', neck_2='neck', head='neck_2', jaw='head', ear_l='head', ear_r='head', lid_l='head', lid_r='head', tail='body', tail_2='tail', tail_3='tail_2', tail_tip='tail_3', trunk_1='head', **{f'trunk_{i}': f'trunk_{i - 1}' for i in range(2, 7)})
 for s in 'lr': UP.update({f'front_leg_{s}': 'chest', f'front_elbow_{s}': f'front_leg_{s}', f'front_knee_{s}': f'front_elbow_{s}', f'front_foot_{s}': f'front_knee_{s}', f'back_leg_{s}': 'body', f'back_knee_{s}': f'back_leg_{s}', f'back_hock_{s}': f'back_knee_{s}', f'back_foot_{s}': f'back_hock_{s}'})
 LEG = {'front': ('leg', 'elbow', 'knee', 'foot'), 'back': ('leg', 'knee', 'hock', 'foot')}
-ORDER = ['body', 'chest', 'neck', 'head', 'jaw', 'ear_l', 'ear_r', 'tail', 'tail_tip'] + [f'trunk_{i}' for i in range(1, 7)]
+ORDER = ['body', 'chest', 'neck', 'neck_2', 'head', 'jaw', 'ear_l', 'ear_r', 'lid_l', 'lid_r', 'tail', 'tail_2', 'tail_3', 'tail_tip'] + [f'trunk_{i}' for i in range(1, 7)]
 
 def turn(e):  # same order as Euler XYZ in Three.js
     (a, b, c), S, C = e, np.sin(e), np.cos(e)
