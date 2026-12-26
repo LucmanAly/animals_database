@@ -158,7 +158,18 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Monkey, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Monkey, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Monkey, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
-- Fennec fox, call: Eosin-Y, public domain, https://commons.wikimedia.org/wiki/File:Fennec_Singing.ogg
+- Fennec fox model: Mint kit fox adapted here for a fennec with larger ears and a shorter muzzle, AI-assisted mesh aligned and rigged here, CC0 1.0, https://mint.gg/free-3d-models/kit-fox
+- Fennec fox dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Fennec fox, idle: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Fennec fox, walk: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Fennec fox, run: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Fennec fox, eat: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Fennec fox, sleep: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Fennec fox, special: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Fennec fox, call: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Fennec fox, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Fennec fox, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Fennec fox, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Hen, call: pillonoise, CC BY, https://freesound.org/s/164216
 - Eagle, call: CCCanary, CC0, https://freesound.org/s/350753
 - Owl, call: craigsmith, CC0, https://freesound.org/s/479588

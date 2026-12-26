@@ -1,11 +1,15 @@
 # Progress
 
-**Now:** group 3 in progress. Luqman requested group 3 on 2026-12-26. Group 1 version 2 remains unapproved.
+**Now:** waiting for OK on group 3. Luqman requested group 3 on 2026-12-26. Group 1 version 2 remains unapproved.
 
 ## Group 3
-40 draft slots across giraffe, hippo, camel, monkey. Each has six original motion clips, four designed effects and a separate spoken line in the optional `voice` field.
+50 draft slots across giraffe, hippo, camel, monkey, fennec. Each has six original motion clips, four designed effects and a separate spoken line in the optional `voice` field.
 Calls and dialogue are synthetic story performances. No field recordings or Kirin motions were used.
 Run `python3 -m http.server` and open `view.html` for motions or `group3.html` for voices.
+
+The Little Falling Star is the 80-second review. The monkey is an olive baboon. The fennec is adapted from a kit fox.
+The young animals are scaled adults. The hands and feet can look stiff in resting poses, particularly on the baboon.
+The new hippo and fennec walks replace the held entries. Earlier call files remain in Git history.
 
 ## Group 2
 Approved by Luqman on 2026-12-26. 50 ready slots across cow, sheep, goat, zebra, bear. New walks use original poses and the foot solver. No Kirin data was used.

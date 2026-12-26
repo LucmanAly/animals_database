@@ -1717,55 +1717,132 @@
    "food": "dates",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/fennec/idle.json",
+     "seconds": 5.55,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "held",
+     "status": "draft",
      "file": "animals/fennec/walk.json",
-     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
-     "url": "https://github.com/briannlongzhao/kirin",
-     "license": "dataset licence not stated: ask the authors before public use",
-     "public_ok": false,
-     "made_from": "fox",
-     "clips": 5
+     "seconds": 0.94,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/fennec/run.json",
+     "seconds": 0.52,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/fennec/eat.json",
+     "seconds": 4.7,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/fennec/sleep.json",
+     "seconds": 4.5,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/fennec/special.json",
+     "seconds": 3.2,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Turn the ears to listen"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/fennec/call.mp3",
-     "seconds": 1.55,
-     "license": "public domain",
-     "by": "Eosin-Y",
-     "url": "https://commons.wikimedia.org/wiki/File:Fennec_Singing.ogg",
-     "public_ok": true
+     "seconds": 3.004,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "A playful yip and trill",
+     "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/fennec/baby.mp3",
+     "seconds": 2.377,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Two high kit squeaks",
+     "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/fennec/eat.mp3",
+     "seconds": 2.508,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Tiny nibbles",
+     "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/fennec/move.mp3",
+     "seconds": 2.612,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Light paws in sand, adapted from the camel steps",
+     "source": "Designed sound effect, generated for this project"
     }
    },
    "look_at": [
     "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
    ],
-   "habitat": "desert"
+   "habitat": "desert",
+   "model": "test_models/fennec.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/fennec.glb",
+    "map": "maps/fennec.json",
+    "by": "Mint kit fox adapted here for a fennec with larger ears and a shorter muzzle, AI-assisted mesh aligned and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://mint.gg/free-3d-models/kit-fox",
+    "public_ok": true
+   },
+   "voice": {
+    "status": "draft",
+    "file": "animals/fennec/voice.mp3",
+    "seconds": 8.046,
+    "by": "OpenAI Sound",
+    "license": "Original AI output",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "public_ok": true,
+    "what": "Shh. I hear a tiny twinkle. Up you go, little star. You’re home.",
+    "source": "Synthetic character performance"
+   }
   },
   {
    "id": "hen",
