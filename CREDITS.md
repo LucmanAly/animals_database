@@ -86,7 +86,18 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Goat, baby: Technopeasant, CC0, https://opengameart.org/content/baby-animals-sounds-pack
 - Goat, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Goat, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
-- Zebra, call: Peet J van Eeden, CC BY 3.0, https://opengameart.org/content/zebra-whinny
+- Zebra model: Grab3D, AI-assisted mesh, aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/zebra/
+- Zebra dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Zebra, idle: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Zebra, walk: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Zebra, run: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Zebra, eat: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Zebra, sleep: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Zebra, special: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Zebra, call: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Zebra, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Zebra, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Zebra, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Polar bear, call: U.S. National Park Service (grizzly, not polar), public domain, https://www.nps.gov/subjects/bears/sounds.htm
 - Giraffe, call: see page, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Giraffe_Hum.oga
 - Camel, call: Erdie, CC BY 4.0, https://freesound.org/s/57181

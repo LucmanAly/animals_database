@@ -917,55 +917,132 @@
    "food": "grass",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/zebra/idle.json",
+     "seconds": 5.55,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "held",
+     "status": "draft",
      "file": "animals/zebra/walk.json",
-     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
-     "url": "https://github.com/briannlongzhao/kirin",
-     "license": "dataset licence not stated: ask the authors before public use",
-     "public_ok": false,
-     "made_from": "zebra",
-     "clips": 17
+     "seconds": 1.22,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/zebra/run.json",
+     "seconds": 0.7,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/zebra/eat.json",
+     "seconds": 4.7,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/zebra/sleep.json",
+     "seconds": 4.5,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/zebra/special.json",
+     "seconds": 2.55,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "A pawing step and mane shake"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/zebra/call.mp3",
-     "seconds": 2.23,
-     "license": "CC BY 3.0",
-     "by": "Peet J van Eeden",
-     "url": "https://opengameart.org/content/zebra-whinny",
-     "public_ok": true
+     "seconds": 2.9,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Snort and chatter",
+     "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/zebra/baby.mp3",
+     "seconds": 3.187,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "A pair of high foal whistles",
+     "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/zebra/eat.mp3",
+     "seconds": 3.318,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Munching dry grass",
+     "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/zebra/move.mp3",
+     "seconds": 3.579,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Galloping hoofbeats",
+     "source": "Designed sound effect, generated for this project"
     }
    },
    "look_at": [
     "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
    ],
-   "habitat": "savanna"
+   "habitat": "savanna",
+   "model": "test_models/zebra.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/zebra.glb",
+    "map": "maps/zebra.json",
+    "by": "Grab3D, AI-assisted mesh, aligned and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/zebra/",
+    "public_ok": true
+   },
+   "voice": {
+    "status": "draft",
+    "file": "animals/zebra/voice.mp3",
+    "seconds": 8.438,
+    "by": "OpenAI Sound",
+    "license": "Original AI output",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "public_ok": true,
+    "what": "Look! The moon’s wearing stripes! Oh! That’s my shadow.",
+    "source": "Synthetic character performance"
+   }
   },
   {
    "id": "bear",
