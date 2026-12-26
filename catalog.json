@@ -1185,49 +1185,132 @@
    "food": "acacia leaves",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/giraffe/idle.json",
+     "seconds": 5.55,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/giraffe/walk.json",
+     "seconds": 1.76,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/giraffe/run.json",
+     "seconds": 0.88,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/giraffe/eat.json",
+     "seconds": 4.7,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/giraffe/sleep.json",
+     "seconds": 4.5,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/giraffe/special.json",
+     "seconds": 3.7,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Reach high with the neck"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/giraffe/call.mp3",
-     "seconds": 5.65,
-     "license": "CC BY-SA 4.0",
-     "by": "see page",
-     "url": "https://commons.wikimedia.org/wiki/File:Giraffe_Hum.oga",
+     "seconds": 2.821,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
      "public_ok": true,
-     "note": "share-alike: look for a CC0 or CC BY one for videos"
+     "what": "Low, lilting hum",
+     "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/giraffe/baby.mp3",
+     "seconds": 2.482,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "A calf hums back",
+     "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/giraffe/eat.mp3",
+     "seconds": 1.228,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "A bite of leaves",
+     "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/giraffe/move.mp3",
+     "seconds": 3.579,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Soft hoofbeats",
+     "source": "Designed sound effect, generated for this project"
     }
    },
    "look_at": [
     "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
    ],
-   "habitat": "savanna"
+   "habitat": "savanna",
+   "model": "test_models/giraffe.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/giraffe.glb",
+    "map": "maps/giraffe.json",
+    "by": "Grab3D giraffe, AI-assisted mesh aligned and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/giraffe/",
+    "public_ok": true
+   },
+   "voice": {
+    "status": "draft",
+    "file": "animals/giraffe/voice.mp3",
+    "seconds": 8.046,
+    "by": "OpenAI Sound",
+    "license": "Original AI output",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "public_ok": true,
+    "what": "Oh! A star just tickled my nose! There it goes, down to the river!",
+    "source": "Synthetic character performance"
+   }
   },
   {
    "id": "hippo",

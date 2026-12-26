@@ -28,6 +28,8 @@ A = dict(
 
 from group2 import A as group2
 A.update(group2)
+from group3 import A as group3
+A.update(group3)
 def pull(v, bone, seg, high):
     """1 on the leg itself, fading to 0 on belly, chest and mane: a leg moves only the skin near it. The rump goes along with the thigh"""
     d = np.full(len(v), 9.); size = high / 1.75
@@ -103,34 +105,41 @@ def build(a):
     pts = c['mouth']; hz, hy = c['hinge']; cz, cy = pts[-1]; zs = [hz, *[p[0] for p in pts[::-1]]]; ys = [hy, *[p[1] for p in pts[::-1]]]; wide = .06 * size
     line = lambda x, z: np.interp(z, zs, ys) + c['rise'] * step(-np.abs(x), -wide, 0) * step(z, cz, cz + .05 * size)
     near = (v[:, 2] > cz - .02 * size) & (np.abs(v[:, 0]) < .16 * size) & (np.abs(v[:, 1] - cy) < .12 * size)
-    v, f, (uv, nn, W), d = cut(v, f, [uv, nn, W], v[:, 1] - line(v[:, 0], v[:, 2]), near)
-    ctr = v[f].mean(1); low = (ctr[:, 1] < line(ctr[:, 0], ctr[:, 2])) & (v[f][:, :, 2].max(1) > cz + .004 * size) & (np.abs(ctr[:, 1] - cy) < .14 * size) & (np.abs(ctr[:, 0]) < .16 * size)
-    lip = np.zeros(len(v), bool); lip[f[low]] = 1; other = np.zeros(len(v), bool); other[f[~low]] = 1; ahead = v[:, 2] > cz + .004 * size; twin = np.where(lip & other & ahead)[0]
-    new = np.arange(len(v)); new[twin] = len(v) + np.arange(len(twin)); f[low] = new[f[low]]; side = np.r_[np.where(ahead, lip & ~other, .5), np.ones(len(twin))]
-    rim = v[twin][np.abs(d[twin]) < 1e-9]; v, uv, nn, W, d = (np.concatenate([q, q[twin]]) for q in (v, uv, nn, W, d))
-    front = v[:, 2] > cz + .004 * size; b = np.maximum(.3 * (cz - v[:, 2]), 0) + .004 * size; soft = step(-d, -b, b); jaw = np.where(front, side, soft * step(v[:, 2], hz, cz)) * step(v[:, 1], c['under'] - .04 * size, c['under']) * step(-np.abs(v[:, 0]), -.17 * size, -.13 * size); jaw *= v[:, 2] > hz
-    jaw = np.clip(jaw, 0, 1) * step(W[:, names.index('head')], .0, .25); J['jaw'] = np.array([0, hy, hz]); W = np.c_[W * (1 - jaw[:, None]), jaw]; names.append('jaw')
-    # inside of the mouth
-    P = Parts(); ang = np.arctan2(rim[:, 0], rim[:, 2] - cz + .01 * size); o = np.argsort(ang); u = np.linspace(ang.min(), ang.max(), 41); E = np.stack([np.interp(u, ang[o], rim[o, k]) for k in range(3)], 1); half = min(-E[0, 0], E[-1, 0]); print(' lips', len(rim), 'half width', round(half, 3))
-    s = np.linspace(0, 1, 9)[:, None]; dark, gum = np.array([.16, .035, .04]), np.array([.55, .17, .17]); tone = np.stack([(.18, .07, .07) if k == 0 else gum * (1 - x) + dark * x for k, x in enumerate(s[:, 0])])[:, None]
-    for sg, bone, arch in ((1, 'head', .55 * half), (-1, 'jaw', .38 * half)):
-        ez = cz - .002 * size; F = np.stack([E * (1 - k) + np.array([0, cy, ez]) * k + [0, sg * arch * np.sin(np.pi / 2 * k), 0] for k in s[:, 0]]); P.grid(F, tone, bone, sg > 0)
-        x = np.linspace(-1, 1, 17)[:, None]; T = np.linspace(0, 1, 7); B = np.stack([np.c_[x * half * (1 - .35 * k), np.interp(ez + (hz - ez) * k, zs, ys) + sg * arch * np.sin(np.pi / 2 * (1 - abs(x))) * (1 - k ** 3), np.full_like(x, ez + (hz - ez) * k)] for k in T]); P.grid(B, np.stack([dark * (1 - .6 * k) for k in T])[:, None], bone, sg < 0)
-    for q in (E, E[::-1]):  # skin in the corners of the mouth
-        u = np.linspace(0, .24, 6) * (E[20, 2] - cz); o = np.argsort(q[:20, 2]); C = np.stack([np.interp(cz + u, q[:20, 2][o], q[:20, i][o]) for i in range(3)], 1) * [.96, 1, 1]; P.grid(np.stack([C, C]), gum * .55, ['head'] * 6 + ['jaw'] * 6)
-    k = np.linspace(0, 1, 7); z = cz + .002 * size + (hz - cz) * k  # and further back, to the hinge
-    for g in (-1, 1): q = np.stack([g * half * (.8 - .3 * k), np.interp(z, zs, ys), z], 1); P.grid(np.stack([q, q]), dark * 1.2, ['head'] * 7 + ['jaw'] * 7)
-    ivory = np.array([.93, .89, .78]); L = c['teeth']; at = lambda k, inn: E[int(round(20 + 20 * k))] * [1 - inn, 1, 1] + [0, 0, -(E[int(round(20 + 20 * k)), 2] - cz) * inn]
-    if a in ('horse','goat','sheep','cow','zebra'):
-        for bone, sg in (('head', -1), ('jaw', 1)):
-            for k in np.linspace(-.42, .42, 6): P.spike(at(k, .34 if sg < 0 else .55) + [0, -sg * L * (.8 if sg < 0 else -.1), 0], sg, .0095, L, ivory * .95, bone, 6)
+    if a == 'hippo':
+        # The open mouth already has textured teeth and lips.
+        P = Parts()
+        jaw = step(v[:,2],.49,.755) * step(-v[:,1],-.663,-.586)
+        J['jaw'] = np.array([0,hy,hz])
+        W = np.c_[W*(1-jaw[:,None]),jaw]; names.append('jaw')
     else:
-        for bone, sg, k0 in (('head', -1, .36), ('jaw', 1, .27)):
-            for k in (-k0, k0): P.spike(at(k, .24) + [0, -sg * L * .3, 0], sg, L * .22, L * (1 if sg < 0 else .8), ivory, bone, 10)
-            for k in np.linspace(-.16, .16, 6): P.spike(at(k, .24) + [0, -sg * L * .12, 0], sg, L * .10, L * .26, ivory, bone, 6)
-            for k in (.6, .72, .84): [P.spike(at(q, .24) + [0, -sg * L * .15, 0], sg, L * .16, L * .34, ivory, bone, 6) for q in (-k, k)]
-    n1, n2 = np.meshgrid(np.linspace(0, np.pi, 11), np.linspace(0, 2 * np.pi, 17), indexing='ij'); zl = (pts[0][0] - cz) * .42; mz = cz + (E[20, 2] - cz) * .28
-    zz = mz + np.cos(n1) * (E[20, 2] - cz) * .55; P.grid(np.stack([np.sin(n1) * np.cos(n2) * half * c['tongue'], np.interp(zz, zs, ys) - .16 * half + np.sin(n1) * np.sin(n2) * half * .13, zz], -1), np.array([.80, .36, .38]), 'jaw')
+        v, f, (uv, nn, W), d = cut(v, f, [uv, nn, W], v[:, 1] - line(v[:, 0], v[:, 2]), near)
+        ctr = v[f].mean(1); low = (ctr[:, 1] < line(ctr[:, 0], ctr[:, 2])) & (v[f][:, :, 2].max(1) > cz + .004 * size) & (np.abs(ctr[:, 1] - cy) < .14 * size) & (np.abs(ctr[:, 0]) < .16 * size)
+        lip = np.zeros(len(v), bool); lip[f[low]] = 1; other = np.zeros(len(v), bool); other[f[~low]] = 1; ahead = v[:, 2] > cz + .004 * size; twin = np.where(lip & other & ahead)[0]
+        new = np.arange(len(v)); new[twin] = len(v) + np.arange(len(twin)); f[low] = new[f[low]]; side = np.r_[np.where(ahead, lip & ~other, .5), np.ones(len(twin))]
+        rim = v[twin][np.abs(d[twin]) < 1e-9]; v, uv, nn, W, d = (np.concatenate([q, q[twin]]) for q in (v, uv, nn, W, d))
+        front = v[:, 2] > cz + .004 * size; b = np.maximum(.3 * (cz - v[:, 2]), 0) + .004 * size; soft = step(-d, -b, b); jaw = np.where(front, side, soft * step(v[:, 2], hz, cz)) * step(v[:, 1], c['under'] - .04 * size, c['under']) * step(-np.abs(v[:, 0]), -.17 * size, -.13 * size); jaw *= v[:, 2] > hz
+        jaw = np.clip(jaw, 0, 1) * step(W[:, names.index('head')], .0, .25); J['jaw'] = np.array([0, hy, hz]); W = np.c_[W * (1 - jaw[:, None]), jaw]; names.append('jaw')
+        # inside of the mouth
+        P = Parts(); ang = np.arctan2(rim[:, 0], rim[:, 2] - cz + .01 * size); o = np.argsort(ang); u = np.linspace(ang.min(), ang.max(), 41); E = np.stack([np.interp(u, ang[o], rim[o, k]) for k in range(3)], 1); half = min(-E[0, 0], E[-1, 0]); print(' lips', len(rim), 'half width', round(half, 3))
+        s = np.linspace(0, 1, 9)[:, None]; dark, gum = np.array([.16, .035, .04]), np.array([.55, .17, .17]); tone = np.stack([(.18, .07, .07) if k == 0 else gum * (1 - x) + dark * x for k, x in enumerate(s[:, 0])])[:, None]
+        for sg, bone, arch in ((1, 'head', .55 * half), (-1, 'jaw', .38 * half)):
+            ez = cz - .002 * size; F = np.stack([E * (1 - k) + np.array([0, cy, ez]) * k + [0, sg * arch * np.sin(np.pi / 2 * k), 0] for k in s[:, 0]]); P.grid(F, tone, bone, sg > 0)
+            x = np.linspace(-1, 1, 17)[:, None]; T = np.linspace(0, 1, 7); B = np.stack([np.c_[x * half * (1 - .35 * k), np.interp(ez + (hz - ez) * k, zs, ys) + sg * arch * np.sin(np.pi / 2 * (1 - abs(x))) * (1 - k ** 3), np.full_like(x, ez + (hz - ez) * k)] for k in T]); P.grid(B, np.stack([dark * (1 - .6 * k) for k in T])[:, None], bone, sg < 0)
+        for q in (E, E[::-1]):  # skin in the corners of the mouth
+            u = np.linspace(0, .24, 6) * (E[20, 2] - cz); o = np.argsort(q[:20, 2]); C = np.stack([np.interp(cz + u, q[:20, 2][o], q[:20, i][o]) for i in range(3)], 1) * [.96, 1, 1]; P.grid(np.stack([C, C]), gum * .55, ['head'] * 6 + ['jaw'] * 6)
+        k = np.linspace(0, 1, 7); z = cz + .002 * size + (hz - cz) * k  # and further back, to the hinge
+        for g in (-1, 1): q = np.stack([g * half * (.8 - .3 * k), np.interp(z, zs, ys), z], 1); P.grid(np.stack([q, q]), dark * 1.2, ['head'] * 7 + ['jaw'] * 7)
+        ivory = np.array([.93, .89, .78]); L = c['teeth']; at = lambda k, inn: E[int(round(20 + 20 * k))] * [1 - inn, 1, 1] + [0, 0, -(E[int(round(20 + 20 * k)), 2] - cz) * inn]
+        if a in ('horse','goat','sheep','cow','zebra','camel','giraffe'):
+            for bone, sg in (('head', -1), ('jaw', 1)):
+                for k in np.linspace(-.42, .42, 6): P.spike(at(k, .34 if sg < 0 else .55) + [0, -sg * L * (.8 if sg < 0 else -.1), 0], sg, .0095, L, ivory * .95, bone, 6)
+        else:
+            for bone, sg, k0 in (('head', -1, .36), ('jaw', 1, .27)):
+                for k in (-k0, k0): P.spike(at(k, .24) + [0, -sg * L * .3, 0], sg, L * .22, L * (1 if sg < 0 else .8), ivory, bone, 10)
+                for k in np.linspace(-.16, .16, 6): P.spike(at(k, .24) + [0, -sg * L * .12, 0], sg, L * .10, L * .26, ivory, bone, 6)
+                for k in (.6, .72, .84): [P.spike(at(q, .24) + [0, -sg * L * .15, 0], sg, L * .16, L * .34, ivory, bone, 6) for q in (-k, k)]
+        n1, n2 = np.meshgrid(np.linspace(0, np.pi, 11), np.linspace(0, 2 * np.pi, 17), indexing='ij'); zl = (pts[0][0] - cz) * .42; mz = cz + (E[20, 2] - cz) * .28
+        zz = mz + np.cos(n1) * (E[20, 2] - cz) * .55; P.grid(np.stack([np.sin(n1) * np.cos(n2) * half * c['tongue'], np.interp(zz, zs, ys) - .16 * half + np.sin(n1) * np.sin(n2) * half * .13, zz], -1), np.array([.80, .36, .38]), 'jaw')
     # eyelids: a piece of skin that rests folded inward behind the eye and swings out over it
     ex, ey, rw, rh = c['eye']; mesh = trimesh.Trimesh(v, f, process=False); tex = Image.open(f'{HERE}/work/{a}_color.jpg').convert('RGB'); px = np.asarray(tex); tr = cKDTree(v); out = np.array(c['look'], float); out /= np.linalg.norm(out)
     for sd, k in (('l', 1), ('r', -1)):

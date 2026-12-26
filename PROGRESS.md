@@ -1,6 +1,11 @@
 # Progress
 
-**Now:** Group 2 accepted. Group 3 requested on 2026-12-26. Group 1 version 2 remains unapproved.
+**Now:** group 3 in progress. Luqman requested group 3 on 2026-12-26. Group 1 version 2 remains unapproved.
+
+## Group 3
+10 draft slots across giraffe. Each has six original motion clips, four designed effects and a separate spoken line in the optional `voice` field.
+Calls and dialogue are synthetic story performances. No field recordings or Kirin motions were used.
+Run `python3 -m http.server` and open `view.html` for motions or `group3.html` for voices.
 
 ## Group 2
 Approved by Luqman on 2026-12-26. 50 ready slots across cow, sheep, goat, zebra, bear. New walks use original poses and the foot solver. No Kirin data was used.

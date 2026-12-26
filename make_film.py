@@ -9,6 +9,7 @@ R = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(R + '/catalog
 # model, food on the ground and how far ahead it lies, the movement that the call belongs to, a note on the screen
 SHOW = dict(lion=('lion', 'meat', 1.05, 'special', ''), tiger=('tiger', 'meat', 1.05, 'idle', ''), elephant=('elephant', '', 0, 'special', ''), horse=('horse', 'grass', .62, 'special', ''), fox=('fox', 'berries', 1.2, 'idle', ''))
 SHOW.update(cow=('cow','grass',.79,'special',''), sheep=('sheep','grass',.59,'idle',''), goat=('goat','leaves',.71,'idle',''), zebra=('zebra','grass',.52,'special',''), bear=('bear','fish',.97,'idle',''))
+SHOW.update(giraffe=('giraffe','branch',.57,'idle',''),hippo=('hippo','rushes',.95,'special',''),camel=('camel','bush',1.04,'idle',''),monkey=('monkey','figs',.62,'special',''),fennec=('fennec','dates',.99,'idle',''))
 SECONDS = dict(idle=5.0, walk=3.0, run=2.6, eat=4.0, sleep=2.6, special=4.6); NAMES = dict(idle='Standing', walk='Walking', run='Running', eat='Eating', sleep='Sleeping')
 def close(t): u = min(1, max(0, (t - 2.4) / 1.2)); return 1 - u * u * (3 - 2 * u)  # begins at the face, then shows the whole animal
 class H(http.server.SimpleHTTPRequestHandler):

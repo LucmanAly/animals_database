@@ -110,7 +110,18 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Polar bear, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Polar bear, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Polar bear, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
-- Giraffe, call: see page, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Giraffe_Hum.oga
+- Giraffe model: Grab3D giraffe, AI-assisted mesh aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/giraffe/
+- Giraffe dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Giraffe, idle: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Giraffe, walk: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Giraffe, run: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Giraffe, eat: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Giraffe, sleep: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Giraffe, special: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Giraffe, call: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Giraffe, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Giraffe, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Giraffe, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Camel, call: Erdie, CC BY 4.0, https://freesound.org/s/57181
 - Monkey, call: ricardoemfield, CC BY 4.0, https://freesound.org/s/795413
 - Fennec fox, call: Eosin-Y, public domain, https://commons.wikimedia.org/wiki/File:Fennec_Singing.ogg
