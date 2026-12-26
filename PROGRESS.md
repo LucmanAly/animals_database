@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** group 1, not finished. No group has Luqman's OK yet.
+**Now:** waiting for OK on group 1. Do not begin group 2 before Luqman says OK.
 
 ## Group 1
 All filled places are `draft`.
@@ -8,7 +8,7 @@ All filled places are `draft`.
 - tiger: 6 movements, hand-made (special: stretch and yawn). Sounds: call, eat (the lion recording), move (an animal on dry leaves). No cub sound.
 - elephant: walk, run, idle, eat converted again with 6 trunk pieces instead of 3; sleep and special (trunk lift) hand-made. Sounds: call, eat (a person eating an apple), move (a person in bushveld). No calf sound.
 - horse: walk, run, idle converted again; special (rears up) from Mesh2Motion; eat and sleep made new by hand. Sounds: call, eat and move (real horses). No foal sound.
-- fox: to do
+- fox: walk, run, idle, sleep, special (play bow) converted again; eat hand-made. Sounds: call, eat (a small animal), move (a dog and a person on snow). No cub sound.
 
 Weak:
 - lion and tiger are made and tested on the fox model: there is no lion or tiger model here yet

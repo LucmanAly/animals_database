@@ -44,9 +44,12 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Arctic fox, idle: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Arctic fox, walk: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Arctic fox, run: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
+- Arctic fox, eat: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Arctic fox, sleep: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Arctic fox, special: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Arctic fox, call: gadzooks (red fox), CC0, https://freesound.org/s/397655
+- Arctic fox, eat: jmcv, CC0, https://freesound.org/s/382007
+- Arctic fox, move: HighPeakEmma, CC0, https://freesound.org/s/670680
 - Cow, call: see page, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Single_Cow_Moo.ogg
 - Sheep, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg
 - Goat, call: Technopeasant, CC0, https://opengameart.org/content/baby-animals-sounds-pack
