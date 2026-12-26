@@ -134,7 +134,18 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Hippo, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Hippo, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Hippo, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
-- Camel, call: Erdie, CC BY 4.0, https://freesound.org/s/57181
+- Camel model: Grab3D dromedary, AI-assisted mesh aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/dromedary-camel/
+- Camel dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Camel, idle: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Camel, walk: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Camel, run: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Camel, eat: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Camel, sleep: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Camel, special: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Camel, call: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Camel, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Camel, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Camel, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Monkey, call: ricardoemfield, CC BY 4.0, https://freesound.org/s/795413
 - Fennec fox, call: Eosin-Y, public domain, https://commons.wikimedia.org/wiki/File:Fennec_Singing.ogg
 - Hen, call: pillonoise, CC BY, https://freesound.org/s/164216

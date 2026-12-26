@@ -1451,48 +1451,132 @@
    "food": "thorn plant",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/camel/idle.json",
+     "seconds": 5.55,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/camel/walk.json",
+     "seconds": 1.55,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/camel/run.json",
+     "seconds": 0.87,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/camel/eat.json",
+     "seconds": 4.7,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/camel/sleep.json",
+     "seconds": 4.5,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/camel/special.json",
+     "seconds": 3.4,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Nod and sway"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/camel/call.mp3",
-     "seconds": 3.06,
-     "license": "CC BY 4.0",
-     "by": "Erdie",
-     "url": "https://freesound.org/s/57181",
-     "public_ok": true
+     "seconds": 3.422,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Two rolling grumbles",
+     "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/camel/baby.mp3",
+     "seconds": 2.821,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Calf calling back",
+     "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/camel/eat.mp3",
+     "seconds": 3.187,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Dry leaves rustling",
+     "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/camel/move.mp3",
+     "seconds": 3.553,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Padded footsteps in sand",
+     "source": "Designed sound effect, generated for this project"
     }
    },
    "look_at": [
     "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
    ],
-   "habitat": "desert"
+   "habitat": "desert",
+   "model": "test_models/camel.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/camel.glb",
+    "map": "maps/camel.json",
+    "by": "Grab3D dromedary, AI-assisted mesh aligned and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/dromedary-camel/",
+    "public_ok": true
+   },
+   "voice": {
+    "status": "draft",
+    "file": "animals/camel/voice.mp3",
+    "seconds": 8.046,
+    "by": "OpenAI Sound",
+    "license": "Original AI output",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "public_ok": true,
+    "what": "Mind the hump, little star. Oh, dear. You slid right off!",
+    "source": "Synthetic character performance"
+   }
   },
   {
    "id": "monkey",
