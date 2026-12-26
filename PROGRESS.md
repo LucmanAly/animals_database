@@ -14,6 +14,7 @@ The new hippo and fennec walks replace the held entries. Earlier call files rema
 ### Group 3 visual revision, 2026-12-26
 - Giraffe — Rebuild the muzzle along the actual lip seam and fit the eyes. Reduce neck bounce and retune the folded legs.
 - Hippo — Separate the teeth at the bite line. Keep belly skin independent of the legs and reduce jaw travel.
+- Camel — Recess the mouth lining and remove protruding teeth. Separate the chest and forelegs and settle the kneeling pose.
 
 ## Group 2
 Approved by Luqman on 2026-12-26. 50 ready slots across cow, sheep, goat, zebra, bear. New walks use original poses and the foot solver. No Kirin data was used.
