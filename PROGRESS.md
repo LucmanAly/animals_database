@@ -1,24 +1,25 @@
 # Progress
 
-**Now:** group 1 (lion, tiger, elephant, horse, fox), not finished. No group has Luqman's OK yet.
+**Now:** group 1, not finished. No group has Luqman's OK yet.
 
 ## Group 1
-Drafts made from free animations with `make_clip.py`:
-- fox: walk, run, idle, sleep, special (play bow)
-- horse: walk, run, idle, eat, sleep
-- elephant: walk, run, idle, eat
+All filled places are `draft`.
+- lion: 6 movements, hand-made (special: roar). Sounds: call, eat (a real lion), move (high grass, foley). No cub sound.
+- tiger: to do
+- elephant: to do
+- horse: to do
+- fox: to do
 
-All were looked at in pictures except the three idle ones.
-
-Calls are there for all five.
-
-Weak, to mend:
-- horse sleep: a back leg sticks out below the body, it does not lie on the ground
-- horse eat: the head does not reach the ground
-- elephant: the trunk bends in 3 stiff pieces. The model has 16 trunk bones: use more of them (`trunk_4` to `trunk_6`)
-
-Still to do: lion and tiger movements, fox eat, horse special, elephant sleep and special, and baby, eat and move sounds for all five.
+Weak:
+- lion and tiger are made and tested on the fox model: there is no lion or tiger model here yet
+- horse eat: the neck of the model is short, so it bows its chest and the lips reach long grass, not the soil
+- elephant sleep: it kneels on its belly, the back feet stick out behind
+- stand-in sounds are named as such in `"what"` in the catalog
 
 ## Notes
-- 12 places are `held`: 9 walks made from Kirin data (no licence stated) and the whale, seal and walrus calls (licence to be checked on the NOAA page).
-- The calls of all groups are trimmed and have a source, but nobody has checked them by ear for this database.
+- Baby sounds: no free real recordings of a lion cub, tiger cub, elephant calf, foal or fox cub on freesound.org. Archive.org had only non-commercial or no-derivatives files. Wikimedia Commons limits searches and could not be searched well.
+- The maps now have more bones (`chest`, the middle joint and foot of each leg, 6 trunk pieces). Clips made with the old maps still play.
+- Our copies of the freesound files are cut from the mp3 previews of the site (128 kbit/s), because the originals need a login.
+- The five calls of group 1 were -11 to -15 LUFS: brought to -19 and set back to `draft` until Luqman has listened. The calls of the other groups are not levelled yet.
+- 10 places are `held`: 7 walks made from Kirin data (no licence stated) and the whale, seal and walrus calls (licence to be checked on the NOAA page).
+- Movements and sounds were checked in pictures and by measuring, not by ear.

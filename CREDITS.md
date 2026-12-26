@@ -5,7 +5,15 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Test animals fox, dog, horse, eagle, snake, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Test animal elephant: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 
+- Lion, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Lion, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Lion, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Lion, eat: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Lion, sleep: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Lion, special: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Lion, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg
+- Lion, eat: craigsmith, CC0, https://freesound.org/s/675434
+- Lion, move: Nox_Sound, CC0, https://freesound.org/s/559082
 - Tiger, call: videog, CC BY 4.0, https://freesound.org/s/149190
 - Elephant, idle: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 - Elephant, walk: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender

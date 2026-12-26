@@ -37,13 +37,17 @@ Inside a group, do not stop for small questions: choose, and note it.
 - `animals/<id>/`: clips (`.json`) and sounds (`.mp3`).
 - `play.js`: plays a clip on any rigged animal in Three.js. `maps/`: which library bone is which bone in a model.
 - `view.html`: preview page. `make_clip.py`: turns an animation from a `.glb` into a clip, and makes pictures and films of a clip (run it without anything after it for help).
+- `pose.py` and `moves/`: movements made by hand. You say where the body, head and feet are, `pose.py` works out the joints and keeps the feet on the ground. `python3 pose.py moves/group1.py lion walk`.
+- `make_sound.py`: cuts a sound and brings it to -19 LUFS. `sounds/eat/`: eating sounds that animals share.
 - `check.py`: finds faults and counts. `python3 check.py --credits` also writes `CREDITS.md`.
 - `test_models/`: fox, dog, horse, eagle, snake (CC0), elephant (CC BY 4.0). `starter/mesh2motion/`: free fox, horse, bird and snake movements. `lib/three`: Three.js, MIT.
 
 ## Clip format
 JSON: `animal`, `action`, `seconds`, `loop`, `bones: { name: [[time, x, y, z], ...] }`, and `move` if the body shifts. Turns in radians away from the resting pose, about the animal's own axes: x to its left, y up, z forward. In `move`, 1 is the height of the body bone above the ground.
 
-Four legs: `body neck head jaw ear_l ear_r tail tail_tip front_leg_l front_leg_r front_knee_l front_knee_r back_leg_l back_leg_r back_hock_l back_hock_r`, and `trunk_1 trunk_2 trunk_3` for the elephant.
+Four legs: `body chest neck head jaw ear_l ear_r tail tail_tip`, for each leg from top to bottom `front_leg front_elbow front_knee front_foot` and `back_leg back_knee back_hock back_foot` with `_l` or `_r` behind it, and `trunk_1` to `trunk_6` for the elephant. Bones that a model does not have are skipped.
+
+A walk or run stays in one place. `stride`, if it is there, is how far the animal should travel in one loop (1 = the height of the body bone), so that the feet do not slide.
 
 Before the first bird, snake or sea animal: choose a small set of names for that body, write it here, add it to the parent list `UP` in `convert.html`, make its map, and add it to `RIG` in `view.html`.
 

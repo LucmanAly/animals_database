@@ -14,6 +14,20 @@
  "head": "DEF-head",
  "jaw": "DEF-jaw",
  "trunk_1": "DEF-trunk_01",
- "trunk_2": "DEF-trunk_06",
- "trunk_3": "DEF-trunk_11"
+ "trunk_2": "DEF-trunk_04",
+ "trunk_3": "DEF-trunk_07",
+ "front_elbow_l": "DEF-forearm.L",
+ "front_foot_l": "DEF-pad_fore.L",
+ "back_knee_l": "DEF-tibia.L",
+ "back_foot_l": "DEF-pad_hind.L",
+ "front_elbow_r": "DEF-forearm.R",
+ "front_foot_r": "DEF-pad_fore.R",
+ "back_knee_r": "DEF-tibia.R",
+ "back_foot_r": "DEF-pad_hind.R",
+ "chest": "DEF-spine_02",
+ "tail": "DEF-tail_01",
+ "tail_tip": "DEF-tail_04",
+ "trunk_4": "DEF-trunk_10",
+ "trunk_5": "DEF-trunk_13",
+ "trunk_6": "DEF-trunk_15"
 }
