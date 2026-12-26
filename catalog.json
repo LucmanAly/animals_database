@@ -649,55 +649,132 @@
    "food": "hay",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/sheep/idle.json",
+     "seconds": 5.55,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "held",
+     "status": "draft",
      "file": "animals/sheep/walk.json",
-     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
-     "url": "https://github.com/briannlongzhao/kirin",
-     "license": "dataset licence not stated: ask the authors before public use",
-     "public_ok": false,
-     "made_from": "sheep",
-     "clips": 4
+     "seconds": 1.1,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/sheep/run.json",
+     "seconds": 0.66,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/sheep/eat.json",
+     "seconds": 4.7,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/sheep/sleep.json",
+     "seconds": 4.5,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/sheep/special.json",
+     "seconds": 2.7,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Listening with a head tilt and ear flicks"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/sheep/call.mp3",
-     "seconds": 1.19,
+     "seconds": 1.411,
+     "by": "Wikimedia Commons",
      "license": "public domain",
-     "by": "",
      "url": "https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg",
-     "public_ok": true
+     "public_ok": true,
+     "what": "Soft bleat",
+     "source": "Pitch-shifted and levelled from earlier call. Adult and young variants use the same recording."
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/sheep/baby.mp3",
+     "seconds": 1.123,
+     "by": "Wikimedia Commons",
+     "license": "public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg",
+     "public_ok": true,
+     "what": "Higher lamb-like bleat (pitch effect)",
+     "source": "Pitch-shifted and levelled from earlier call. Adult and young variants use the same recording."
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/sheep/eat.mp3",
+     "seconds": 2.769,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Rustling grass",
+     "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/sheep/move.mp3",
+     "seconds": 2.638,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Small quick hoof taps",
+     "source": "Designed sound effect, generated for this project"
     }
    },
    "look_at": [
     "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
    ],
-   "habitat": "farm"
+   "habitat": "farm",
+   "model": "test_models/sheep.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/sheep.glb",
+    "map": "maps/sheep.json",
+    "by": "Grab3D, AI-assisted mesh, aligned and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/sheep/",
+    "public_ok": true
+   },
+   "voice": {
+    "status": "draft",
+    "file": "animals/sheep/voice.mp3",
+    "seconds": 8.438,
+    "by": "OpenAI Sound",
+    "license": "Original AI output",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "public_ok": true,
+    "what": "Shh! The moon’s counting sheep. Oh dear. She’s counted me twice!",
+    "source": "Synthetic character performance"
+   }
   },
   {
    "id": "goat",

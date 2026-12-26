@@ -62,7 +62,18 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Cow, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Cow, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Cow, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
-- Sheep, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg
+- Sheep model: Grab3D, AI-assisted mesh, aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/sheep/
+- Sheep dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Sheep, idle: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sheep, walk: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sheep, run: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sheep, eat: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sheep, sleep: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sheep, special: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sheep, call: Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg
+- Sheep, baby: Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg
+- Sheep, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Sheep, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Goat, call: Technopeasant, CC0, https://opengameart.org/content/baby-animals-sounds-pack
 - Zebra, call: Peet J van Eeden, CC BY 3.0, https://opengameart.org/content/zebra-whinny
 - Polar bear, call: U.S. National Park Service (grizzly, not polar), public domain, https://www.nps.gov/subjects/bears/sounds.htm
