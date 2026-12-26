@@ -35,9 +35,12 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Horse, idle: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Horse, walk: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Horse, run: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
-- Horse, eat: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
-- Horse, sleep: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
+- Horse, eat: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Horse, sleep: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Horse, special: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Horse, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Wiehern.ogg
+- Horse, eat: gibarroule, CC0, https://freesound.org/s/365138
+- Horse, move: craigsmith, CC0, https://freesound.org/s/675422
 - Arctic fox, idle: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Arctic fox, walk: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Arctic fox, run: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app

@@ -343,28 +343,36 @@
     "eat": {
      "status": "draft",
      "file": "animals/horse/eat.json",
-     "seconds": 2.6333,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
-     "public_ok": true
+     "seconds": 6,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "note": "the model has a short neck: the lips reach long grass, not the soil"
     },
     "sleep": {
      "status": "draft",
      "file": "animals/horse/sleep.json",
-     "seconds": 1.9667,
-     "source": "Mesh2Motion",
-     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
-     "license": "CC0",
+     "seconds": 6,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
      "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/horse/special.json",
+     "seconds": 2.9,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true,
+     "what": "rears up on its back legs"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/horse/call.mp3",
      "seconds": 2.34,
      "license": "public domain",
@@ -373,13 +381,28 @@
      "public_ok": true
     },
     "baby": {
-     "status": "missing"
+     "status": "missing",
+     "note": "no free real recording of a foal found on freesound.org"
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "sounds/eat/soft_grass.mp3",
+     "seconds": 3.94,
+     "license": "CC0",
+     "by": "gibarroule",
+     "url": "https://freesound.org/s/365138",
+     "public_ok": true,
+     "what": "a real horse chewing grass"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/horse/move.mp3",
+     "seconds": 3.63,
+     "license": "CC0",
+     "by": "craigsmith",
+     "url": "https://freesound.org/s/675422",
+     "public_ok": true,
+     "what": "a real horse trotting on hard dirt"
     }
    },
    "look_at": [

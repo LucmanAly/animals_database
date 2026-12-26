@@ -7,7 +7,7 @@ All filled places are `draft`.
 - lion: 6 movements, hand-made (special: roar). Sounds: call, eat (a real lion), move (high grass, foley). No cub sound.
 - tiger: 6 movements, hand-made (special: stretch and yawn). Sounds: call, eat (the lion recording), move (an animal on dry leaves). No cub sound.
 - elephant: walk, run, idle, eat converted again with 6 trunk pieces instead of 3; sleep and special (trunk lift) hand-made. Sounds: call, eat (a person eating an apple), move (a person in bushveld). No calf sound.
-- horse: to do
+- horse: walk, run, idle converted again; special (rears up) from Mesh2Motion; eat and sleep made new by hand. Sounds: call, eat and move (real horses). No foal sound.
 - fox: to do
 
 Weak:
