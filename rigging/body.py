@@ -30,6 +30,7 @@ from group2 import A as group2
 A.update(group2)
 from group3 import A as group3
 A.update(group3)
+import face3
 def pull(v, bone, seg, high):
     """1 on the leg itself, fading to 0 on belly, chest and mane: a leg moves only the skin near it. The rump goes along with the thigh"""
     d = np.full(len(v), 9.); size = high / 1.75
@@ -100,7 +101,54 @@ class Parts:  # plain coloured pieces: mouth, teeth, tongue, eyelids
 
 def build(a):
     c = A[a]; Z = np.load(f'{HERE}/work/{a}.npz'); v, f, uv, nn = (Z[k] for k in ('v', 'f', 'uv', 'n')); given = json.load(open(f'{HERE}/work/{a}.json')) if 'legs' not in c else {}
+    if a == 'monkey':
+        # One hand was curled under and the opposite hand floated above the floor.
+        x,y,z = v.T
+        hand = (z>.17) & (x<0) & (y<.50)
+        y[hand] -= .0391 * step(-y[hand],-.37,-.08)
+        z[hand] += .073 * step(-y[hand],-.46,-.11)
+        straight = (x>0) & (z>.23) & (y<.4)
+        z[straight] += (.117*step(-y[straight],-.12,0)-.070)*step(-y[straight],-.38,-.21)
+        for side in [-1,1]:
+            rear = (x*side>0) & (z<0) & (y<.26)
+            y[rear] -= y[rear].min()*step(-y[rear],-.24,-.078)
     J = joints(a, given); c['size'] = v[:, 1].max() / 1.75; size = c['size']; S = segments(J, c); names = list(S); W = weights(v, f, S); print(a, len(v), 'points')
+    if a in group3:
+        center, rw, rh, direction = face3.eyes[a]
+        c.update(eye=(*center[:2],rw,rh),eye_z=center[2],look=(1,0,direction))
+        # Keep sockets attached to the head when it turns away from the neck.
+        ex,ey,ez=center
+        socket=step(np.linalg.norm((np.column_stack((np.abs(v[:,0]),v[:,1:]))-[ex,ey,ez])/[rw,rh,rw],axis=1),2.7,1.22)
+        W*=1-socket[:,None]
+        W[:,names.index('head')]+=socket
+        if a in ('camel','giraffe'):
+            # Limit tail pull to the rump and stop the folded feet from
+            # tugging on the smooth breast below the shoulder joint.
+            x,y,z=v.T
+            rump=step(z,*((-1.29,-.96) if a=='camel' else (-1.52,-1.11)))
+            for j,bone in enumerate(names):
+                if bone.startswith('tail'):
+                    part=W[:,j]*rump
+                    W[:,j]-=part
+                    W[:,names.index('body')]+=part
+            breast=step(-abs(x),-.195,-.066)*step(z,.02,.32)*step(-y,-1.46,-1.13)
+            if a=='camel':
+                breast*=step(y,.92,1.076)
+                for j,bone in enumerate(names):
+                    if bone.startswith('front'):
+                        part=W[:,j]*breast
+                        W[:,j]-=part
+                        W[:,names.index('chest')]+=part
+                # Skinny lower forelegs are close to the centre line. Exclude
+                # chest and neck weights below the elbows, even at the inner rim.
+                for sign,side in ((1,'l'),(-1,'r')):
+                    mix=step(-y,-1.12,-.81)*step(z,-.02,.065)*step(sign*x,.003,.054)
+                    chain=[names.index('front_'+k+'_'+side) for k in ('leg','elbow','knee','foot')]
+                    total=W[:,chain].sum(1)
+                    mix*=step(total,.01,.17)
+                    own=W[:,chain]/np.maximum(total[:,None],1e-9)
+                    W*=1-mix[:,None]
+                    W[:,chain]+=own*mix[:,None]
     # mouth
     pts = c['mouth']; hz, hy = c['hinge']; cz, cy = pts[-1]; zs = [hz, *[p[0] for p in pts[::-1]]]; ys = [hy, *[p[1] for p in pts[::-1]]]; wide = .06 * size
     line = lambda x, z: np.interp(z, zs, ys) + c['rise'] * step(-np.abs(x), -wide, 0) * step(z, cz, cz + .05 * size)
@@ -108,9 +156,35 @@ def build(a):
     if a == 'hippo':
         # The open mouth already has textured teeth and lips.
         P = Parts()
-        jaw = step(v[:,2],.49,.755) * step(-v[:,1],-.663,-.586)
+        # The barrel-shaped belly reaches below the usual leg weighting threshold.
+        x,y,z=v.T
+        belly=step(z,-.58,-.42)*step(-z,.012,.14)*step(-y,-.61,-.39)
+        belly=np.maximum(belly,step(-np.abs(x),-.145,-.085)*step(y,.14,.19)*step(-y,-.45,-.31))
+        W*=1-belly[:,None]
+        W[:,names.index('body')]+=belly
+        # The still mesh joins the teeth across the mouth. Cut at the bite
+        # plane and make two short tapered crowns instead of stretching them.
+        teeth=(z>.693)&(abs(x)>.067)&(abs(x)<.215)&(z<.878)
+        v,f,(uv,nn,W),gap=cut(v,f,[uv,nn,W],y-.614,teeth)
+        x,y,z=v.T
+        below=gap[f].mean(1)<0
+        seam=np.flatnonzero((gap==0)&(z>.728))
+        remap=np.arange(len(v))
+        remap[seam]=len(v)+np.arange(len(seam))
+        f[below]=remap[f[below]]
+        v,uv,nn,W,gap=(np.concatenate([q,q[seam]]) for q in (v,uv,nn,W,gap))
+        gap[remap[seam]]=-1e-6
+        x,y,z=v.T
+        crown=step(z,.72,.771)*step(-abs(gap),-.048,0)*step(abs(x),.065,.099)
+        y+=np.where(gap<0,-.022,.022)*crown
+        x+=(np.sign(x)*.142-x)*crown*.96
+        z+=(.817-z)*crown*.96
+        jaw=step(z,.51,.727)*step(-gap,-.022,.022)
+        jaw[z>.728]=(gap[z>.728]<0)
         J['jaw'] = np.array([0,hy,hz])
         W = np.c_[W*(1-jaw[:,None]),jaw]; names.append('jaw')
+    elif a in group3:
+        v,f,uv,nn,W,P = face3.muzzle(a,v,f,uv,nn,W,names,J,c,line,cut,Parts)
     else:
         v, f, (uv, nn, W), d = cut(v, f, [uv, nn, W], v[:, 1] - line(v[:, 0], v[:, 2]), near)
         ctr = v[f].mean(1); low = (ctr[:, 1] < line(ctr[:, 0], ctr[:, 2])) & (v[f][:, :, 2].max(1) > cz + .004 * size) & (np.abs(ctr[:, 1] - cy) < .14 * size) & (np.abs(ctr[:, 0]) < .16 * size)
@@ -147,10 +221,14 @@ def build(a):
         base = np.array([k * ex, ey, 0.]); base[2] = c.get('eye_z') or v[(np.abs(v[:, 0] - k * ex) < .02 * size) & (np.abs(v[:, 1] - ey) < .02 * size) & (v[:, 2] > J['head'][2])][:, 2].max(); R1, TH = np.linspace(0, 1, 13), np.linspace(0, 2 * np.pi, 33); X = lambda q, th, e=1: base + np.outer(np.cos(th) * rw * q * e, r) + np.outer(np.sin(th) * rh * q * e, up)
         def hit(q): loc, ray, tri = mesh.ray.intersects_location(q + o * .25 * size, np.tile(-o, (len(q), 1)), multiple_hits=False); y = np.full(q.shape, np.nan); y[ray] = loc; ti = np.full(len(q), -1); ti[ray] = tri; return y, ti
         G = np.stack([X(q, TH) for q in R1]).reshape(-1, 3); H, _ = hit(G); H = np.where(np.isnan(H), G, H).reshape(13, 33, 3)
+        if a in group3:
+            face3.eye_surface(P, H, o, rw, rh)
         y, ti = hit(G + up * rh * c.get('from', 2.1)); y = np.nan_to_num(y); w = trimesh.triangles.points_to_barycentric(v[f[ti]], y); t = (uv[f[ti]] * w[..., None]).sum(1); X0, Y0 = (t[:, 0] % 1 * px.shape[1]).astype(int), ((1 - t[:, 1] % 1) * px.shape[0]).astype(int)  # the lid gets the coat from beside the eye
         col = np.stack([px[max(0, j - 3):j + 4, max(0, i - 3):i + 4].reshape(-1, 3).mean(0) for i, j in zip(X0, Y0)]).reshape(13, 33, 3) / 255. * .9; col = np.tile(c['lid'], (13, 33, 1)) * 1. if 'lid' in c else col
         q, low = R1[:, None], np.maximum(0, -np.sin(TH))[None]; col = col * (1 - .85 * step(q, .64, .80) * step(low, .15, .6))[..., None]  # line of the lashes
         dep = (H - base) @ o; k = np.exp(-((R1[:, None] - R1) / .15) ** 2); dep = (k / k.sum(1, keepdims=True)) @ dep; H = H + o * (np.maximum(dep - (H - base) @ o, 0) + .004 * size * step(1 - q, -.3, .25) + .002 * size * (1 - q * q))[..., None]
+        if a in group3:
+            H += o * (rh*.34*(1-q*q))[...,None]
         ax = np.array([1., 0, 0]) if c['axis'] == 'x' else np.array([0, 1., 0]); piv = (H[12, 8] + up * rh * .9 if c['axis'] == 'x' else H[0, 0] - np.array([0, 0, rw * 1.7])) - o * .3 * rh; J['lid_' + sd] = piv; th = c.get('fold', .55); K = np.array([[0, -ax[2], ax[1]], [ax[2], 0, -ax[0]], [-ax[1], ax[0], 0]]); M = np.eye(3) + np.sin(th) * K + (1 - np.cos(th)) * K @ K
         if ((M @ (H[0, 0] - piv) - (H[0, 0] - piv)) @ o) > 0: M = M.T; print(' lid axis turned round')
         P.grid((H - piv) @ M.T + piv, col, 'lid_' + sd, True)
@@ -164,8 +242,15 @@ def write(a, names, J, body, P):
         x = np.ascontiguousarray(x); views.append(dict(buffer=0, byteOffset=len(blob), byteLength=x.nbytes, **({'target': target} if target else {}))); blob.extend(x.tobytes()); acc.append(dict(bufferView=len(views) - 1, componentType=ct, count=len(x), type=typ, **({'normalized': True} if ct == 5123 and typ == 'VEC4' and mm is None else {}), **(dict(min=x.min(0).tolist(), max=x.max(0).tolist()) if mm else {}))); return len(acc) - 1
     fl = lambda x: np.asarray(x, np.float32); v, n, uv, f, W = body; o = np.argsort(-W, 1)[:, :4]; w = np.take_along_axis(W, o, 1); w /= w.sum(1, keepdims=True); jn = np.array([idx[b] for b in names])[o].astype(np.uint8); jn[w == 0] = 0; n = n / np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-9)
     pr = [dict(attributes=dict(POSITION=add(fl(v), 'VEC3', 5126, 34962, True), NORMAL=add(fl(n), 'VEC3', 5126, 34962), TEXCOORD_0=add(fl(np.c_[uv[:, 0], 1 - uv[:, 1]]), 'VEC2', 5126, 34962), JOINTS_0=add(jn, 'VEC4', 5121, 34962), WEIGHTS_0=add(fl(w), 'VEC4', 5126, 34962)), indices=add(f.astype(np.uint32).ravel(), 'SCALAR', 5125, 34963), material=0)]
-    pv, pf, pc = np.vstack(P.v), np.vstack(P.f), np.vstack(P.c); pn = np.array(trimesh.Trimesh(pv, pf, process=False).vertex_normals); flat = np.linalg.norm(pn, axis=1) < .5; pn[flat] = np.c_[np.sign(pv[flat, 0]), 0 * pv[flat, 1], 0 * pv[flat, 0] + .3]; jo = np.zeros((len(pv), 4), np.uint8); jo[:, 0] = [idx[b] for b in P.b]; lin = np.where(pc <= .04045, pc / 12.92, ((pc + .055) / 1.055) ** 2.4)
-    pr.append(dict(attributes=dict(POSITION=add(fl(pv), 'VEC3', 5126, 34962, True), NORMAL=add(fl(pn), 'VEC3', 5126, 34962), COLOR_0=add(fl(lin), 'VEC3', 5126, 34962), JOINTS_0=add(jo, 'VEC4', 5121, 34962), WEIGHTS_0=add(fl(np.tile([1, 0, 0, 0], (len(pv), 1))), 'VEC4', 5126, 34962)), indices=add(pf.astype(np.uint32).ravel(), 'SCALAR', 5125, 34963), material=1))
+    pv, pf, pc = np.vstack(P.v), np.vstack(P.f), np.vstack(P.c); pn = np.array(trimesh.Trimesh(pv, pf, process=False).vertex_normals); flat = np.linalg.norm(pn, axis=1) < .5; pn[flat] = np.c_[np.sign(pv[flat, 0]), 0 * pv[flat, 1], 0 * pv[flat, 0] + .3]; jo = np.zeros((len(pv), 4), np.uint8); joint_weights = np.tile([1., 0., 0., 0.], (len(pv),1))
+    for i,b in enumerate(P.b):
+        if isinstance(b, float):
+            jo[i,:2] = idx['head'], idx['jaw']
+            joint_weights[i,:2] = 1-b, b
+        else:
+            jo[i,0] = idx[b]
+    lin = np.where(pc <= .04045, pc / 12.92, ((pc + .055) / 1.055) ** 2.4)
+    pr.append(dict(attributes=dict(POSITION=add(fl(pv), 'VEC3', 5126, 34962, True), NORMAL=add(fl(pn), 'VEC3', 5126, 34962), COLOR_0=add(fl(lin), 'VEC3', 5126, 34962), JOINTS_0=add(jo, 'VEC4', 5121, 34962), WEIGHTS_0=add(fl(joint_weights), 'VEC4', 5126, 34962)), indices=add(pf.astype(np.uint32).ravel(), 'SCALAR', 5125, 34963), material=1))
     ib = np.tile(np.eye(4), (len(allb), 1, 1)); ib[:, 3, :3] = [-J[b] for b in allb]; ibm = add(fl(ib).reshape(-1, 16), 'MAT4', 5126); im = []
     for k in ('color', 'normal'):
         while len(blob) % 4: blob.append(0)
