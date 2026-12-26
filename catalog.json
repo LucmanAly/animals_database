@@ -1319,47 +1319,130 @@
    "food": "grass",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hippo/idle.json",
+     "seconds": 5.55,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "held",
+     "status": "draft",
      "file": "animals/hippo/walk.json",
-     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
-     "url": "https://github.com/briannlongzhao/kirin",
-     "license": "dataset licence not stated: ask the authors before public use",
-     "public_ok": false,
-     "made_from": "hippo",
-     "clips": 6
+     "seconds": 1.35,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hippo/run.json",
+     "seconds": 0.73,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hippo/eat.json",
+     "seconds": 4.7,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hippo/sleep.json",
+     "seconds": 4.5,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hippo/special.json",
+     "seconds": 3.6,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Yawn with a wide open jaw"
     }
    },
    "sounds": {
     "call": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hippo/call.mp3",
+     "seconds": 2.926,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Brassy bellow",
+     "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hippo/baby.mp3",
+     "seconds": 2.743,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Two little questioning grunts",
+     "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hippo/eat.mp3",
+     "seconds": 3.239,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "A wet mouthful of grass",
+     "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hippo/move.mp3",
+     "seconds": 3.474,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Heavy, muddy footsteps",
+     "source": "Designed sound effect, generated for this project"
     }
    },
    "look_at": [],
-   "habitat": "savanna"
+   "habitat": "savanna",
+   "model": "test_models/hippo.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/hippo.glb",
+    "map": "maps/hippo.json",
+    "by": "Mint hippopotamus, AI-assisted mesh aligned and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://mint.gg/free-3d-models/hippopotamus",
+    "public_ok": true
+   },
+   "voice": {
+    "status": "draft",
+    "file": "animals/hippo/voice.mp3",
+    "seconds": 8.046,
+    "by": "OpenAI Sound",
+    "license": "Original AI output",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "public_ok": true,
+    "what": "A star? In my bath? Well, hop aboard! I’ll give you a ride.",
+    "source": "Synthetic character performance"
+   }
   },
   {
    "id": "camel",
