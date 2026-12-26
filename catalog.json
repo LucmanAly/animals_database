@@ -248,15 +248,28 @@
      "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/elephant/sleep.json",
+     "seconds": 8,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/elephant/special.json",
+     "seconds": 6,
+     "source": "made for this database with pose.py (moves/group1.py)",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "trunk lift"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/elephant/call.mp3",
      "seconds": 2.95,
      "license": "CC0",
@@ -265,13 +278,28 @@
      "public_ok": true
     },
     "baby": {
-     "status": "missing"
+     "status": "missing",
+     "note": "no free real recording of a elephant calf found on freesound.org"
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "sounds/eat/crunchy_fruit.mp3",
+     "seconds": 3.84,
+     "license": "CC0",
+     "by": "Vrymaa",
+     "url": "https://freesound.org/s/807393",
+     "public_ok": true,
+     "what": "crunchy fruit: a person eating an apple, not an elephant"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/elephant/move.mp3",
+     "seconds": 3.84,
+     "license": "CC BY 4.0",
+     "by": "Edelhanie",
+     "url": "https://freesound.org/s/594664",
+     "public_ok": true,
+     "what": "a person walking heavily through bushveld in South Africa, not an elephant: elephants walk very quietly"
     }
    },
    "look_at": [

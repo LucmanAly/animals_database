@@ -27,7 +27,11 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Elephant, walk: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 - Elephant, run: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 - Elephant, eat: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
+- Elephant, sleep: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
+- Elephant, special: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Elephant, call: craigsmith, CC0, https://freesound.org/s/437949
+- Elephant, eat: Vrymaa, CC0, https://freesound.org/s/807393
+- Elephant, move: Edelhanie, CC BY 4.0, https://freesound.org/s/594664
 - Horse, idle: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Horse, walk: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Horse, run: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
