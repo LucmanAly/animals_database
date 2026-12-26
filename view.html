@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Animals database: preview</title>
+<style>body{margin:0;font:16px system-ui;background:#cfe8f4;color:#23303d}#bar{position:fixed;inset:0 0 auto;padding:10px;display:flex;gap:8px;flex-wrap:wrap}select,button{font:inherit;padding:8px 12px;border-radius:10px;border:0;background:#fff}canvas{display:block}</style>
+<div id="bar"><select id="a"></select><select id="m"></select><select id="on"></select><button id="s">Play call</button><span id="i"></span></div><canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"./lib/three/three.module.min.js","three/addons/":"./lib/three/addons/"}}</script>
+<script type="module">
+// Preview of the clips. Start with: python3 -m http.server, then open /view.html
+// For pictures and films from a script: await show('fox', 'walk', 'fox'); at(seconds); then take a picture of the canvas.
+import * as T from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'; import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'; import { bind, play } from './play.js';
+const $ = i => document.getElementById(i), get = async u => (await fetch(u)).json(), D = await get('catalog.json'), L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder);
+const RIG = { fox: 'fox_rig', dog: 'fox_rig', horse: 'horse_rig', elephant: 'elephant_rig' }; // add a line for each new map
+const g = new T.WebGLRenderer({ canvas: $('c'), antialias: true, preserveDrawingBuffer: true }), s = new T.Scene(), cam = new T.PerspectiveCamera(26, 1, .01, 500); s.background = new T.Color('#cfe8f4');
+s.add(new T.HemisphereLight('#ffffff', '#b0a880', 3)); const sun = new T.DirectionalLight('#ffffff', 2.5); sun.position.set(5, 6, 3); s.add(sun); const grid = new T.GridHelper(40, 80, '#88aaaa', '#aabbcc'); s.add(grid);
+let model, rig, clip, box, hold = false; const size = () => { g.setPixelRatio(Math.min(2, devicePixelRatio)); g.setSize(innerWidth, innerHeight); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); }; addEventListener('resize', size); size();
+window.at = t => { hold = true; draw(t); }; function draw(t) { if (!clip) return; play(rig, clip, t); const z = box.getSize(new T.Vector3()), q = box.getCenter(new T.Vector3()), R = Math.max(z.x, z.y, z.z) * (cam.aspect < 1 ? 2.1 / cam.aspect : 2.3); cam.position.set(q.x + R * .92, q.y + R * .16, q.z + R * .38); cam.lookAt(q); g.render(s, cam); }
+window.show = async (id, action, on) => { const x = D.animals.find(a => a.id === id).motions[action]; clip = null; if (model) s.remove(model); if (!x || !['ready', 'draft'].includes(x.status)) { $('i').textContent = 'This movement is ' + (x?.status || 'missing'); g.render(s, cam); return null; } model = (await L.loadAsync(`test_models/${on}.glb`)).scene; model.traverse(o => { o.frustumCulled = false; }); s.add(model); rig = bind(T, model, await get(`maps/${RIG[on]}.json`)); box = new T.Box3().setFromObject(model); grid.position.y = box.min.y; clip = await get(x.file); $('i').textContent = `${x.status}, ${clip.seconds} s`; return clip.seconds; };
+const fill = (e, l) => { e.replaceChildren(...l.map(v => new Option(v, v))); }, go = () => { hold = false; return window.show($('a').value, $('m').value, $('on').value); };
+fill($('a'), D.animals.map(a => a.id)); fill($('m'), Object.keys(D.animals[0].motions)); fill($('on'), Object.keys(RIG)); for (const i of ['a', 'm', 'on']) $(i).onchange = go;
+$('s').onclick = () => { const x = D.animals.find(a => a.id === $('a').value).sounds.call; if (x.file && x.status !== 'held') new Audio(x.file).play(); else $('i').textContent = 'No call yet'; };
+go(); g.setAnimationLoop(t => { if (!hold) draw(t / 1000); }); document.title = 'ready';
+</script>

@@ -1,0 +1,77 @@
+# Animals database: brief
+
+Owner: Luqman. Read this, then `PROGRESS.md`. Nothing else is needed.
+
+## What this is
+A **standalone database** of animal movements and sounds: walking, running, eating, sleeping, calls, eating sounds. Any video or game can use it later. It is not part of any game: do not open, read or change any other repository or project of Luqman's.
+
+40 animals, each with 10 places: 6 movements (`idle walk run eat sleep special`) and 4 sounds (`call baby eat move`). `special` is one thing the animal is known for, such as a play bow, a stretch or a trunk lift.
+
+## Work in groups of 5, and wait for Luqman's OK
+| Group | Animals |
+|---|---|
+| 1 | lion, tiger, elephant, horse, fox |
+| 2 | cow, sheep, goat, zebra, bear |
+| 3 | giraffe, hippo, camel, monkey, fennec |
+| 4 | hen, eagle, owl, parrot, penguin |
+| 5 | ostrich, flamingo, pelican, meerkat, sloth |
+| 6 | snake, tortoise, turtle, seal, sealion |
+| 7 | walrus, dolphin, whale, shark, octopus |
+| 8 | bat, bee, butterfly, redcrab, hermit |
+
+For each group:
+1. Do one animal at a time, all 10 places. Commit and push after each animal.
+2. A place that cannot be filled honestly stays `missing` with a `"note"` that says why, for example `"quiet animal"`.
+3. When all 5 are done, **show** Luqman:
+   - one film (mp4, 1 to 2 minutes): each animal with its name, its movements and its sounds
+   - one page to listen to: every new sound with a play button, its name and licence
+   - at most 8 lines: what is filled, what is not and why, what looks weak
+4. Write "waiting for OK on group N" in `PROGRESS.md`, push, and **stop. Do not begin the next group, not even its research, until Luqman says OK.** Silence is not an OK.
+5. If he asks for changes, make them, show the changed parts, and wait again.
+6. After his OK, set the drafts he accepted to `ready`, note the OK and its date in `PROGRESS.md`, and begin the next group.
+
+Inside a group, do not stop for small questions: choose, and note it.
+
+## What is here
+- `catalog.json`: the database. A place is `missing`, `draft` (made, waits for his OK), `ready`, or `held` (made, but its licence is not cleared, so the file is not here).
+- `animals/<id>/`: clips (`.json`) and sounds (`.mp3`).
+- `play.js`: plays a clip on any rigged animal in Three.js. `maps/`: which library bone is which bone in a model.
+- `view.html`: preview page. `make_clip.py`: turns an animation from a `.glb` into a clip, and makes pictures and films of a clip (run it without anything after it for help).
+- `check.py`: finds faults and counts. `python3 check.py --credits` also writes `CREDITS.md`.
+- `test_models/`: fox, dog, horse, eagle, snake (CC0), elephant (CC BY 4.0). `starter/mesh2motion/`: free fox, horse, bird and snake movements. `lib/three`: Three.js, MIT.
+
+## Clip format
+JSON: `animal`, `action`, `seconds`, `loop`, `bones: { name: [[time, x, y, z], ...] }`, and `move` if the body shifts. Turns in radians away from the resting pose, about the animal's own axes: x to its left, y up, z forward. In `move`, 1 is the height of the body bone above the ground.
+
+Four legs: `body neck head jaw ear_l ear_r tail tail_tip front_leg_l front_leg_r front_knee_l front_knee_r back_leg_l back_leg_r back_hock_l back_hock_r`, and `trunk_1 trunk_2 trunk_3` for the elephant.
+
+Before the first bird, snake or sea animal: choose a small set of names for that body, write it here, add it to the parent list `UP` in `convert.html`, make its map, and add it to `RIG` in `view.html`.
+
+## Sources, best first
+| Source | Use it for | Licence |
+|---|---|---|
+| Mesh2Motion, github.com/Mesh2Motion/mesh2motion-app | most movements | CC0 (a few models differ: see its RigConfig.ts) |
+| AnimalAnimator, github.com/animalanimator and animalanimator.com | elephant; look for other animals | CC BY 4.0, credit needed |
+| animaJS, github.com/maxliebscher/animaJS | farm animals, birds | MIT, read THIRD_PARTY.md |
+| Kirin / AiM3D, github.com/briannlongzhao/kirin | only to look at how a real animal steps | dataset licence not stated: **nothing made from it goes in here** |
+| freesound.org, Wikimedia Commons, NPS, NOAA | sounds | differs for each file |
+
+- No model of an animal? Fit the nearest one and change the character of the movement: lion and tiger from the fox (slower, heavier, lower head), cow, zebra, sheep and goat from the horse. Do not only copy it.
+- Do not use MoCapAnything (a part is for non-commercial use only) or AnimalSyn3D (no licence). Ask Luqman before installing UniMate.
+- Real animals step back foot, then the front foot of the same side about a quarter of a cycle later, then the other side.
+
+## A movement is good when
+- `check.py` shows no faults, and you looked at the 8 pictures of `make_clip.py pictures`: feet on the ground, no broken joint, mouth right, no jump where it loops.
+- Eating: the mouth, trunk or beak really reaches the food, and it chews. Sleeping: legs folded, body on the ground.
+- It suits children of 3 to 5. No attack, hurt or death.
+
+## A sound is good when
+- Its licence is CC0, public domain or CC BY, checked **on the source page**. No "non-commercial". Cow and giraffe are share-alike now: look for replacements.
+- Trimmed, no speech or traffic, about -19 LUFS, mp3, usually under 4 seconds.
+- You cannot judge it by ear, so it is `draft` until Luqman has listened. Never pass off a made-up sound as a real recording.
+- Eating sounds: about 8 good kinds for all animals (soft grass, leaves, crunchy fruit, meat, fish gulp, seeds pecked, slurp, tiny nibble) in `sounds/eat/`, linked from each animal.
+
+## Rules
+- **This repository is public.** Push only files with a cleared licence and `"public_ok": true`. A file stays in the history even after it is deleted.
+- `held` places: make them new from a free source, or clear the licence on the source page.
+- Keep `PROGRESS.md` and `CREDITS.md` up to date with every push. Leave no unpushed work when usage runs low.

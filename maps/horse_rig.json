@@ -1,0 +1,18 @@
+{
+ "front_leg_l": "front_leg_upper_l",
+ "front_knee_l": "front_leg_ankle_l",
+ "back_leg_l": "back_leg_upper_l",
+ "back_hock_l": "back_leg_ankle_l",
+ "ear_l": "ear_1_l",
+ "front_leg_r": "front_leg_upper_r",
+ "front_knee_r": "front_leg_ankle_r",
+ "back_leg_r": "back_leg_upper_r",
+ "back_hock_r": "back_leg_ankle_r",
+ "ear_r": "ear_1_r",
+ "body": "hips",
+ "neck": "spine_5",
+ "head": "head",
+ "jaw": "mouth",
+ "tail": "tail_1",
+ "tail_tip": "tail_3"
+}

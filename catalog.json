@@ -1,0 +1,2055 @@
+{
+ "version": 1,
+ "animals": [
+  {
+   "id": "lion",
+   "name": "Lion",
+   "group": 1,
+   "food": "meat",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "held",
+     "file": "animals/lion/walk.json",
+     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
+     "url": "https://github.com/briannlongzhao/kirin",
+     "license": "dataset licence not stated: ask the authors before public use",
+     "public_ok": false,
+     "made_from": "cat",
+     "clips": 12
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/lion/call.mp3",
+     "seconds": 2.95,
+     "license": "public domain",
+     "by": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
+   ],
+   "habitat": "savanna"
+  },
+  {
+   "id": "tiger",
+   "name": "Tiger",
+   "group": 1,
+   "food": "meat",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "held",
+     "file": "animals/tiger/walk.json",
+     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
+     "url": "https://github.com/briannlongzhao/kirin",
+     "license": "dataset licence not stated: ask the authors before public use",
+     "public_ok": false,
+     "made_from": "cat",
+     "clips": 12
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/tiger/call.mp3",
+     "seconds": 2.48,
+     "license": "CC BY 4.0",
+     "by": "videog",
+     "url": "https://freesound.org/s/149190",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
+   ],
+   "habitat": "jungle"
+  },
+  {
+   "id": "elephant",
+   "name": "Elephant",
+   "group": 1,
+   "food": "melon",
+   "motions": {
+    "idle": {
+     "status": "draft",
+     "file": "animals/elephant/idle.json",
+     "seconds": 10,
+     "source": "AnimalAnimator.com",
+     "url": "https://github.com/animalanimator/african-elephant-rig-blender",
+     "license": "CC BY 4.0",
+     "public_ok": true
+    },
+    "walk": {
+     "status": "draft",
+     "file": "animals/elephant/walk.json",
+     "seconds": 3.6,
+     "source": "AnimalAnimator.com",
+     "url": "https://github.com/animalanimator/african-elephant-rig-blender",
+     "license": "CC BY 4.0",
+     "public_ok": true
+    },
+    "run": {
+     "status": "draft",
+     "file": "animals/elephant/run.json",
+     "seconds": 1.7333,
+     "source": "AnimalAnimator.com",
+     "url": "https://github.com/animalanimator/african-elephant-rig-blender",
+     "license": "CC BY 4.0",
+     "public_ok": true
+    },
+    "eat": {
+     "status": "draft",
+     "file": "animals/elephant/eat.json",
+     "seconds": 10,
+     "source": "AnimalAnimator.com",
+     "url": "https://github.com/animalanimator/african-elephant-rig-blender",
+     "license": "CC BY 4.0",
+     "public_ok": true
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/elephant/call.mp3",
+     "seconds": 2.95,
+     "license": "CC0",
+     "by": "craigsmith",
+     "url": "https://freesound.org/s/437949",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "test_models/elephant.glb has its own Eating, Idle, Walk and Run (CC BY 4.0, AnimalAnimator.com)"
+   ],
+   "habitat": "savanna"
+  },
+  {
+   "id": "horse",
+   "name": "Horse",
+   "group": 1,
+   "food": "apple",
+   "motions": {
+    "idle": {
+     "status": "draft",
+     "file": "animals/horse/idle.json",
+     "seconds": 2.6333,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true
+    },
+    "walk": {
+     "status": "draft",
+     "file": "animals/horse/walk.json",
+     "seconds": 0.9333,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true
+    },
+    "run": {
+     "status": "draft",
+     "file": "animals/horse/run.json",
+     "seconds": 0.4333,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true
+    },
+    "eat": {
+     "status": "draft",
+     "file": "animals/horse/eat.json",
+     "seconds": 2.6333,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true
+    },
+    "sleep": {
+     "status": "draft",
+     "file": "animals/horse/sleep.json",
+     "seconds": 1.9667,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/horse/call.mp3",
+     "seconds": 2.34,
+     "license": "public domain",
+     "by": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Wiehern.ogg",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
+   ],
+   "habitat": "farm"
+  },
+  {
+   "id": "fox",
+   "name": "Arctic fox",
+   "group": 1,
+   "food": "berries",
+   "motions": {
+    "idle": {
+     "status": "draft",
+     "file": "animals/fox/idle.json",
+     "seconds": 1.625,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true
+    },
+    "walk": {
+     "status": "draft",
+     "file": "animals/fox/walk.json",
+     "seconds": 0.9167,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true
+    },
+    "run": {
+     "status": "draft",
+     "file": "animals/fox/run.json",
+     "seconds": 0.5417,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "draft",
+     "file": "animals/fox/sleep.json",
+     "seconds": 7.5,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true
+    },
+    "special": {
+     "status": "draft",
+     "file": "animals/fox/special.json",
+     "seconds": 4.125,
+     "source": "Mesh2Motion",
+     "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+     "license": "CC0",
+     "public_ok": true,
+     "what": "play bow"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/fox/call.mp3",
+     "seconds": 2.3,
+     "license": "CC0",
+     "by": "gadzooks (red fox)",
+     "url": "https://freesound.org/s/397655",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
+   ],
+   "habitat": "ice"
+  },
+  {
+   "id": "cow",
+   "name": "Cow",
+   "group": 2,
+   "food": "grass",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "held",
+     "file": "animals/cow/walk.json",
+     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
+     "url": "https://github.com/briannlongzhao/kirin",
+     "license": "dataset licence not stated: ask the authors before public use",
+     "public_ok": false,
+     "made_from": "cow",
+     "clips": 6
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/cow/call.mp3",
+     "seconds": 2.05,
+     "license": "CC BY-SA 4.0",
+     "by": "see page",
+     "url": "https://commons.wikimedia.org/wiki/File:Single_Cow_Moo.ogg",
+     "public_ok": true,
+     "note": "share-alike: look for a CC0 or CC BY one for videos"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
+   ],
+   "habitat": "farm"
+  },
+  {
+   "id": "sheep",
+   "name": "Sheep",
+   "group": 2,
+   "food": "hay",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "held",
+     "file": "animals/sheep/walk.json",
+     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
+     "url": "https://github.com/briannlongzhao/kirin",
+     "license": "dataset licence not stated: ask the authors before public use",
+     "public_ok": false,
+     "made_from": "sheep",
+     "clips": 4
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/sheep/call.mp3",
+     "seconds": 1.19,
+     "license": "public domain",
+     "by": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
+   ],
+   "habitat": "farm"
+  },
+  {
+   "id": "goat",
+   "name": "Goat",
+   "group": 2,
+   "food": "leaves",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "held",
+     "file": "animals/goat/walk.json",
+     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
+     "url": "https://github.com/briannlongzhao/kirin",
+     "license": "dataset licence not stated: ask the authors before public use",
+     "public_ok": false,
+     "made_from": "sheep",
+     "clips": 4
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/goat/call.mp3",
+     "seconds": 1.26,
+     "license": "CC0",
+     "by": "Technopeasant",
+     "url": "https://opengameart.org/content/baby-animals-sounds-pack",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
+   ],
+   "habitat": "farm"
+  },
+  {
+   "id": "zebra",
+   "name": "Zebra",
+   "group": 2,
+   "food": "grass",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "held",
+     "file": "animals/zebra/walk.json",
+     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
+     "url": "https://github.com/briannlongzhao/kirin",
+     "license": "dataset licence not stated: ask the authors before public use",
+     "public_ok": false,
+     "made_from": "zebra",
+     "clips": 17
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/zebra/call.mp3",
+     "seconds": 2.23,
+     "license": "CC BY 3.0",
+     "by": "Peet J van Eeden",
+     "url": "https://opengameart.org/content/zebra-whinny",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
+   ],
+   "habitat": "savanna"
+  },
+  {
+   "id": "bear",
+   "name": "Polar bear",
+   "group": 2,
+   "food": "fish",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "held",
+     "file": "animals/bear/walk.json",
+     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
+     "url": "https://github.com/briannlongzhao/kirin",
+     "license": "dataset licence not stated: ask the authors before public use",
+     "public_ok": false,
+     "made_from": "bear",
+     "clips": 4
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/bear/call.mp3",
+     "seconds": 5.26,
+     "license": "public domain",
+     "by": "U.S. National Park Service (grizzly, not polar)",
+     "url": "https://www.nps.gov/subjects/bears/sounds.htm",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
+   ],
+   "habitat": "ice"
+  },
+  {
+   "id": "giraffe",
+   "name": "Giraffe",
+   "group": 3,
+   "food": "acacia leaves",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/giraffe/call.mp3",
+     "seconds": 5.65,
+     "license": "CC BY-SA 4.0",
+     "by": "see page",
+     "url": "https://commons.wikimedia.org/wiki/File:Giraffe_Hum.oga",
+     "public_ok": true,
+     "note": "share-alike: look for a CC0 or CC BY one for videos"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
+   ],
+   "habitat": "savanna"
+  },
+  {
+   "id": "hippo",
+   "name": "Hippo",
+   "group": 3,
+   "food": "grass",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "held",
+     "file": "animals/hippo/walk.json",
+     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
+     "url": "https://github.com/briannlongzhao/kirin",
+     "license": "dataset licence not stated: ask the authors before public use",
+     "public_ok": false,
+     "made_from": "hippo",
+     "clips": 6
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "savanna"
+  },
+  {
+   "id": "camel",
+   "name": "Camel",
+   "group": 3,
+   "food": "thorn plant",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/camel/call.mp3",
+     "seconds": 3.06,
+     "license": "CC BY 4.0",
+     "by": "Erdie",
+     "url": "https://freesound.org/s/57181",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
+   ],
+   "habitat": "desert"
+  },
+  {
+   "id": "monkey",
+   "name": "Monkey",
+   "group": 3,
+   "food": "banana",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/monkey/call.mp3",
+     "seconds": 5.54,
+     "license": "CC BY 4.0",
+     "by": "ricardoemfield",
+     "url": "https://freesound.org/s/795413",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "jungle"
+  },
+  {
+   "id": "fennec",
+   "name": "Fennec fox",
+   "group": 3,
+   "food": "dates",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "held",
+     "file": "animals/fennec/walk.json",
+     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
+     "url": "https://github.com/briannlongzhao/kirin",
+     "license": "dataset licence not stated: ask the authors before public use",
+     "public_ok": false,
+     "made_from": "fox",
+     "clips": 5
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/fennec/call.mp3",
+     "seconds": 1.55,
+     "license": "public domain",
+     "by": "Eosin-Y",
+     "url": "https://commons.wikimedia.org/wiki/File:Fennec_Singing.ogg",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
+   ],
+   "habitat": "desert"
+  },
+  {
+   "id": "hen",
+   "name": "Hen",
+   "group": 4,
+   "food": "seeds",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/hen/call.mp3",
+     "seconds": 2.66,
+     "license": "CC BY",
+     "by": "pillonoise",
+     "url": "https://freesound.org/s/164216",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "farm"
+  },
+  {
+   "id": "eagle",
+   "name": "Eagle",
+   "group": 4,
+   "food": "fish",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/eagle/call.mp3",
+     "seconds": 3.1,
+     "license": "CC0",
+     "by": "CCCanary",
+     "url": "https://freesound.org/s/350753",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/bird: take-off, flap, glide, land, hop, walk, idle"
+   ],
+   "habitat": "air"
+  },
+  {
+   "id": "owl",
+   "name": "Owl",
+   "group": 4,
+   "food": "beetle",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/owl/call.mp3",
+     "seconds": 3.13,
+     "license": "CC0",
+     "by": "craigsmith",
+     "url": "https://freesound.org/s/479588",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/bird: take-off, flap, glide, land, hop, walk, idle"
+   ],
+   "habitat": "air"
+  },
+  {
+   "id": "parrot",
+   "name": "Parrot",
+   "group": 4,
+   "food": "papaya",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/parrot/call.mp3",
+     "seconds": 3.35,
+     "license": "CC0",
+     "by": "loganzsound",
+     "url": "https://freesound.org/s/875522",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/bird: take-off, flap, glide, land, hop, walk, idle"
+   ],
+   "habitat": "jungle"
+  },
+  {
+   "id": "penguin",
+   "name": "Penguin",
+   "group": 4,
+   "food": "fish",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/penguin/call.mp3",
+     "seconds": 1.69,
+     "license": "CC0",
+     "by": "Bidone",
+     "url": "https://opengameart.org/content/penguin-sounds",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "ice"
+  },
+  {
+   "id": "ostrich",
+   "name": "Ostrich",
+   "group": 5,
+   "food": "grass seeds",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/ostrich/call.mp3",
+     "seconds": 1.37,
+     "license": "CC0",
+     "by": "TheKingOfGeeks360",
+     "url": "https://freesound.org/s/867550",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "desert"
+  },
+  {
+   "id": "flamingo",
+   "name": "Flamingo",
+   "group": 5,
+   "food": "shrimp",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/flamingo/call.mp3",
+     "seconds": 3.64,
+     "license": "CC0",
+     "by": "TheKingOfGeeks360",
+     "url": "https://freesound.org/s/852645",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/bird: take-off, flap, glide, land, hop, walk, idle"
+   ],
+   "habitat": "beach"
+  },
+  {
+   "id": "pelican",
+   "name": "Pelican",
+   "group": 5,
+   "food": "fish",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/bird: take-off, flap, glide, land, hop, walk, idle"
+   ],
+   "habitat": "beach"
+  },
+  {
+   "id": "meerkat",
+   "name": "Meerkat",
+   "group": 5,
+   "food": "beetle",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/meerkat/call.mp3",
+     "seconds": 2.56,
+     "license": "CC BY 3.0",
+     "by": "jimipoo32",
+     "url": "https://freesound.org/s/489874",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
+   ],
+   "habitat": "desert"
+  },
+  {
+   "id": "sloth",
+   "name": "Sloth",
+   "group": 5,
+   "food": "leaves",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "jungle"
+  },
+  {
+   "id": "snake",
+   "name": "Snake",
+   "group": 6,
+   "food": "egg",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [
+    "starter/mesh2motion/snake: sidewinding, coiled, idle"
+   ],
+   "habitat": "jungle"
+  },
+  {
+   "id": "tortoise",
+   "name": "Tortoise",
+   "group": 6,
+   "food": "flowers and leaves",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/tortoise/call.mp3",
+     "seconds": 1.22,
+     "license": "CC0",
+     "by": "TheKingOfGeeks360",
+     "url": "https://freesound.org/s/871251",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "desert"
+  },
+  {
+   "id": "turtle",
+   "name": "Sea turtle",
+   "group": 6,
+   "food": "seagrass",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "sea"
+  },
+  {
+   "id": "seal",
+   "name": "Seal",
+   "group": 6,
+   "food": "fish",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "held",
+     "file": "animals/seal/call.mp3",
+     "seconds": 4.97,
+     "license": "check source page",
+     "by": "NOAA Fisheries, S. Van Parijs",
+     "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+     "public_ok": false
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "ice"
+  },
+  {
+   "id": "sealion",
+   "name": "Sea lion",
+   "group": 6,
+   "food": "fish",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/sealion/call.mp3",
+     "seconds": 3.42,
+     "license": "CC BY 4.0",
+     "by": "designerschoice, recorded by Kylie Judy",
+     "url": "https://freesound.org/s/864106",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "beach"
+  },
+  {
+   "id": "walrus",
+   "name": "Walrus",
+   "group": 7,
+   "food": "clams",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "held",
+     "file": "animals/walrus/call.mp3",
+     "seconds": 6.66,
+     "license": "check source page",
+     "by": "B. Sjare, DFO",
+     "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+     "public_ok": false
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "ice"
+  },
+  {
+   "id": "dolphin",
+   "name": "Dolphin",
+   "group": 7,
+   "food": "fish",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/dolphin/call.mp3",
+     "seconds": 4.9,
+     "license": "CC BY 3.0",
+     "by": "ZooSpensefull.com",
+     "url": "https://opengameart.org/content/dolphin-sounds",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "sea"
+  },
+  {
+   "id": "whale",
+   "name": "Whale",
+   "group": 7,
+   "food": "krill",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "held",
+     "file": "animals/whale/call.mp3",
+     "seconds": 6.66,
+     "license": "check source page",
+     "by": "NOAA Fisheries",
+     "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+     "public_ok": false
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "sea"
+  },
+  {
+   "id": "shark",
+   "name": "Shark",
+   "group": 7,
+   "food": "fish",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "sea"
+  },
+  {
+   "id": "octopus",
+   "name": "Octopus",
+   "group": 7,
+   "food": "shrimp",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "sea"
+  },
+  {
+   "id": "bat",
+   "name": "Bat",
+   "group": 8,
+   "food": "moth",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/bat/call.mp3",
+     "seconds": 2.88,
+     "license": "CC BY 2.5",
+     "by": "see page",
+     "url": "https://commons.wikimedia.org/?curid=1090653",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "air"
+  },
+  {
+   "id": "bee",
+   "name": "Bee",
+   "group": 8,
+   "food": "nectar",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "ready",
+     "file": "animals/bee/call.mp3",
+     "seconds": 2.81,
+     "license": "CC BY 4.0",
+     "by": "YleArkisto",
+     "url": "https://freesound.org/s/263673",
+     "public_ok": true
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "air"
+  },
+  {
+   "id": "butterfly",
+   "name": "Butterfly",
+   "group": 8,
+   "food": "nectar",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "air"
+  },
+  {
+   "id": "redcrab",
+   "name": "Crab",
+   "group": 8,
+   "food": "seaweed",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "beach"
+  },
+  {
+   "id": "hermit",
+   "name": "Hermit crab",
+   "group": 8,
+   "food": "fruit",
+   "motions": {
+    "idle": {
+     "status": "missing"
+    },
+    "walk": {
+     "status": "missing"
+    },
+    "run": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "sleep": {
+     "status": "missing"
+    },
+    "special": {
+     "status": "missing"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "missing"
+    },
+    "baby": {
+     "status": "missing"
+    },
+    "eat": {
+     "status": "missing"
+    },
+    "move": {
+     "status": "missing"
+    }
+   },
+   "look_at": [],
+   "habitat": "beach"
+  }
+ ]
+}

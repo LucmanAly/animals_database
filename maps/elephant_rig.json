@@ -1,0 +1,19 @@
+{
+ "front_leg_l": "DEF-humerus.L",
+ "front_knee_l": "DEF-manus.L",
+ "back_leg_l": "DEF-femur.L",
+ "back_hock_l": "DEF-pes.L",
+ "ear_l": "DEF-ear_root.L",
+ "front_leg_r": "DEF-humerus.R",
+ "front_knee_r": "DEF-manus.R",
+ "back_leg_r": "DEF-femur.R",
+ "back_hock_r": "DEF-pes.R",
+ "ear_r": "DEF-ear_root.R",
+ "body": "DEF-pelvis",
+ "neck": "DEF-neck_01",
+ "head": "DEF-head",
+ "jaw": "DEF-jaw",
+ "trunk_1": "DEF-trunk_01",
+ "trunk_2": "DEF-trunk_06",
+ "trunk_3": "DEF-trunk_11"
+}

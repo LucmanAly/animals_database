@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"./lib/three/three.module.min.js","three/addons/":"./lib/three/addons/"}}</script>
+<script type="module">
+// Used by make_clip.py: reads an animation out of a .glb and gives it back as a clip of this library
+import * as T from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'; import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'; import { bind } from './play.js';
+const L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder); const UP = { neck: 'body', head: 'neck', jaw: 'head', ear_l: 'head', ear_r: 'head', tail: 'body', tail_tip: 'tail', trunk_1: 'head', trunk_2: 'trunk_1', trunk_3: 'trunk_2' };
+for (const s of 'lr') Object.assign(UP, { ['front_leg_' + s]: 'body', ['front_knee_' + s]: 'front_leg_' + s, ['back_leg_' + s]: 'body', ['back_hock_' + s]: 'back_leg_' + s });
+window.convert = async o => { // o: model, file, name, map, animal, action, loop, fps
+  const map = await (await fetch(`maps/${o.map}.json`)).json(), r = (await L.loadAsync(o.model)).scene, l = (await L.loadAsync(o.file)).animations, c = l.find(a => a.name === o.name) || l[0]; if (!c) throw Error('no animation in ' + o.file);
+  const rig = bind(T, r, map), qi = r.getWorldQuaternion(new T.Quaternion()).invert(), inv = r.matrixWorld.clone().invert(), W = b => qi.clone().multiply(b.getWorldQuaternion(new T.Quaternion())), rest = {}, near = {}, bones = {}, move = [], body = rig.bones.body.b;
+  for (const n in rig.bones) { rest[n] = W(rig.bones[n].b).invert(); near[n] = new T.Euler(); bones[n] = []; } const p0 = body.getWorldPosition(new T.Vector3()).applyMatrix4(inv);
+  const mix = new T.AnimationMixer(r); mix.clipAction(c).play(); const N = Math.max(8, Math.round(c.duration * (o.fps || 12))), R = v => Math.round(v * 1e4) / 1e4;
+  for (let k = 0; k <= N; k++) { const t = k / N * c.duration; mix.setTime(k === N ? (o.loop ? 0 : c.duration - 1e-4) : t); r.updateMatrixWorld(true); const d = {};
+    for (const n in rig.bones) d[n] = W(rig.bones[n].b).multiply(rest[n]);
+    for (const n in rig.bones) { let u = UP[n]; while (u && !d[u]) u = UP[u]; const e = new T.Euler().setFromQuaternion(u ? d[u].clone().invert().multiply(d[n]) : d[n]); bones[n].push([R(t), R(e.x), R(e.y), R(e.z)]); }
+    const v = body.getWorldPosition(new T.Vector3()).applyMatrix4(inv).sub(p0).divideScalar(rig.high); move.push([R(t), R(v.x), R(v.y), R(v.z)]); }
+  for (const n in bones) if (bones[n].every(q => Math.abs(q[1]) + Math.abs(q[2]) + Math.abs(q[3]) < .004)) delete bones[n];
+  const still = move.every(q => Math.abs(q[1]) + Math.abs(q[2]) + Math.abs(q[3]) < .004); return { animal: o.animal, action: o.action, seconds: R(c.duration), loop: !!o.loop, ...(still ? {} : { move }), bones };
+}; document.title = 'ready';
+</script>
