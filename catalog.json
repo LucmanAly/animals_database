@@ -1585,46 +1585,130 @@
    "food": "banana",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/monkey/idle.json",
+     "seconds": 5.55,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/monkey/walk.json",
+     "seconds": 1.08,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/monkey/run.json",
+     "seconds": 0.62,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/monkey/eat.json",
+     "seconds": 4.7,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/monkey/sleep.json",
+     "seconds": 4.5,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/monkey/special.json",
+     "seconds": 3.1,
+     "source": "Hand-authored in moves/group3.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Reach with one hand and curl the tail"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/monkey/call.mp3",
-     "seconds": 5.54,
-     "license": "CC BY 4.0",
-     "by": "ricardoemfield",
-     "url": "https://freesound.org/s/795413",
-     "public_ok": true
+     "seconds": 2.978,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "A playful trill",
+     "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/monkey/baby.mp3",
+     "seconds": 2.377,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "A soft rising squeak",
+     "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/monkey/eat.mp3",
+     "seconds": 3.239,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Crunching fruit",
+     "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/monkey/move.mp3",
+     "seconds": 3.422,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "A quick patter of hands and feet",
+     "source": "Designed sound effect, generated for this project"
     }
    },
    "look_at": [],
-   "habitat": "jungle"
+   "habitat": "jungle",
+   "model": "test_models/monkey.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/monkey.glb",
+    "map": "maps/monkey.json",
+    "by": "Mint olive baboon, AI-assisted mesh aligned and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://mint.gg/free-3d-models/olive-baboon",
+    "public_ok": true
+   },
+   "voice": {
+    "status": "draft",
+    "file": "animals/monkey/voice.mp3",
+    "seconds": 8.046,
+    "by": "OpenAI Sound",
+    "license": "Original AI output",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "public_ok": true,
+    "what": "I got it! I got it! Oops! I caught my own tail!",
+    "source": "Synthetic character performance"
+   }
   },
   {
    "id": "fennec",

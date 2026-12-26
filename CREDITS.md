@@ -146,7 +146,18 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Camel, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Camel, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Camel, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
-- Monkey, call: ricardoemfield, CC BY 4.0, https://freesound.org/s/795413
+- Monkey model: Mint olive baboon, AI-assisted mesh aligned and rigged here, CC0 1.0, https://mint.gg/free-3d-models/olive-baboon
+- Monkey dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Monkey, idle: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Monkey, walk: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Monkey, run: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Monkey, eat: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Monkey, sleep: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Monkey, special: Hand-authored in moves/group3.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Monkey, call: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Monkey, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Monkey, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Monkey, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Fennec fox, call: Eosin-Y, public domain, https://commons.wikimedia.org/wiki/File:Fennec_Singing.ogg
 - Hen, call: pillonoise, CC BY, https://freesound.org/s/164216
 - Eagle, call: CCCanary, CC0, https://freesound.org/s/350753

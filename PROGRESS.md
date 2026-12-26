@@ -3,7 +3,7 @@
 **Now:** group 3 in progress. Luqman requested group 3 on 2026-12-26. Group 1 version 2 remains unapproved.
 
 ## Group 3
-30 draft slots across giraffe, hippo, camel. Each has six original motion clips, four designed effects and a separate spoken line in the optional `voice` field.
+40 draft slots across giraffe, hippo, camel, monkey. Each has six original motion clips, four designed effects and a separate spoken line in the optional `voice` field.
 Calls and dialogue are synthetic story performances. No field recordings or Kirin motions were used.
 Run `python3 -m http.server` and open `view.html` for motions or `group3.html` for voices.
 
