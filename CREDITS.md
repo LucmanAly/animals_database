@@ -98,7 +98,18 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Zebra, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Zebra, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Zebra, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
-- Polar bear, call: U.S. National Park Service (grizzly, not polar), public domain, https://www.nps.gov/subjects/bears/sounds.htm
+- Polar bear model: Grab3D, AI-assisted mesh, aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/polar-bear/
+- Polar bear dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Polar bear, idle: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Polar bear, walk: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Polar bear, run: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Polar bear, eat: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Polar bear, sleep: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Polar bear, special: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Polar bear, call: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Polar bear, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Polar bear, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Polar bear, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Giraffe, call: see page, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Giraffe_Hum.oga
 - Camel, call: Erdie, CC BY 4.0, https://freesound.org/s/57181
 - Monkey, call: ricardoemfield, CC BY 4.0, https://freesound.org/s/795413

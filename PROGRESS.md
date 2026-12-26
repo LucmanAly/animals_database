@@ -1,9 +1,9 @@
 # Progress
 
-**Now:** group 2 in progress. Luqman requested group 2 on 2026-12-26. Group 1 version 2 remains unapproved.
+**Now:** waiting for OK on group 2. Luqman requested group 2 on 2026-12-26. Group 1 version 2 remains unapproved.
 
 ## Group 2
-40 draft slots across cow, sheep, goat, zebra. New walks use original poses and the foot solver. No Kirin data was used.
+50 draft slots across cow, sheep, goat, zebra, bear. New walks use original poses and the foot solver. No Kirin data was used.
 Each animal has its own model and map. Open `view.html` for motions and `group2.html` for sound after starting a local HTTP server.
 The optional `voice` field sits outside the ten slots. The cow has a performed moo only. Other dialogue is synthetic.
 The sheep and goat calls are edited recordings. Their young voices are pitch effects. Remaining effects are synthetic foley.
