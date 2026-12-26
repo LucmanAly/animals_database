@@ -4,6 +4,11 @@ import json, os, sys
 R = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(R + '/catalog.json')); bad = []; G = {}
 for a in D['animals']:
     g = G.setdefault(a['group'], dict(ids=[], full=0, ready=0, draft=0, held=0, quiet=0)); g['ids'].append(a['id'])
+    for field in ('model_credit','voice'):
+        item = a.get(field)
+        if not item or item.get('status') == 'missing': continue
+        if not (item.get('public_ok') and item.get('license') and item.get('url') and os.path.isfile(os.path.join(R,item.get('file','')))):
+            bad.append(a['id'] + ' invalid ' + field)
     for kind in ('motions', 'sounds'):
         for name, x in a[kind].items():
             w = f"{a['id']} {name} ({kind})"; g['full'] += 1; s = x['status']
@@ -29,6 +34,11 @@ print('all:', sum(g['ready'] for g in G.values()), 'ready of', sum(g['full'] for
 if '--credits' in sys.argv:
     L = ['# Credits', '', 'Made by check.py from catalog.json. Keep these with any public copy, video or game that uses the files.', '', '- Animals lion, tiger, horse and arctic fox (`test_models/lion.glb`, `tiger.glb`, `horse.glb`, `fox.glb`): Grab3D, CC0 1.0, https://grab3d.com . The still models (lion, tiger, Arabian horse, arctic wolf) are AI-assisted: made with the image-to-3D tool Meshy and cleaned in Blender by Grab3D. Straightened, given bones, mouth and eyelids here; the arctic fox was shaped here from the wolf. Shops that ask about AI content (for example Steam) want to know this', '- Test animals fox_simple, dog, horse_simple, eagle, snake, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app', '- Test animal elephant: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender', '']
     for a in D['animals']:
+        if a.get('model_credit'):
+            L.append(f"- {a['name']} model: {a['model_credit']['by']}, {a['model_credit']['license']}, {a['model_credit']['url']}")
+        if a.get('voice', {}).get('file'):
+            v = a['voice']
+            L.append(f"- {a['name']} dialogue: {v['by']}, {v['license']}, {v['url']}")
         for kind in ('motions', 'sounds'):
             for name, x in a[kind].items():
                 if x['status'] in ('ready', 'draft'): L.append(f"- {a['name']}, {name}: {x.get('by') or x.get('source') or 'author on the linked page'}, {x['license']}, {x['url']}")

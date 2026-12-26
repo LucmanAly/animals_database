@@ -20,6 +20,8 @@ window.clip = async f => { c = await (await fetch(f)).json(); for (const p of pr
 window.food = (kind, z) => { const add = (geo, col, p) => { const e = new T.Mesh(geo, new T.MeshStandardMaterial({ color: col, roughness: .8 })); e.position.set(...p.map(v => v * high)); e.castShadow = true; s.add(e); props.push(e); };
   if (kind === 'meat') { add(new T.SphereGeometry(.09 * high, 16, 12).scale(1.1, .6, 1.3), '#a8332a', [0, .05, z]); add(new T.CapsuleGeometry(.02 * high, .16 * high, 4, 8).rotateZ(1.3), '#f3ead8', [.12, .06, z]); }
   if (kind === 'berries') for (let i = 0; i < 12; i++) add(new T.SphereGeometry(.022 * high, 10, 8), '#b3224a', [Math.cos(i * 2.4) * .02 * i * .5, .02, z + Math.sin(i * 2.4) * .02 * i * .5]);
+  if (kind === 'fish') add(new T.SphereGeometry(.085*high,18,12).scale(1,.85,2.6),'#529db2',[0,.07,z]);
+  if (kind === 'leaves') for(let i=0;i<30;i++)add(new T.SphereGeometry(.025*high,8,6).scale(1,6,1).rotateZ(.42*Math.sin(i)),'#77ac3a',[.12*Math.cos(i),.137,z+.12*Math.sin(i)]);
   if (kind === 'grass') for (let i = 0; i < 70; i++) add(new T.ConeGeometry(.007 * high, .2 * high, 4).translate(0, .1 * high, 0), i % 2 ? '#4f8a35' : '#6aa545', [Math.cos(i * 2.4) * .022 * Math.sqrt(i) , 0, z + Math.sin(i * 2.4) * .022 * Math.sqrt(i)]); };
 window.shot = (t, name, act, sound, note, fade = 1, far = 1, close = 0) => {
   play(rig, c, t); const go = c.stride ? c.stride * high * t / c.seconds : 0, D = len * 8; for (const e of tufts.children) e.position.z = ((e.userData.z - go + D * 100.5) % D) - D / 2;

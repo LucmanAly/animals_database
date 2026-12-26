@@ -8,6 +8,7 @@ from playwright.sync_api import sync_playwright
 R = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(R + '/catalog.json')); FPS = 24
 # model, food on the ground and how far ahead it lies, the movement that the call belongs to, a note on the screen
 SHOW = dict(lion=('lion', 'meat', 1.05, 'special', ''), tiger=('tiger', 'meat', 1.05, 'idle', ''), elephant=('elephant', '', 0, 'special', ''), horse=('horse', 'grass', .62, 'special', ''), fox=('fox', 'berries', 1.2, 'idle', ''))
+SHOW.update(cow=('cow','grass',.79,'special',''), sheep=('sheep','grass',.59,'idle',''), goat=('goat','leaves',.71,'idle',''), zebra=('zebra','grass',.52,'special',''), bear=('bear','fish',.97,'idle',''))
 SECONDS = dict(idle=5.0, walk=3.0, run=2.6, eat=4.0, sleep=2.6, special=4.6); NAMES = dict(idle='Standing', walk='Walking', run='Running', eat='Eating', sleep='Sleeping')
 def close(t): u = min(1, max(0, (t - 2.4) / 1.2)); return 1 - u * u * (3 - 2 * u)  # begins at the face, then shows the whole animal
 class H(http.server.SimpleHTTPRequestHandler):
@@ -27,7 +28,7 @@ def one(a, url, folder, stills):
             for kind, s in S: cues.append((at + (.9 if act == 'special' else .3 if kind == 'call' else 0), s['file'], T, kind))
             says = '' if not S else {'call': 'call'}.get(S[0][0], S[0][1].get('what', '')); start = 2. if act == 'eat' and a['id'] == 'elephant' else 0
             for i in (([12] if act == 'idle' else [int(T * FPS * .45)]) if stills else range(round(T * FPS))):
-                e = i / FPS; g.evaluate('a=>shot(...a)', [e + (start + 2.5 if start else 0), a['name'], NAMES.get(act, m.get('what', '').capitalize()), says, note, min(1, e / .25 + .15) if act == 'idle' else 1, 1.3 if (a['id'], act) == ('horse', 'special') else 1, close(e) if act == 'idle' else 0])  # the rearing horse needs more room
+                e = i / FPS; g.evaluate('a=>shot(...a)', [e + (start + 2.5 if start else 0), a['name'], NAMES.get(act, m.get('what', '').capitalize()), says, note, min(1, e / .25 + .15) if act == 'idle' else 1, 1.3 if (a['id'], act) in [('horse','special'),('goat','special')] else 1, close(e) if act == 'idle' else 0])  # the rearing horse needs more room
                 open(f'{folder}/{a["id"]}_{k:05d}.jpg', 'wb').write(base64.b64decode(g.evaluate('pic()').split(',')[1])); k += 1
             at += round(T * FPS) / FPS
     print(a['id'], k, 'pictures', flush=True); return a['id'], k, at, cues

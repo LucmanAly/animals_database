@@ -26,6 +26,8 @@ A = dict(
   legs=dict(front_leg=(.12, .43, .36), front_elbow=(.12, .31, .27), front_knee=(.12, .13, .345), front_foot=(.12, .04, .39), back_leg=(.11, .50, -.27), back_knee=(.13, .35, -.21), back_hock=(.13, .17, -.42), back_foot=(.13, .04, -.33)),
   breast=((.50, .46), (.36, .40)), ear=((.10, .90, .585), (.115, .98, .60)), mouth=[(.79, .657), (.745, .660), (.68, .688)], hinge=(.60, .735), rise=.006, under=.60, eye=(.066, .817, .022, .016), look=(.45, 0, 1), axis='x', teeth=.013, tongue=.6))
 
+from group2 import A as group2
+A.update(group2)
 def pull(v, bone, seg, high):
     """1 on the leg itself, fading to 0 on belly, chest and mane: a leg moves only the skin near it. The rump goes along with the thigh"""
     d = np.full(len(v), 9.); size = high / 1.75
@@ -119,7 +121,7 @@ def build(a):
     k = np.linspace(0, 1, 7); z = cz + .002 * size + (hz - cz) * k  # and further back, to the hinge
     for g in (-1, 1): q = np.stack([g * half * (.8 - .3 * k), np.interp(z, zs, ys), z], 1); P.grid(np.stack([q, q]), dark * 1.2, ['head'] * 7 + ['jaw'] * 7)
     ivory = np.array([.93, .89, .78]); L = c['teeth']; at = lambda k, inn: E[int(round(20 + 20 * k))] * [1 - inn, 1, 1] + [0, 0, -(E[int(round(20 + 20 * k)), 2] - cz) * inn]
-    if a == 'horse':
+    if a in ('horse','goat','sheep','cow','zebra'):
         for bone, sg in (('head', -1), ('jaw', 1)):
             for k in np.linspace(-.42, .42, 6): P.spike(at(k, .34 if sg < 0 else .55) + [0, -sg * L * (.8 if sg < 0 else -.1), 0], sg, .0095, L, ivory * .95, bone, 6)
     else:
@@ -133,10 +135,10 @@ def build(a):
     ex, ey, rw, rh = c['eye']; mesh = trimesh.Trimesh(v, f, process=False); tex = Image.open(f'{HERE}/work/{a}_color.jpg').convert('RGB'); px = np.asarray(tex); tr = cKDTree(v); out = np.array(c['look'], float); out /= np.linalg.norm(out)
     for sd, k in (('l', 1), ('r', -1)):
         o = out * [k, 1, 1]; r = np.cross([0, 1, 0], o); r /= np.linalg.norm(r); up = np.cross(o, r); g = c.get('at', {}).get(sd, (0, 0))
-        base = np.array([k * ex, ey, 0.]); base[2] = v[(np.abs(v[:, 0] - k * ex) < .02 * size) & (np.abs(v[:, 1] - ey) < .02 * size) & (v[:, 2] > J['head'][2])][:, 2].max(); R1, TH = np.linspace(0, 1, 13), np.linspace(0, 2 * np.pi, 33); X = lambda q, th, e=1: base + np.outer(np.cos(th) * rw * q * e, r) + np.outer(np.sin(th) * rh * q * e, up)
+        base = np.array([k * ex, ey, 0.]); base[2] = c.get('eye_z') or v[(np.abs(v[:, 0] - k * ex) < .02 * size) & (np.abs(v[:, 1] - ey) < .02 * size) & (v[:, 2] > J['head'][2])][:, 2].max(); R1, TH = np.linspace(0, 1, 13), np.linspace(0, 2 * np.pi, 33); X = lambda q, th, e=1: base + np.outer(np.cos(th) * rw * q * e, r) + np.outer(np.sin(th) * rh * q * e, up)
         def hit(q): loc, ray, tri = mesh.ray.intersects_location(q + o * .25 * size, np.tile(-o, (len(q), 1)), multiple_hits=False); y = np.full(q.shape, np.nan); y[ray] = loc; ti = np.full(len(q), -1); ti[ray] = tri; return y, ti
         G = np.stack([X(q, TH) for q in R1]).reshape(-1, 3); H, _ = hit(G); H = np.where(np.isnan(H), G, H).reshape(13, 33, 3)
-        y, ti = hit(G + up * rh * c.get('from', 2.1)); w = trimesh.triangles.points_to_barycentric(v[f[ti]], y); t = (uv[f[ti]] * w[..., None]).sum(1); X0, Y0 = (t[:, 0] % 1 * px.shape[1]).astype(int), ((1 - t[:, 1] % 1) * px.shape[0]).astype(int)  # the lid gets the coat from beside the eye
+        y, ti = hit(G + up * rh * c.get('from', 2.1)); y = np.nan_to_num(y); w = trimesh.triangles.points_to_barycentric(v[f[ti]], y); t = (uv[f[ti]] * w[..., None]).sum(1); X0, Y0 = (t[:, 0] % 1 * px.shape[1]).astype(int), ((1 - t[:, 1] % 1) * px.shape[0]).astype(int)  # the lid gets the coat from beside the eye
         col = np.stack([px[max(0, j - 3):j + 4, max(0, i - 3):i + 4].reshape(-1, 3).mean(0) for i, j in zip(X0, Y0)]).reshape(13, 33, 3) / 255. * .9; col = np.tile(c['lid'], (13, 33, 1)) * 1. if 'lid' in c else col
         q, low = R1[:, None], np.maximum(0, -np.sin(TH))[None]; col = col * (1 - .85 * step(q, .64, .80) * step(low, .15, .6))[..., None]  # line of the lashes
         dep = (H - base) @ o; k = np.exp(-((R1[:, None] - R1) / .15) ** 2); dep = (k / k.sum(1, keepdims=True)) @ dep; H = H + o * (np.maximum(dep - (H - base) @ o, 0) + .004 * size * step(1 - q, -.3, .25) + .002 * size * (1 - q * q))[..., None]

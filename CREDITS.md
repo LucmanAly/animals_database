@@ -51,7 +51,17 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Arctic fox, call: gadzooks (red fox), CC0, https://freesound.org/s/397655
 - Arctic fox, eat: jmcv, CC0, https://freesound.org/s/382007
 - Arctic fox, move: HighPeakEmma, CC0, https://freesound.org/s/670680
-- Cow, call: see page, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Single_Cow_Moo.ogg
+- Cow model: Grab3D, AI-assisted mesh, aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/cow/
+- Cow, idle: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Cow, walk: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Cow, run: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Cow, eat: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Cow, sleep: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Cow, special: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Cow, call: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Cow, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Cow, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Cow, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Sheep, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg
 - Goat, call: Technopeasant, CC0, https://opengameart.org/content/baby-animals-sounds-pack
 - Zebra, call: Peet J van Eeden, CC BY 3.0, https://opengameart.org/content/zebra-whinny

@@ -522,56 +522,125 @@
    "food": "grass",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/cow/idle.json",
+     "seconds": 5.55,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "held",
+     "status": "draft",
      "file": "animals/cow/walk.json",
-     "source": "Kirin / AiM3D (ECCV 2026), averaged step cycle, no clip included",
-     "url": "https://github.com/briannlongzhao/kirin",
-     "license": "dataset licence not stated: ask the authors before public use",
-     "public_ok": false,
-     "made_from": "cow",
-     "clips": 6
+     "seconds": 1.56,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/cow/run.json",
+     "seconds": 0.86,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/cow/eat.json",
+     "seconds": 4.7,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/cow/sleep.json",
+     "seconds": 4.5,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/cow/special.json",
+     "seconds": 3.2,
+     "source": "Hand-authored in moves/group2.py using pose.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "A long moo and tail swish"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/cow/call.mp3",
-     "seconds": 2.05,
-     "license": "CC BY-SA 4.0",
-     "by": "see page",
-     "url": "https://commons.wikimedia.org/wiki/File:Single_Cow_Moo.ogg",
+     "seconds": 3.004,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
      "public_ok": true,
-     "note": "share-alike: look for a CC0 or CC BY one for videos"
+     "what": "A long, rounded moo",
+     "source": "Designed sound effect, generated for this project"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/cow/baby.mp3",
+     "seconds": 1.541,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Calf answering softly",
+     "source": "Designed sound effect, generated for this project"
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/cow/eat.mp3",
+     "seconds": 3.239,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Crunching grass",
+     "source": "Designed sound effect, generated for this project"
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/cow/move.mp3",
+     "seconds": 3.944,
+     "by": "OpenAI Sound",
+     "license": "Original AI output",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "public_ok": true,
+     "what": "Slowed and softened hoof clops",
+     "source": "Designed sound effect, generated for this project"
     }
    },
    "look_at": [
     "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
    ],
-   "habitat": "farm"
+   "habitat": "farm",
+   "model": "test_models/cow.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/cow.glb",
+    "map": "maps/cow.json",
+    "by": "Grab3D, AI-assisted mesh, aligned and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/cow/",
+    "public_ok": true
+   },
+   "voice": {
+    "status": "missing",
+    "note": "The cow performs a nonverbal moo. There is no spoken line."
+   }
   },
   {
    "id": "sheep",

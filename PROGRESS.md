@@ -1,6 +1,13 @@
 # Progress
 
-**Now:** waiting for OK on group 1 (second version). Do not begin group 2 before Luqman says OK.
+**Now:** group 2 in progress. Luqman requested group 2 on 2026-12-26. Group 1 version 2 remains unapproved.
+
+## Group 2
+10 draft slots across cow. New walks use original poses and the foot solver. No Kirin data was used.
+Each animal has its own model and map. Open `view.html` for motions and `group2.html` for sound after starting a local HTTP server.
+The optional `voice` field sits outside the ten slots. The cow has a performed moo only. Other dialogue is synthetic.
+The sheep and goat calls are edited recordings. Their young voices are pitch effects. Remaining effects are synthetic foley.
+The young animals shown in the review are scaled adults. Fur is fixed. Check the folded legs and paw contact in particular.
 
 ## Group 1
 Luqman on the first version (2026-12-26): apart from the elephant the animals looked misshapen (faces, proportions, tails), redo them. Lion, tiger, horse and fox now have realistic bodies of their own, and all their 24 movements were made again by hand for these bodies. All filled places are `draft`.
@@ -16,7 +23,7 @@ Weak:
 - elephant sleep: it kneels on its belly, the back feet stick out behind
 - stand-in sounds are named as such in `"what"` in the catalog
 
-## Notes
+## Group 1 notes at the time of the first review
 - The four new models are CC0 but AI-assisted (see CREDITS.md).
 - The older simple fox and horse are now `fox_simple` and `horse_simple`, with the maps `fox_rig` and `horse_rig`. Clips made for them still play.
 - Baby sounds: no free real recordings of a lion cub, tiger cub, elephant calf, foal or fox cub on freesound.org. Archive.org had only non-commercial or no-derivatives files. Wikimedia Commons limits searches and could not be searched well.
