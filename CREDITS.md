@@ -342,6 +342,16 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Walrus, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Walrus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Walrus, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Dolphin model: Grab3D dolphin (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/dolphin/
+- Dolphin, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Dolphin, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Dolphin, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Dolphin, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Dolphin, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Dolphin, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Dolphin, call: ZooSpensefull.com, CC BY 3.0, https://opengameart.org/content/dolphin-sounds
+- Dolphin, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Dolphin, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Dolphin, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Bat, call: see page, CC BY 2.5, https://commons.wikimedia.org/?curid=1090653
 - Bee, call: YleArkisto, CC BY 4.0, https://freesound.org/s/263673
