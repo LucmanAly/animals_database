@@ -498,3 +498,15 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Triceratops, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Triceratops, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Triceratops, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Stegosaurus model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Stegosaurus dialogue: Animal Database with OpenAI Sound, Original AI-generated narration, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Stegosaurus, walk: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Stegosaurus, run: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Stegosaurus, idle: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Stegosaurus, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Stegosaurus, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Stegosaurus, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Stegosaurus, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Stegosaurus, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Stegosaurus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Stegosaurus, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py

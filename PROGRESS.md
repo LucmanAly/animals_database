@@ -4,6 +4,7 @@ Phases 2–8 are built and ready for review on `remaining-animals`. Only group 2
 
 ## New drafts · December 27, 2026
 
+- Stegosaurus · tail spikes. Six actions, four imagined effects and a narrated introduction.
 - Triceratops · horn sweep. Six actions, four imagined effects and a narrated introduction.
 - Tyrannosaurus rex · jaw display. Six actions, four imagined effects and a narrated introduction.
 - Rebuilt the walrus with a continuous tapered body, paired muzzle pads, swept whiskers, bent tusks and articulated flippers. Travel clips depict swimming.
