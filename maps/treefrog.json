@@ -1,0 +1,9 @@
+{
+ "body": "body",
+ "head": "head",
+ "jaw": "jaw",
+ "front_leg_r": "front_leg_r",
+ "back_leg_r": "back_leg_r",
+ "front_leg_l": "front_leg_l",
+ "back_leg_l": "back_leg_l"
+}
