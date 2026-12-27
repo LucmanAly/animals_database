@@ -2703,42 +2703,117 @@
    "food": "fish",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/pelican/idle.json",
+     "seconds": 4.4,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/pelican/walk.json",
+     "seconds": 1.23,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/pelican/run.json",
+     "seconds": 0.635,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/pelican/eat.json",
+     "seconds": 3.6,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/pelican/sleep.json",
+     "seconds": 5,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/pelican/special.json",
+     "seconds": 3.7,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Pouch stretch"
     }
    },
    "sounds": {
     "call": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/pelican/call.mp3",
+     "what": "Illustrative call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.37
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/pelican/baby.mp3",
+     "what": "Young call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 2.247
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/pelican/eat.mp3",
+     "what": "Feeding (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 2.9
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/pelican/move.mp3",
+     "what": "Movement (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.03
     }
    },
    "look_at": [
     "starter/mesh2motion/bird: take-off, flap, glide, land, hop, walk, idle"
    ],
-   "habitat": "beach"
+   "habitat": "beach",
+   "model": "test_models/pelican.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/pelican.glb",
+    "map": "maps/pelican.json",
+    "by": "Animal Database, original procedural model",
+    "license": "CC0 1.0",
+    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
+    "public_ok": true
+   }
   },
   {
    "id": "meerkat",

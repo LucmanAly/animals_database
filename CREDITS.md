@@ -247,6 +247,17 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Flamingo, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Flamingo, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Flamingo, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Pelican model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
+- Pelican, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Pelican, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Pelican, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Pelican, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Meerkat, call: jimipoo32, CC BY 3.0, https://freesound.org/s/489874
 - Tortoise, call: TheKingOfGeeks360, CC0, https://freesound.org/s/871251
 - Sea lion, call: designerschoice, recorded by Kylie Judy, CC BY 4.0, https://freesound.org/s/864106
