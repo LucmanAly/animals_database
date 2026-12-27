@@ -3673,8 +3673,8 @@
     "idle": {
      "status": "draft",
      "file": "animals/walrus/idle.json",
-     "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "seconds": 4.6,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -3682,8 +3682,8 @@
     "walk": {
      "status": "draft",
      "file": "animals/walrus/walk.json",
-     "seconds": 2.5,
-     "source": "Original animation, rigging/wild.py",
+     "seconds": 2.42,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -3691,8 +3691,8 @@
     "run": {
      "status": "draft",
      "file": "animals/walrus/run.json",
-     "seconds": 1.39,
-     "source": "Original animation, rigging/wild.py",
+     "seconds": 1.28,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -3701,21 +3701,21 @@
      "status": "draft",
      "file": "animals/walrus/eat.json",
      "seconds": 3.6,
-     "source": "Original animation with contact and timing pass, rigging/refine.py",
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
      "food_xyz": [
-      -0.000308,
-      0.254752,
-      0.639035
+      0.000986,
+      0.15448,
+      0.743874
      ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/walrus/sleep.json",
-     "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "seconds": 5.5,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -3723,12 +3723,12 @@
     "special": {
      "status": "draft",
      "file": "animals/walrus/special.json",
-     "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "seconds": 4.06,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
-     "what": "Tusk lift"
+     "what": "Tusk display"
     }
    },
    "sounds": {
@@ -3780,9 +3780,9 @@
     "status": "draft",
     "file": "test_models/walrus.glb",
     "map": "maps/walrus.json",
-    "by": "Animal Database, original procedural model",
+    "by": "Animal Database, original sculpt and rig",
     "license": "CC0 1.0",
-    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
+    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/collection.py",
     "public_ok": true
    }
   },

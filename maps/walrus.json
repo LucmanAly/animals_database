@@ -6,6 +6,12 @@
  "tail": "tail",
  "lid_r": "lid_r",
  "lid_l": "lid_l",
+ "pad_r": "pad_r",
  "fin_r": "fin_r",
- "fin_l": "fin_l"
+ "paddle_r": "paddle_r",
+ "fluke_r": "fluke_r",
+ "pad_l": "pad_l",
+ "fin_l": "fin_l",
+ "paddle_l": "paddle_l",
+ "fluke_l": "fluke_l"
 }

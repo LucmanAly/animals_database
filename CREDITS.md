@@ -331,13 +331,13 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Sea lion, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sea lion, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Sea lion, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Walrus model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Walrus, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Walrus, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Walrus, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Walrus, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Walrus, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Walrus, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Walrus model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/collection.py
+- Walrus, idle: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Walrus, walk: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Walrus, run: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Walrus, eat: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Walrus, sleep: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Walrus, special: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Walrus, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Walrus, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Walrus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
