@@ -4,6 +4,7 @@ Phases 2–8 are built and ready for review on `remaining-animals`. Only group 2
 
 ## New drafts · December 27, 2026
 
+- Velociraptor · feather display. Six actions, four imagined effects and a narrated introduction.
 - Brachiosaurus · high reach. Six actions, four imagined effects and a narrated introduction.
 - Stegosaurus · tail spikes. Six actions, four imagined effects and a narrated introduction.
 - Triceratops · horn sweep. Six actions, four imagined effects and a narrated introduction.

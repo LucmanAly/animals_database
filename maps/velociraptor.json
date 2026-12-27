@@ -1,0 +1,22 @@
+{
+ "body": "body",
+ "tail": "tail",
+ "mid": "mid",
+ "tip": "tip",
+ "neck": "neck",
+ "throat": "throat",
+ "head": "head",
+ "jaw": "jaw",
+ "lid_r": "lid_r",
+ "lid_l": "lid_l",
+ "rearr": "rearr",
+ "rearshinr": "rearshinr",
+ "rearfootr": "rearfootr",
+ "armr": "armr",
+ "wristr": "wristr",
+ "rearl": "rearl",
+ "rearshinl": "rearshinl",
+ "rearfootl": "rearfootl",
+ "arml": "arml",
+ "wristl": "wristl"
+}
