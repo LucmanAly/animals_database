@@ -486,3 +486,15 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Tyrannosaurus rex, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Tyrannosaurus rex, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Tyrannosaurus rex, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Triceratops model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Triceratops dialogue: Animal Database with OpenAI Sound, Original AI-generated narration, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Triceratops, walk: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Triceratops, run: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Triceratops, idle: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Triceratops, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Triceratops, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Triceratops, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Triceratops, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Triceratops, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Triceratops, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Triceratops, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py

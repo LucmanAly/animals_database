@@ -5489,6 +5489,139 @@
     "seconds": 6.4,
     "what": "Here comes Tyrannosaurus rex. Look at those tiny arms!"
    }
+  },
+  {
+   "id": "triceratops",
+   "name": "Triceratops",
+   "group": 12,
+   "food": "leaves",
+   "motions": {
+    "walk": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "file": "animals/triceratops/walk.json",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py",
+     "source": "Original animation, rigging/dinosaurs.py",
+     "seconds": 1.78
+    },
+    "run": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "file": "animals/triceratops/run.json",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py",
+     "source": "Original animation, rigging/dinosaurs.py",
+     "seconds": 1.06
+    },
+    "idle": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "file": "animals/triceratops/idle.json",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py",
+     "source": "Original animation, rigging/dinosaurs.py",
+     "seconds": 4.46
+    },
+    "eat": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "file": "animals/triceratops/eat.json",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py",
+     "source": "Original animation, rigging/dinosaurs.py",
+     "seconds": 3.6,
+     "food_xyz": [
+      0.005483,
+      0.066709,
+      0.574163
+     ]
+    },
+    "sleep": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "file": "animals/triceratops/sleep.json",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py",
+     "source": "Original animation, rigging/dinosaurs.py",
+     "seconds": 5.82
+    },
+    "special": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "file": "animals/triceratops/special.json",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py",
+     "source": "Original animation, rigging/dinosaurs.py",
+     "seconds": 4.2,
+     "what": "Horn sweep"
+    }
+   },
+   "sounds": {
+    "call": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "by": "Animal Database sound design",
+     "file": "animals/triceratops/call.mp3",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py",
+     "what": "Imagined adult call (synthetic effect)",
+     "seconds": 4.2
+    },
+    "baby": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "by": "Animal Database sound design",
+     "file": "animals/triceratops/baby.mp3",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py",
+     "what": "Imagined juvenile call (synthetic effect)",
+     "seconds": 2.4
+    },
+    "eat": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "by": "Animal Database sound design",
+     "file": "animals/triceratops/eat.mp3",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py",
+     "what": "Bite and chewing (synthetic effect)",
+     "seconds": 3.6
+    },
+    "move": {
+     "status": "draft",
+     "license": "CC0 1.0",
+     "public_ok": true,
+     "by": "Animal Database sound design",
+     "file": "animals/triceratops/move.mp3",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py",
+     "what": "Footfalls (synthetic effect)",
+     "seconds": 3.56
+    }
+   },
+   "look_at": [],
+   "habitat": "prehistoric",
+   "model": "test_models/triceratops.glb",
+   "model_credit": {
+    "status": "draft",
+    "license": "CC0 1.0",
+    "public_ok": true,
+    "file": "test_models/triceratops.glb",
+    "map": "maps/triceratops.json",
+    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py",
+    "by": "Animal Database, original sculpt and rig"
+   },
+   "voice": {
+    "status": "draft",
+    "license": "Original AI-generated narration",
+    "public_ok": true,
+    "by": "Animal Database with OpenAI Sound",
+    "file": "animals/triceratops/voice.mp3",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "source": "Synthetic narration",
+    "seconds": 6.4,
+    "what": "Triceratops. Can you count all three horns?"
+   }
   }
  ]
 }
