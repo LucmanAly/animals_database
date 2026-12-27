@@ -1,4 +1,4 @@
-"""Run from the repository root with Python 3 and NumPy. Checks groups 5–11."""
+"""Run from the repository root with Python 3 and NumPy. Checks groups 5–12."""
 import json
 from pathlib import Path
 import struct
@@ -49,7 +49,7 @@ def validate(row):
     mapping = json.loads(Path(model['map']).read_text())
     assert names == set(mapping.values())
     expected = {'idle', 'special'}
-    if row['group'] < 9:
+    if row['group'] < 9 or row['group']==12:
         expected.update(('walk', 'run', 'eat', 'sleep'))
     assert set(row['motions']) == expected
     seen = set()
@@ -76,11 +76,11 @@ def validate(row):
 
 
 if __name__ == '__main__':
-    rows = [a for a in json.loads(Path('catalog.json').read_text())['animals'] if 5 <= a['group'] <= 11]
+    rows = [a for a in json.loads(Path('catalog.json').read_text())['animals'] if 5 <= a['group'] <= 12]
     for animal in rows:
         try:
             validate(animal)
         except Exception as exc:
             raise ValueError(animal['id']) from exc
-    assert len(set(a['id'] for a in rows)) == 31
+    assert len(set(a['id'] for a in rows)) == len(rows) == 31 + sum(r["group"]==12 for r in rows)
     print('Checked', len(rows), 'models and', sum(len(a['motions']) for a in rows), 'motion clips.')

@@ -4,8 +4,15 @@ Phases 2–8 are built and ready for review on `remaining-animals`. Only group 2
 
 ## New drafts · December 27, 2026
 
+- Tyrannosaurus rex · jaw display. Six actions, four imagined effects and a narrated introduction.
 - Rebuilt the walrus with a continuous tapered body, paired muzzle pads, swept whiskers, bent tusks and articulated flippers. Travel clips depict swimming.
 - Rebuilt the sloth with layered fur, a masked face, curved claws and four articulated grips on a single branch. Both travel cycles use planted grips.
+
+### Dinosaur review
+
+Open [the motion viewer](motion.html) and [the listening room](group12.html) via a local server. Group 12 additions are drafts. The new models, motion and synthesized foley are original. The spoken introductions are separate AI-generated narration, credited in the catalog. Colors, poses and dinosaur calls are artistic interpretations. Each character is framed independently. Fast travel is a quicker gait for the heavy quadrupeds. Rest is a crouch. Movement stays in place.
+
+Run `python rigging/dinosaurs.py` and `python moves/dinosaur_audio.py` to regenerate the dinosaurs and their four effects. Keep the separate narrator MP3s. Run `python check.py`, `python rigging/check_wild.py` and `python rigging/check_dinosaurs.py` to validate files, rigs, loops, contacts and feeding anchors.
 
 ## Contact, feeding and wing revision · December 27, 2026
 

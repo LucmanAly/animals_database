@@ -474,3 +474,15 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Coral, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Coral, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Coral, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Tyrannosaurus rex model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Tyrannosaurus rex dialogue: Animal Database with OpenAI Sound, Original AI-generated narration, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Tyrannosaurus rex, walk: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Tyrannosaurus rex, run: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Tyrannosaurus rex, idle: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Tyrannosaurus rex, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Tyrannosaurus rex, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Tyrannosaurus rex, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Tyrannosaurus rex, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Tyrannosaurus rex, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Tyrannosaurus rex, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Tyrannosaurus rex, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py

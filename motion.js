@@ -36,10 +36,26 @@ function draw(){
  cam.position.copy(focus).add(new V().setFromSphericalCoords(4,Math.PI/2-phi,theta));cam.lookAt(focus);
  renderer.render(scene,cam);$('seek').value=ct/clip.seconds*1000;
 }
-const effect=new Audio();
+const effect=new Audio(),listen=new Audio();
+let selected;
+function silence(){listen.pause();selected?.classList.remove('active');selected=null}
+listen.onended=silence;
+function soundMenu(row){
+ silence();$('audio').replaceChildren();
+ for(const [k,label] of Object.entries({voice:'Guide',call:'Call',baby:'Young',move:'Motion',eat:'Bite'})){
+  const entry=k==='voice'?row.voice:row.sounds?.[k];if(!entry?.file)continue;
+  const b=document.createElement('button');b.textContent='▷ '+label;b.title=entry.what;
+  b.onclick=async()=>{
+   const stop=selected===b;silence();effect.pause();if(stop)return;
+   selected=b;b.classList.add('active');listen.src=entry.file;
+   try{await listen.play()}catch(e){if(selected===b){silence();$('info').textContent='Could not play this sound.'}}
+  };
+  $('audio').append(b);
+ }
+}
 $('hear').onclick=async()=>{
  if(!clip||act!=='eat')return;
- effect.src=rows[index].feeding||rows[index].sounds.eat.file;
+ silence();effect.src=rows[index].feeding||rows[index].sounds.eat.file;
  ct=0;$('speed').value='1';paused(false);
  try{await effect.play()}catch{$('info').textContent='Audio playback is unavailable in this browser.'}
 };
@@ -58,7 +74,7 @@ async function show(i,a){
  effect.pause();$('hear').hidden=a!=='eat';
  index=(i+rows.length)%rows.length;pick.value=index;
  const row=rows[index],id=row.id,sea=swim.includes(id),air=fly.includes(id);
- act=a;clip=null;ct=0;$('msg').textContent='Loading…';$('count').textContent=String(index+1).padStart(2,'0')+' / '+rows.length;
+ soundMenu(row);act=a;clip=null;ct=0;$('msg').textContent='Loading…';$('count').textContent=String(index+1).padStart(2,'0')+' / '+rows.length;
  stage.className=sea?'sea':air?'sky':'';
  props?.dispose();
  if(model){
@@ -68,7 +84,7 @@ async function show(i,a){
  }
  actions.replaceChildren();
  const gait=sea?['Swim','Burst']:air?['Fly','Fast flight']:id==='sloth'?['Climb','Reach']:id==='snake'?['Slither','Faster']:['Walk','Run'];
- const labels={walk:gait[0],run:gait[1],eat:'Feed',idle:'Idle',sleep:'Rest',special:'Special'};
+ const labels={walk:gait[0],run:gait[1],eat:'Feed',idle:'Idle',sleep:'Rest',special:row.group===12?row.motions.special.what:'Special'};
  for(const k in labels){
   const el=document.createElement('button');el.textContent=labels[k];el.className=a===k?'active':'';el.setAttribute('aria-pressed',String(a===k));el.onclick=()=>show(index,k);actions.append(el)
  }
@@ -82,6 +98,7 @@ async function show(i,a){
  if(c.meal)box.expandByPoint(new V(...c.meal.location));
  focus=box.getCenter(new V());const size=box.getSize(new V());
  span=Math.max(...size.toArray())*1.28;
+ if(row.group===12)span*=.915;
  if(sea&&a==='special')span*=1.17;
  if(a==='eat'&&['ostrich','flamingo','pelican'].includes(id))focus.z+=.065;
  if(id==='sloth')span*=1.06;
@@ -103,9 +120,9 @@ canvas.onlostpointercapture=()=>drag=null;
 $('seek').oninput=e=>{if(!clip)return;paused(true);ct=Number(e.target.value)*clip.seconds/1000;draw()};
 $('play').onclick=()=>paused(running);$('next').onclick=()=>show(index+1,act);$('prev').onclick=()=>show(index-1,act);
 pick.onchange=()=>show(Number(pick.value),act);
-window.study={show,seek:f=>{paused(true);ct=f*clip.seconds;draw()},angle:(t,p)=>{theta=t;phi=p;draw()},duration:()=>clip?.seconds};
+window.study={show,zoom:z=>{span/=z;draw()},seek:f=>{paused(true);ct=f*clip.seconds;draw()},angle:(t,p)=>{theta=t;phi=p;draw()},duration:()=>clip?.seconds};
 async function init(){
- rows=window.packed|| (await catalog('catalog.json')).animals.filter(a=>a.group>=5&&a.group<=8);
+ rows=window.packed|| (await catalog('catalog.json')).animals.filter(a=>(a.group>=5&&a.group<=8)||a.group===12);
  rows.forEach((r,i)=>pick.add(new Option(r.name,i)));
  $('lic').textContent=window.licenseText||'Three.js · MIT';
  await show(Math.max(0,rows.findIndex(r=>r.id==='tortoise')),'walk');requestAnimationFrame(frame)

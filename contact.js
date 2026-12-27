@@ -1,4 +1,4 @@
-// Optional accessories for the calibrated group 5–8 clips. Construct with the
+// Optional accessories for the calibrated group 5–8 and 12 clips. Construct with the
 // model in its neutral pose. Call update after play() and dispose on unload.
 import * as T from 'three';
 const V=T.Vector3;
@@ -24,7 +24,11 @@ export function attachments(scene,rig,clip) {
   joint=rig.bones[meal.bone].b;
   local=joint.worldToLocal(new V(...point));
   at=new V(...location);
-  if(kind==='fish'){
+  if(kind==='meat'){
+   pod(0x994031,0,0,0,.95,.61,.8);
+   pod(0xdf9370,-.05,.336,0,.82,.355,.727);
+   pod(0xf7cf9d,-.33,.617,0,.22,.102,.52);
+  }else if(kind==='fish'){
    pod(0x5cabb6,0,0,0,.41,.45,1.09);pod(0xb4e0d4,0,-.2,0,.332,.27,.91);
    for(const s of [-1,1]){
     pod(0x246481,0,s*.26,1.17,.11,.23,.561).rotation.x=-s*.54;
@@ -59,8 +63,13 @@ export function attachments(scene,rig,clip) {
   }else if(kind==='clam'){
    for(const s of [-1,1])pod(s<0?0xc68568:0xffc394,0,s*.1,0,.81,.27,.783);
   }else pod(kind==='egg'?0xfff1db:0xd5513d,0,0,0,.75,.86,.713);
-  if(['ostrich','meerkat','snake','tortoise'].includes(clip.animal)){
-   const h=Math.max(.005,at.y-size*({seed:.36,egg:.854,beetle:.41,leaf:.061}[kind]||.5));
+  if(['brachiosaurus','stegosaurus','triceratops','ankylosaurus'].includes(clip.animal)){
+   const h=at.y;
+   shape(tray,0x657444,[at.x,h*.5,at.z+.022],[.009,h,.009],0,new T.CylinderGeometry(1,1.33,1,10));
+   for(let i=0;i<4;i++)shape(tray,i%2?0x497137:0x749144,[at.x+(i%2?.043:-.043),h*(.3+.125*i),at.z+.043],[.071,.009,.024],i%2?.29:-.29);
+  }
+  if(['trex','velociraptor','ostrich','meerkat','snake','tortoise'].includes(clip.animal)){
+   const h=Math.max(.005,at.y-size*({seed:.36,egg:.854,beetle:.41,leaf:.061,meat:.59}[kind]||.5));
    const radius=kind==='egg'?.053:.095;
    shape(tray,0xa87742,[at.x,h*.5,at.z],[radius,h,radius],0,new T.CylinderGeometry(1,1.12,1,24));
    shape(tray,0xe5b46e,[at.x,h,at.z],[radius,.0022,radius]);
