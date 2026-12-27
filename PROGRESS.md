@@ -15,9 +15,11 @@ Phases 2–8 are built and ready for review on `remaining-animals`. Only group 2
 
 ### Dinosaur review
 
-Open [the motion viewer](motion.html) and [the listening room](group12.html) via a local server. Group 12 additions are drafts. The new models, motion and synthesized foley are original. The spoken introductions are separate AI-generated narration, credited in the catalog. Colors, poses and dinosaur calls are artistic interpretations. Each character is framed independently. Fast travel is a quicker gait for the heavy quadrupeds. Rest is a crouch. Movement stays in place.
+All six dinosaurs and both replacements are built and tested, pending review. The 48 animations rendered in the standalone viewer. All 38 audio clips played in the listening page. Tests sampled foot positions across both gaits and verified food contacts. The largest measured dinosaur stance drift was 0.000022 model units. The review film runs 112.7 seconds, with dinosaurs starting at 27.5 seconds. The separate review files are Animal-Islands-Review.mp4, New-Cast.html and Cast-Listening.html.
 
-Run `python rigging/dinosaurs.py` and `python moves/dinosaur_audio.py` to regenerate the dinosaurs and their four effects. Keep the separate narrator MP3s. Run `python check.py`, `python rigging/check_wild.py` and `python rigging/check_dinosaurs.py` to validate files, rigs, loops, contacts and feeding anchors.
+Open [the motion viewer](motion.html) and [the listening room](group12.html) via a local server. Group 12 additions are drafts. The new models, motion and synthesized foley are original. The adult and juvenile vocalizations and guide narration use OpenAI Sound, credited in the catalog. These sounds are invented. The sloth and walrus retain their existing sound sets. Colors, poses and dinosaur calls are artistic interpretations. Each character is framed independently. Fast travel is a quicker gait for the heavy quadrupeds. Rest is a crouch. Movement stays in place.
+
+Run `python rigging/dinosaurs.py` and `python moves/dinosaur_audio.py` to regenerate the dinosaurs, movement and feeding effects. Keep the separate narrator, adult call and juvenile call MP3s. Run `python check.py`, `python rigging/check_wild.py` and `python rigging/check_dinosaurs.py` to validate files, rigs, loops, contacts and feeding anchors.
 
 ## Contact, feeding and wing revision · December 27, 2026
 

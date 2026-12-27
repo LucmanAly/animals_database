@@ -482,8 +482,8 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Tyrannosaurus rex, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Tyrannosaurus rex, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Tyrannosaurus rex, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
-- Tyrannosaurus rex, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
-- Tyrannosaurus rex, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Tyrannosaurus rex, call: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Tyrannosaurus rex, baby: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Tyrannosaurus rex, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Tyrannosaurus rex, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Triceratops model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
@@ -494,8 +494,8 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Triceratops, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Triceratops, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Triceratops, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
-- Triceratops, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
-- Triceratops, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Triceratops, call: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Triceratops, baby: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Triceratops, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Triceratops, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Stegosaurus model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
@@ -506,8 +506,8 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Stegosaurus, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Stegosaurus, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Stegosaurus, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
-- Stegosaurus, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
-- Stegosaurus, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Stegosaurus, call: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Stegosaurus, baby: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Stegosaurus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Stegosaurus, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Brachiosaurus model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
@@ -518,8 +518,8 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Brachiosaurus, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Brachiosaurus, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Brachiosaurus, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
-- Brachiosaurus, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
-- Brachiosaurus, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Brachiosaurus, call: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Brachiosaurus, baby: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Brachiosaurus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Brachiosaurus, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Velociraptor model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
@@ -530,8 +530,8 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Velociraptor, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Velociraptor, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Velociraptor, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
-- Velociraptor, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
-- Velociraptor, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Velociraptor, call: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Velociraptor, baby: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Velociraptor, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Velociraptor, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Ankylosaurus model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
@@ -542,7 +542,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Ankylosaurus, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Ankylosaurus, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
 - Ankylosaurus, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
-- Ankylosaurus, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
-- Ankylosaurus, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Ankylosaurus, call: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Ankylosaurus, baby: Animal Database with OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Ankylosaurus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Ankylosaurus, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
