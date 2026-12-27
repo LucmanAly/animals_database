@@ -41,7 +41,7 @@ Inside a group, do not stop for small questions: choose, and note it.
 - `make_film.py` and `film.html`: the film of a group. `python3 make_film.py 1 OUT.mp4`.
 - `make_sound.py`: cuts a sound and brings it to -19 LUFS. `sounds/eat/`: eating sounds that animals share.
 - `check.py`: finds faults and counts. `python3 check.py --credits` also writes `CREDITS.md`.
-- `test_models/`: lion, tiger, horse, arctic fox (CC0, see Models), elephant (CC BY 4.0), and simple ones: fox_simple, horse_simple, dog, eagle_simple, snake (CC0).
+- `test_models/`: lion, tiger, horse, arctic fox (CC0, see Models), elephant (CC BY 4.0), and simple ones: fox_simple, horse_simple, dog, eagle_simple, snake_simple (CC0).
 - `rigging/`: gives a still model bones, a mouth that opens and eyelids that close. `starter/mesh2motion/`: free fox, horse, bird and snake movements. `lib/three`: Three.js, MIT.
 
 ## Clip format

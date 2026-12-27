@@ -3058,42 +3058,111 @@
    "food": "egg",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/snake/idle.json",
+     "seconds": 4.4,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/snake/walk.json",
+     "seconds": 1.1,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/snake/run.json",
+     "seconds": 0.635,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/snake/eat.json",
+     "seconds": 3.6,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/snake/sleep.json",
+     "seconds": 5,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/snake/special.json",
+     "seconds": 3.7,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Raise head"
     }
    },
    "sounds": {
     "call": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/snake/call.mp3",
+     "what": "Hiss (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.37
     },
     "baby": {
-     "status": "missing"
+     "status": "missing",
+     "note": "No distinct verified young call. Left silent."
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/snake/eat.mp3",
+     "what": "Feeding (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 2.9
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/snake/move.mp3",
+     "what": "Movement (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.03
     }
    },
    "look_at": [
     "starter/mesh2motion/snake: sidewinding, coiled, idle"
    ],
-   "habitat": "jungle"
+   "habitat": "jungle",
+   "model": "test_models/snake.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/snake.glb",
+    "map": "maps/snake.json",
+    "by": "Animal Database, original procedural model",
+    "license": "CC0 1.0",
+    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
+    "public_ok": true
+   }
   },
   {
    "id": "tortoise",

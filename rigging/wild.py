@@ -263,7 +263,7 @@ def pose(act,t):
 
 def clips():
  folder=Path('animals')/id;folder.mkdir(exist_ok=True)
- for act,sec in zip(['idle','walk','run','eat','sleep','special'],[4.4,{'sloth':4.4,'meerkat':.74,'pelican':1.23}.get(id,1.1),2.6 if id=='sloth' else .635,3.6,5,3.7]):
+ for act,sec in zip(['idle','walk','run','eat','sleep','special'],[4.4,{'sloth':4.4,'meerkat':.74,'pelican':1.23,'tortoise':2.46,'turtle':2.15,'whale':3.26,'shark':2.16,'octopus':2.33,'walrus':2.5}.get(id,1.1),2.6 if id=='sloth' else 1.39 if id in ('whale','tortoise','turtle','walrus','octopus') else .635,3.6,5,3.7]):
   samples=64
   frames=[pose(act,j/samples) for j in range(samples)];frames.append(frames[0])
   def keys(data):
@@ -273,6 +273,168 @@ def clips():
   clip=dict(animal=id,action=act,seconds=sec,loop=True,move=keys([m for r,m,s in frames]),bones={k:keys([r[k] for r,m,s in frames]) for k in bones})
   if frames[0][2]:clip['stride']=round(frames[0][2],5)
   (folder/(act+'.json')).write_text(json.dumps(clip,separators=(',',':'))+'\n')
+water_src={'seal':'seal','turtle':'sea-turtle','dolphin':'dolphin','whale':'humpback-whale','shark':'great-white-shark','octopus':'octopus','littlefish':'clownfish'}
+def aquatic(x,y,z):
+ h={'turtle':.29,'seal':.128,'dolphin':.177,'whale':.154,'shark':.179,'octopus':.172,'littlefish':.285}[id]
+ bone('body',[0,h,0]);w={}
+ if id=='octopus':
+  bone('head',[0,.178,-.055]);w['head']=smooth(.134,.27,y)
+  a=(np.arctan2(x,z)/tau*8)%8;rad=np.hypot(x,z)
+  for j in range(8):
+   sn,cs=sin(j*tau/8),cos(j*tau/8)
+   k=bone('arm_'+str(j),[.096*sn,.099,.096*cs])
+   b=bone(k+'_tip',[.271*sn,.04,.271*cs],k)
+   v=smooth(.073,.204,rad)*(1-w['head'])*np.maximum(0,1-abs((a-j+4)%8-4))
+   t=smooth(.214,.353,rad)
+   w[k]=v*(1-t);w[b]=v*t
+  return w
+ hz,hy,jy,fx,fz={'seal':(.235,.206,.274,.12,.248),'turtle':(.282,.344,.366,.147,.209),'dolphin':(.248,.176,.155,.071,.185),'whale':(.176,.16,.178,.072,.209),'shark':(.244,.174,.135,.086,.183),'littlefish':(.19,.28,.218,.11,.11)}[id]
+ bone('head',[0,hy,hz]);bone('jaw',[0,jy,hz+.118],'head')
+ head=smooth(hz-.076,hz+.088,z)
+ if id=='seal':head*=smooth(.102,.223,y)
+ jaw=smooth(hz+.083,hz+.168,z)*smooth(jy+.018,jy-.022,y)*head
+ w.update(head=head-jaw,jaw=jaw)
+ for s,k in sides:
+  b=bone('fin_'+k,[s*fx,h*.79,fz])
+  mask=smooth(fx*.84,fx*1.64,s*x)*smooth(fz-.25,fz-.033,z)*smooth(fz+.19,fz+.05,z)
+  if id!='turtle':mask*=smooth(h*.95,h*.42,y)
+  w[b]=mask
+  if id=='turtle':
+   b=bone('hind_'+k,[s*.114,.265,-.264])
+   w[b]=smooth(-.24,-.375,z)*smooth(.04,.115,s*x)
+ if id!='turtle':
+  prev='body';rem=np.ones(len(x))
+  for key,z0 in zip(['tail','tail_2','tail_tip'],[-.021,-.195,-.36]):
+   bone(key,[0,h*(.76 if key!='tail' else 1.),z0],prev);prev=key
+   a=smooth(z0+.085,z0-.085,z)
+   if key!='tail':w[old]-=a
+   w[key]=a;old=key
+ return w
+def pinniped():
+ wal=id=='walrus';coat='965e48' if wal else '60402e';h=.232 if wal else .17
+ bone('body',[0,h,0]);bone('neck',[0,h,.173]);bone('head',[0,h+.162,.29],'neck');bone('jaw',[0,h+.155,.344],'head')
+ bone('tail',[0,h,-.235])
+ def folds(p,n):return 8*np.cos(77*p[:,2]+16*p[:,1])
+ skin=shade(coat,8,15,folds)
+ def blend(p):
+  tail=smooth(-.19,-.32,p[:,2]);neck=smooth(.108,.261,p[:,2])
+  return dict(body=1-tail-neck,tail=tail,neck=neck)
+ tube([[0,.088,-.491],[0,h*.64,-.356],[0,h,-.062],[0,h,.134],[0,h+.092,.234],[0,h+.181,.31]],[.019,h*.45,h*.96,h*.9,.125,.093],skin,blend,32,5)
+ r=.14 if wal else .104;c=A([0,h+.196,.326])
+ ball(c,[r,r,r*1.19],shade(coat), 'head',m=32)
+ eyes(c+[r*.76,.011,r*.648],.016 if wal else .021,'412a1e',forward=1.14)
+ for s,k in sides:
+  if not wal:ball(c+[s*.098,-.009,-.041],[.012,.031,.016],brown,'head')
+  b=bone('fin_'+k,[s*h*.651,h*.724,.133])
+  tube([[s*h*.55,h*.81,.146],[s*.254,.1,.057],[s*.32,.058,-.138],[s*.318,.04,-.219]],[(.095,.047),(.069,.031),(.053,.022),(.004,.005)],shade(coat,6),b,20)
+  tube([[s*.03,.104,-.361],[s*.074,.068,-.489],[s*.121,.052,-.552]],[(.06,.043),(.072,.019),(.008,.003)],shade(coat,8),'tail')
+  ball(c+[s*.041,-.031,.11],[.073 if wal else .051,.054 if wal else .038,.062],shade('ad8364' if wal else '987356',8),'head')
+  for i in range(14 if wal else 8):
+   pt=c+[s*(.026+i*.004),-.026+rng.uniform(-.022,.015),.162-i*.001]
+   tube([pt,pt+[s*.037,-.022,.021],pt+[s*.063,-.092 if wal else -.046,.014]],[.003,.002,.0005],'dec59e','head',6,2)
+  if wal:tube([c+[s*.076,-.054,.12],c+[s*.091,-.169,.15],c+[s*.099,-.278,.126]],[.022,.016,.003],ivory,'head')
+ ball(c+[0,.002,.153],[.036,.022,.023],black,'head')
+ ball(c+[0,-.075,.096],[.064,.024,.056],coat,'jaw')
+ finish()
+def serpent():
+ bone('body',[0,.059,.008]);prev='body'
+ for j in range(1,17):
+  key='spine_'+str(j);bone(key,[0,.06,.42-(j-1)*.059],prev);prev=key
+ def blend(p):
+  a=np.clip((.42-p[:,2])/.059+1,1,16)
+  return {'spine_'+str(j):np.maximum(0,1-abs(j-a)) for j in range(1,17)}
+ def scales(p,n):
+  z=p[:,2];a=np.arctan2(n[:,0],n[:,1]);v=np.cos(z*73+2*np.cos(a*3))
+  col=np.where((v>.45)[:,None],[59,87,32],[120,157,54])+rng.normal(size=(len(p),1))*8
+  col[n[:,1]<-.31]=[221,205,119];return col
+ tube([[0,.061,.467],[0,.06,.361],[0,.057,.1],[0,.057,-.21],[0,.038,-.415],[0,.013,-.555]],[.036,.044,.058,.053,.034,.002],scales,blend,24,22)
+ bone('head',[0,.066,.411]);bone('jaw',[0,.073,.464],'head')
+ ball([0,.084,.474],[.07,.049,.096],shade('81a236'),'head',m=30)
+ ball([0,.051,.491],[.06,.019,.078],'e1cc74','jaw')
+ eyes([.058,.098,.512],.015,gold,forward=.72)
+ bone('tongue',[0,.063,.545],'head')
+ for s,k in sides:
+  tube([[0,.064,.538],[0,.062,.57],[s*.014,.06,.602]],[.003,.002,.0006],'b52743','tongue')
+ finish()
+def tortoise():
+ bone('body',[0,.242,0]);bone('neck',[0,.163,.223]);bone('head',[0,.209,.352],'neck');bone('jaw',[0,.208,.411],'head')
+ def plates(p,n):
+  x,y,z=p.T;u=np.arctan2(x/.31,z/.421);v=np.arccos(np.clip((y-.198)/.299,-1,1))
+  a=abs(np.sin(5*u+.62*np.floor(v*2.1)));b=abs(np.sin(v*6.55))
+  c=np.minimum(a,b);return 19*np.cos(c*8)-63*(c<.18)+24*c
+ a,b=np.meshgrid(np.arange(104)*tau/104,np.linspace(-.08,pi/2,32))
+ n=np.stack([np.sin(a)*np.cos(b),np.sin(b),np.cos(a)*np.cos(b)],-1)
+ scale=A([.311,.299,.421]);put(n*scale+[0,.198,0],n/scale,grid(*a.shape),shade('90703e',5,0,plates),'body')
+ ball([0,.166,0],[.33,.065,.44],shade('654426',7),m=42)
+ ball([0,.137,0],[.307,.059,.4],shade('c19558',7),m=36)
+ tube([[0,.161,.217],[0,.185,.378],[0,.22,.43]],[.089,.067,.057],shade('9c8649'),'neck',18)
+ ball([0,.233,.43],[.085,.074,.111],shade('98854c',10,36),'head',m=26)
+ ball([0,.195,.463],[.063,.034,.074],shade('bf9f61'),'jaw')
+ eyes([.069,.252,.464],.016,gold,forward=.62)
+ for s,k in sides:
+  for t,name in [(1,'front_leg_'),(-1,'back_leg_')]:
+   b=bone(name+k,[s*.18,.176,t*.224])
+   tube([[s*.155,.19,t*.202],[s*.249,.118,t*.267],[s*.26,.043,t*.304],[s*.26,.011,t*.304]],[.073,.079,.074,.046],shade('967442',14),b,18)
+   for j in [-1,0,1]:
+    ball([s*.263+j*.033,.023,t*.305+.057],[.014,.014,.032],ivory,b)
+ finish()
+def habitat():
+ if id in water_src:imported(water_src[id],aquatic)
+ elif id in ('walrus','sealion'):pinniped()
+ elif id=='snake':serpent()
+ elif id=='tortoise':tortoise()
+ else:small_build()
+def habitat_pose(act,t,r):
+ u=t*tau;v=sin(u);c=cos(u);walk=act in ('walk','run');run=act=='run';rest=act=='sleep';e=sin(u/2)**4 if act=='eat' else 0;sp=act=='special'
+ amp=1.38 if run else .88 if walk else .14 if rest else .35
+ h=bones['body'][1][1];stride=0;move=A([0.,0.,0.])
+ if id=='snake':
+  r['body'][1]=.22*v*amp;r['head']=[.22*e,.32*c,.048*v];r['jaw'][0]=.18*e*(1-cos(3*u))
+  r['tongue'][1]=.21*sin(5*u)
+  for j in range(1,17):r['spine_'+str(j)][1]=amp*.369*sin(u-j*.705)
+  if sp:
+   a=.5*(1-c);pitch=.79*a
+   r['body'][0]=-pitch;r['head'][0]=.72*a
+   r['spine_5'][0]=pitch
+   move[1]=-(.42-4*.059-.008)*sin(pitch)+.004*a
+   move[2]=(.42-4*.059-.008)*(1-cos(pitch))
+  if walk:stride=.41
+ elif id=='tortoise':
+  r['head']=[.31*e+.25*rest,.24*v,.06*c];r['neck'][0]=.22*e+.54*rest
+  if sp:r['neck'][1]=.48*(1-c);r['head'][1]=-.25*(1-c)
+  r['jaw'][0]=.21*e*(1-cos(5*u))
+  for s,k in sides:
+   for j,key in enumerate(('front_leg_','back_leg_')):
+    a=(s*v if j else s*sin(u+pi/2))*amp if walk else 0
+    r[key+k]=[a*.412,.31*s*rest,s*.21*abs(a)]
+  if walk:stride=.21
+ elif id=='octopus':
+  r['head']=[.15*v*amp,.17*c,.12*v];move[1]=.036*v*amp
+  for j in range(8):
+   a=tau*j/8;w=.56*amp*sin(u+j*.68)+e*.37+sp*.61*sin(2*u+j)
+   r['arm_'+str(j)]=[w*cos(a),.085*v,-w*sin(a)]
+   r['arm_'+str(j)+'_tip']=[-.89*w*cos(a),.127*c,.89*w*sin(a)]
+ elif id in water_src or id in ('walrus','sealion'):
+  side=id in ('shark','littlefish');fin=id in ('turtle','sealion','walrus')
+  r['body']=[.094*v*amp,.085*c*amp,.085*v*amp]
+  move[1]=.043*amp*v
+  if sp:
+   if id=='shark':r['body'][2]=.56*(1-c)
+   elif id in ('whale','dolphin'):r['body'][0]=(.68 if id=='whale' else -.76)*v;move[1]=(.18 if id=='dolphin' else -.14)*(1-c)
+   elif id=='seal':r['head'][1]=.69*(1-c)
+   elif id=='walrus':r['neck'][0]=-.347*(1-c)
+  r['head'][0]=.32*e+.1*rest-.053*v;r['head'][1]+=.113*c
+  r['jaw'][0]=.146*e*(1-cos(4*u))
+  for s,k in sides:
+   r['fin_'+k]=[.24*amp*v,s*.163*amp*c,s*(.36 if fin else .154)*amp*v]
+   if sp and id=='sealion' and s==1:r['fin_'+k][2]=.64*(1-c)+.22*sin(4*u)
+   if 'hind_'+k in r:r['hind_'+k][1]=s*.17*c
+  for j,key in enumerate(['tail','tail_2','tail_tip']):
+   if key in r:r[key][int(side)]=(.244 if side else .194)*amp*sin(u-j*.91)
+  if walk:stride=.78 if run else .55
+ else:return small_pose(act,t,r)
+ return r,move/h,stride/h
+
 def build(name):
  global bones,parts,count,id,rng
  id=name;bones={};parts=[];count=0;rng=np.random.default_rng(528)

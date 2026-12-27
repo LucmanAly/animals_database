@@ -6,6 +6,10 @@ Continuing through the requested phases for review. Only group 2 has group appro
 
 Ostrich, Flamingo, Pelican, Meerkat, Sloth. 30 movements and 20 sounds. Listen in group5.html. Birds walk on land. The meerkat takes upright shuffling steps. The sloth hangs from an implied branch, with approximate grips. Resting poses are abbreviated.
 
+## Group 6 — From land to water
+
+Snake. 6 movements and 3 sounds. Listen in group6.html. The snake undulates in place. The seal and sea lion swim. Tortoise foot contact and folds are approximate.
+
 ## Group 4
 
 Hen, Eagle, Owl, Parrot, Penguin. 5 of 5 birds have 6 motion clips and 4 sounds each. Open group4.html for listening and view.html for the 3D models through a local HTTP server. See the credits for sources.

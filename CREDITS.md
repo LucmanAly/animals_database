@@ -3,7 +3,7 @@
 Made by check.py from catalog.json. Keep these with any public copy, video or game that uses the files.
 
 - Animals lion, tiger, horse and arctic fox (`test_models/lion.glb`, `tiger.glb`, `horse.glb`, `fox.glb`): Grab3D, CC0 1.0, https://grab3d.com . The still models (lion, tiger, Arabian horse, arctic wolf) are AI-assisted: made with the image-to-3D tool Meshy and cleaned in Blender by Grab3D. Straightened, given bones, mouth and eyelids here; the arctic fox was shaped here from the wolf. Shops that ask about AI content (for example Steam) want to know this
-- Test animals fox_simple, dog, horse_simple, eagle_simple, snake, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
+- Test animals fox_simple, dog, horse_simple, eagle_simple, snake_simple, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Test animal elephant: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 
 - Lion, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -280,6 +280,16 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Sloth, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sloth, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sloth, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Snake model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
+- Snake, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Snake, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Snake, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Snake, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Snake, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Snake, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Snake, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Snake, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Snake, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Tortoise, call: TheKingOfGeeks360, CC0, https://freesound.org/s/871251
 - Sea lion, call: designerschoice, recorded by Kylie Judy, CC BY 4.0, https://freesound.org/s/864106
 - Dolphin, call: ZooSpensefull.com, CC BY 3.0, https://opengameart.org/content/dolphin-sounds

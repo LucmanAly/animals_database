@@ -27,6 +27,7 @@ def make(id):
  for k in ['call','baby','eat','move']:
   dur={'baby':2.2,'call':3.32,'move':3.,'eat':2.86}[k]
   y=np.zeros(round(sr*dur));path=folder/(k+'.mp3')
+  if k=='call' and id in ('seal','walrus','whale'):path=folder/'effect.mp3'
   if k in ('baby','call'):
    base=(calls if k=='call' else babies).get(id)
    if base is None:continue
