@@ -3621,46 +3621,115 @@
    "food": "clams",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/walrus/idle.json",
+     "seconds": 4.4,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/walrus/walk.json",
+     "seconds": 2.5,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/walrus/run.json",
+     "seconds": 1.39,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/walrus/eat.json",
+     "seconds": 3.6,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/walrus/sleep.json",
+     "seconds": 5,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/walrus/special.json",
+     "seconds": 3.7,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Tusk lift"
     }
    },
    "sounds": {
     "call": {
-     "status": "held",
-     "file": "animals/walrus/call.mp3",
-     "seconds": 6.66,
-     "license": "check source page",
-     "by": "B. Sjare, DFO",
-     "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
-     "public_ok": false
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/walrus/effect.mp3",
+     "what": "Illustrative call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.37
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/walrus/baby.mp3",
+     "what": "Young call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 2.247
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/walrus/eat.mp3",
+     "what": "Feeding (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 2.9
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/walrus/move.mp3",
+     "what": "Movement (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.03
     }
    },
    "look_at": [],
-   "habitat": "ice"
+   "habitat": "ice",
+   "model": "test_models/walrus.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/walrus.glb",
+    "map": "maps/walrus.json",
+    "by": "Animal Database, original procedural model",
+    "license": "CC0 1.0",
+    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
+    "public_ok": true
+   }
   },
   {
    "id": "dolphin",

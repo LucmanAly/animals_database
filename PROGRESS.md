@@ -10,6 +10,10 @@ Ostrich, Flamingo, Pelican, Meerkat, Sloth. 30 movements and 20 sounds. Listen i
 
 Snake, Tortoise, Sea turtle, Seal, Sea lion. 30 movements and 16 sounds. Listen in group6.html. The snake undulates in place. The seal and sea lion swim. Tortoise foot contact and folds are approximate.
 
+## Group 7 — Ocean giants
+
+Walrus. 6 movements and 4 sounds. Listen in group7.html. Swimming is in place. Flukes, fins and arm bends are approximate.
+
 ## Group 4
 
 Hen, Eagle, Owl, Parrot, Penguin. 5 of 5 birds have 6 motion clips and 4 sounds each. Open group4.html for listening and view.html for the 3D models through a local HTTP server. See the credits for sources.
