@@ -5109,6 +5109,55 @@
     "url": "https://grab3d.com/models/animals/clownfish/",
     "public_ok": true
    }
+  },
+  {
+   "id": "giantclam",
+   "name": "Giant clam",
+   "group": 11,
+   "habitat": "sea",
+   "motions": {
+    "idle": {
+     "status": "draft",
+     "file": "animals/giantclam/idle.json",
+     "seconds": 4.4,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
+    },
+    "special": {
+     "status": "draft",
+     "file": "animals/giantclam/special.json",
+     "seconds": 3.7,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Close"
+    }
+   },
+   "sounds": {
+    "move": {
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/giantclam/move.mp3",
+     "what": "Water and shell closure (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.03
+    }
+   },
+   "model": "test_models/giantclam.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/giantclam.glb",
+    "map": "maps/giantclam.json",
+    "by": "Animal Database, original procedural model",
+    "license": "CC0 1.0",
+    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
+    "public_ok": true
+   }
   }
  ]
 }

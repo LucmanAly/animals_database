@@ -26,6 +26,10 @@ Lioness, Tree frog, Fireflies, Sea star. 8 movements and 4 sounds. Listen in gro
 
 Angelfish, Sea horse, Jellyfish, Little fish. 8 movements and 4 sounds. Listen in group10.html. Two background loops per model. Audio provides ambient effects only.
 
+## Group 11 — The reef
+
+Giant clam. 2 movements and 1 sounds. Listen in group11.html. Two background loops per model. Audio provides ambient effects only.
+
 ## Group 4
 
 Hen, Eagle, Owl, Parrot, Penguin. 5 of 5 birds have 6 motion clips and 4 sounds each. Open group4.html for listening and view.html for the 3D models through a local HTTP server. See the credits for sources.
