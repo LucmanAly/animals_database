@@ -2221,48 +2221,122 @@
    "food": "papaya",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/parrot/idle.json",
+     "seconds": 4,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/parrot/walk.json",
+     "seconds": 0.86,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/parrot/run.json",
+     "seconds": 0.61,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/parrot/eat.json",
+     "seconds": 3.6,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "food_xyz": [
+      0.062,
+      0.191,
+      0.739
+     ]
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/parrot/sleep.json",
+     "seconds": 3.2,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/parrot/special.json",
+     "seconds": 4,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "bob and tilt"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/parrot/call.mp3",
-     "seconds": 3.35,
+     "seconds": 3.344,
      "license": "CC0",
      "by": "loganzsound",
      "url": "https://freesound.org/s/875522",
-     "public_ok": true
+     "public_ok": true,
+     "what": "Parrot call, trimmed and leveled"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/parrot/baby.mp3",
+     "what": "Young bird call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 2.09
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/parrot/eat.mp3",
+     "what": "Soft fruit (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 3.187
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/parrot/move.mp3",
+     "what": "Claws on bark (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 2.691
     }
    },
    "look_at": [
     "starter/mesh2motion/bird: take-off, flap, glide, land, hop, walk, idle"
    ],
-   "habitat": "jungle"
+   "habitat": "jungle",
+   "model": "test_models/parrot.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/parrot.glb",
+    "map": "maps/parrot.json",
+    "by": "Grab3D parrot (AI-assisted), simplified, aligned and rigged here with articulated eyelids",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/parrot/",
+    "public_ok": true
+   }
   },
   {
    "id": "penguin",
