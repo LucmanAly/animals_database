@@ -20,7 +20,7 @@ Bat, Bee, Butterfly, Crab, Hermit crab. 30 movements and 13 sounds. Listen in gr
 
 ## Group 9 — Small appearances
 
-Lioness, Tree frog, Fireflies. 6 movements and 3 sounds. Listen in group9.html. Two background loops per model. Audio provides ambient effects only.
+Lioness, Tree frog, Fireflies, Sea star. 8 movements and 4 sounds. Listen in group9.html. Two background loops per model. Audio provides ambient effects only.
 
 ## Group 4
 
