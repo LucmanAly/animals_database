@@ -16,7 +16,7 @@ Walrus, Dolphin, Whale, Shark, Octopus. 30 movements and 16 sounds. Listen in gr
 
 ## Group 8 — Wings and claws
 
-Bat, Bee, Butterfly. 18 movements and 9 sounds. Listen in group8.html. Wing cycles are slowed down for review. Leg pairs and grip are approximate.
+Bat, Bee, Butterfly, Crab. 24 movements and 11 sounds. Listen in group8.html. Wing cycles are slowed down for review. Leg pairs and grip are approximate.
 
 ## Group 4
 
