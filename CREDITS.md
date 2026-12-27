@@ -192,7 +192,17 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Eagle, baby: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Eagle, eat: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Eagle, move: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Owl model: Grab3D owl (AI-assisted), simplified, aligned and rigged here with articulated eyelids, CC0 1.0, https://grab3d.com/models/animals/owl/
+- Owl, idle: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Owl, walk: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Owl, run: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Owl, eat: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Owl, sleep: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Owl, special: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Owl, call: craigsmith, CC0, https://freesound.org/s/479588
+- Owl, baby: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Owl, eat: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Owl, move: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Parrot, call: loganzsound, CC0, https://freesound.org/s/875522
 - Penguin, call: Bidone, CC0, https://opengameart.org/content/penguin-sounds
 - Ostrich, call: TheKingOfGeeks360, CC0, https://freesound.org/s/867550

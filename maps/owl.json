@@ -1,0 +1,17 @@
+{
+ "body": "body",
+ "neck": "neck",
+ "head": "head",
+ "jaw": "jaw",
+ "tail": "tail",
+ "bird_leg_l": "bird_leg_l",
+ "bird_hock_l": "bird_hock_l",
+ "bird_foot_l": "bird_foot_l",
+ "wing_l": "wing_l",
+ "bird_leg_r": "bird_leg_r",
+ "bird_hock_r": "bird_hock_r",
+ "bird_foot_r": "bird_foot_r",
+ "wing_r": "wing_r",
+ "lid_l": "lid_l",
+ "lid_r": "lid_r"
+}
