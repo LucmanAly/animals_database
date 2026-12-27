@@ -446,3 +446,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Sea star, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea star, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea star, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Angelfish model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
+- Angelfish, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Angelfish, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Angelfish, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
