@@ -28,7 +28,7 @@ Angelfish, Sea horse, Jellyfish, Little fish. 8 movements and 4 sounds. Listen i
 
 ## Group 11 — The reef
 
-Giant clam. 2 movements and 1 sounds. Listen in group11.html. Two background loops per model. Audio provides ambient effects only.
+Giant clam, Sea anemone. 4 movements and 2 sounds. Listen in group11.html. Two background loops per model. Audio provides ambient effects only.
 
 ## Group 4
 
