@@ -534,3 +534,15 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Velociraptor, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Velociraptor, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
 - Velociraptor, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Ankylosaurus model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Ankylosaurus dialogue: Animal Database with OpenAI Sound, Original AI-generated narration, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Ankylosaurus, walk: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Ankylosaurus, run: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Ankylosaurus, idle: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Ankylosaurus, eat: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Ankylosaurus, sleep: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Ankylosaurus, special: Original animation, rigging/dinosaurs.py, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/dinosaurs.py
+- Ankylosaurus, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Ankylosaurus, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Ankylosaurus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
+- Ankylosaurus, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/dinosaur_audio.py
