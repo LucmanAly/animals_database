@@ -12,10 +12,16 @@ window.convert = async o => { // o: model, file, name, map, animal, action, loop
   const map = await (await fetch(`maps/${o.map}.json`)).json(), r = (await L.loadAsync(o.model)).scene, l = (await L.loadAsync(o.file)).animations, c = l.find(a => a.name === o.name) || l[0]; if (!c) throw Error('no animation in ' + o.file);
   const rig = bind(T, r, map), qi = r.getWorldQuaternion(new T.Quaternion()).invert(), inv = r.matrixWorld.clone().invert(), W = b => qi.clone().multiply(b.getWorldQuaternion(new T.Quaternion())), rest = {}, near = {}, bones = {}, move = [], body = rig.bones.body.b;
   for (const n in rig.bones) { rest[n] = W(rig.bones[n].b).invert(); near[n] = new T.Euler(); bones[n] = []; } const p0 = body.getWorldPosition(new T.Vector3()).applyMatrix4(inv);
+  // Use mapped ancestors where available. Several species have a different neck or tail hierarchy.
+  const mapped=new Map(Object.entries(rig.bones).map(([n,x])=>[x.b,n])), parents={...UP};
+  for(const [n,x] of Object.entries(rig.bones)){
+    let a=x.b.parent;while(a&&!mapped.has(a))a=a.parent;
+    if(a)parents[n]=mapped.get(a);
+  }
   const mix = new T.AnimationMixer(r); mix.clipAction(c).play(); const N = Math.max(8, Math.round(c.duration * (o.fps || 12))), R = v => Math.round(v * 1e4) / 1e4;
   for (let k = 0; k <= N; k++) { const t = k / N * c.duration; mix.setTime(k === N ? (o.loop ? 0 : c.duration - 1e-4) : t); r.updateMatrixWorld(true); const d = {};
     for (const n in rig.bones) d[n] = W(rig.bones[n].b).multiply(rest[n]);
-    for (const n in rig.bones) { let u = UP[n]; while (u && !d[u]) u = UP[u]; const e = new T.Euler().setFromQuaternion(u ? d[u].clone().invert().multiply(d[n]) : d[n]); bones[n].push([R(t), R(e.x), R(e.y), R(e.z)]); }
+    for (const n in rig.bones) { let u = parents[n]; while (u && !d[u]) u = parents[u]; const e = new T.Euler().setFromQuaternion(u ? d[u].clone().invert().multiply(d[n]) : d[n]); bones[n].push([R(t), R(e.x), R(e.y), R(e.z)]); }
     const v = body.getWorldPosition(new T.Vector3()).applyMatrix4(inv).sub(p0).divideScalar(rig.high); move.push([R(t), R(v.x), R(v.y), R(v.z)]); }
   for (const n in bones) if (bones[n].every(q => Math.abs(q[1]) + Math.abs(q[2]) + Math.abs(q[3]) < .004)) delete bones[n];
   const still = move.every(q => Math.abs(q[1]) + Math.abs(q[2]) + Math.abs(q[3]) < .004); return { animal: o.animal, action: o.action, seconds: R(c.duration), loop: !!o.loop, ...(still ? {} : { move }), bones };

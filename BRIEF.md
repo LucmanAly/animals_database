@@ -90,3 +90,7 @@ Luqman wants animals that **look like the real animal: face, proportions, tail**
 - `held` places: make them new from a free source, or clear the licence on the source page.
 - Keep `PROGRESS.md` and `CREDITS.md` up to date with every push. Leave no unpushed work when usage runs low.
 
+
+## Extended rigs
+
+Group 5 waders use neck, neck_2, nape, head. For swimmers use body, head, jaw, tail, tail_2, tail_tip and fin_l / fin_r. The snake uses a chain of spine segments. Arms are numbered from the mantle outward. The converter populates the parent list from each model's mapped ancestors. Ground clips stay in place. For water and air, walk and run mean cruise and burst. Sleep is a rest loop.

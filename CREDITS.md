@@ -225,7 +225,17 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Penguin, baby: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Penguin, eat: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Penguin, move: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Ostrich model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
+- Ostrich, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Ostrich, call: TheKingOfGeeks360, CC0, https://freesound.org/s/867550
+- Ostrich, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Ostrich, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Ostrich, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Flamingo, call: TheKingOfGeeks360, CC0, https://freesound.org/s/852645
 - Meerkat, call: jimipoo32, CC BY 3.0, https://freesound.org/s/489874
 - Tortoise, call: TheKingOfGeeks360, CC0, https://freesound.org/s/871251

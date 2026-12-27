@@ -1,6 +1,10 @@
 # Progress
 
-**Now:** waiting for OK on group 4. The request to start the next phase leaves groups 1 and 3 in draft. Group 2 is approved.
+Continuing through the requested phases for review. Only group 2 has group approval. All new files are drafts. Existing recordings keep their prior status. Illustrative audio is synthetic, including any young calls. The models use original geometry or credited CC0 meshes. Use view.html via a local server. The movements are hand animated. No Kirin data.
+
+## Group 5 — Long legs and long arms
+
+Ostrich. 6 movements and 4 sounds. Listen in group5.html. Birds walk on land. The meerkat takes upright shuffling steps. The sloth hangs from an implied branch, with approximate grips. Resting poses are abbreviated.
 
 ## Group 4
 
