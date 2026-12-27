@@ -108,6 +108,6 @@ async function init(){
  rows=window.packed|| (await catalog('catalog.json')).animals.filter(a=>a.group>=5&&a.group<=8);
  rows.forEach((r,i)=>pick.add(new Option(r.name,i)));
  $('lic').textContent=window.licenseText||'Three.js · MIT';
- await show(rows.findIndex(r=>r.id==='tortoise'),'walk');requestAnimationFrame(frame)
+ await show(Math.max(0,rows.findIndex(r=>r.id==='tortoise')),'walk');requestAnimationFrame(frame)
 }
 init().catch(e=>{$('msg').textContent='Could not load this model. '+e.message;console.error(e)});

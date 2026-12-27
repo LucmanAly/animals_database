@@ -14,8 +14,8 @@ export function attachments(scene,rig,clip) {
  }
  function pod(col,x,y,z,a,b,c,angle=0){return shape(food,col,[x,y,z],[a,b,c],angle)}
  if(clip.animal==='sloth'){
-  for(const s of [-1,1]){
-   const wood=shape(root,0x795334,[s*.169,.82,0],[.025,1.8,.025],0,new T.CylinderGeometry(1,1,1,16));
+  for(const s of [0]){
+   const wood=shape(root,0x795334,[0,.807,0],[.041,1.92,.041],0,new T.CylinderGeometry(1,1,1,16));
    wood.rotation.x=Math.PI/2;
   }
  }

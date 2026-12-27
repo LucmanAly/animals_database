@@ -46,3 +46,5 @@ python rigging/refine.py
 ```
 
 The animation builder expects a single triangle primitive with one JPEG texture for imported meshes. Original shapes use vertex colors. Loop timing and the in-place poses live in wild.py. The generator does not assign approval status. Recheck credits and keep regenerated work in draft pending review.
+
+For the current sloth and walrus, run `python rigging/collection.py sloth walrus` after any legacy generation or refinement. This supersedes the older shapes, grips and motion tracks.

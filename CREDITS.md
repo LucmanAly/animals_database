@@ -269,13 +269,13 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Meerkat, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Meerkat, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Meerkat, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Sloth model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Sloth, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth model: Animal Database, original sculpt and rig, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/collection.py
+- Sloth, idle: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, walk: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, run: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, eat: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, sleep: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, special: Original animation, rigging/collection.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sloth, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sloth, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sloth, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py

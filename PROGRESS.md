@@ -2,12 +2,16 @@
 
 Phases 2–8 are built and ready for review on `remaining-animals`. Only group 2 has group approval. All new files are drafts. Existing recordings keep their prior status. Illustrative audio is synthetic, including any young calls. The models use original geometry or credited CC0 meshes. Use view.html via a local server. The movements are hand animated. No Kirin data.
 
+## New drafts · December 27, 2026
+
+- Rebuilt the sloth with layered fur, a masked face, curved claws and four articulated grips on a single branch. Both travel cycles use planted grips.
+
 ## Contact, feeding and wing revision · December 27, 2026
 
 Open [the motion viewer](motion.html) through a local HTTP server. It has orbit controls, six actions per animal, scrubbing and speed controls. Use Feed and Replay feeding with sound to hear each synchronized effect at normal speed.
 
 - Groups 5–8 have 20 calibrated feeding clips and 20 freshly synthesized effects. Food sits at the measured contact point or approaches it and is taken at 46% of the cycle. The flower stays in place. The food transfer is a visual approximation.
-- The ostrich, flamingo, pelican, meerkat, sloth, tortoise and two crabs have revised slow and fast gaits. At 201 samples per loop, maximum drift of a tracked point during a planted phase was under 0.00006 model units. Some other vertices can intersect the ground by about 0.0012 units. The sloth uses two supports.
+- The ostrich, flamingo, pelican, meerkat, sloth, tortoise and two crabs have revised slow and fast gaits. At 201 samples per loop, maximum drift of a tracked point during a planted phase was under 0.00006 model units. Some other vertices can intersect the ground by about 0.0012 units. The original supports have since been replaced by one branch.
 - Bat wings use wrist and tip rotation. Bee and butterfly wings flex across the span and trailing edge. The flight cycles are illustrative slow motion.
 - All 15 unfilled sound slots have individual explanations in the catalog and listening pages. No substitute was passed off as a juvenile or adult recording. The [turtle data](https://doi.org/10.1038/s41598-024-67501-z) have usage restrictions and the [hermit crab clip](https://freesound.org/people/RabsRich/sounds/14600/) uses Sampling+. Neither was imported.
 - Run `python rigging/check_contacts.py` to verify stance drift, height, mesh clearance and loop sampling. No new draft was approved.

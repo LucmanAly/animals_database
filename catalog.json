@@ -2963,8 +2963,8 @@
     "idle": {
      "status": "draft",
      "file": "animals/sloth/idle.json",
-     "seconds": 4.4,
-     "source": "Original animation with contact and timing pass, rigging/refine.py",
+     "seconds": 5.6,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2972,8 +2972,8 @@
     "walk": {
      "status": "draft",
      "file": "animals/sloth/walk.json",
-     "seconds": 4.4,
-     "source": "Original animation with contact and timing pass, rigging/refine.py",
+     "seconds": 5.8,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2981,8 +2981,8 @@
     "run": {
      "status": "draft",
      "file": "animals/sloth/run.json",
-     "seconds": 2.6,
-     "source": "Original animation with contact and timing pass, rigging/refine.py",
+     "seconds": 3.9,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2991,21 +2991,21 @@
      "status": "draft",
      "file": "animals/sloth/eat.json",
      "seconds": 3.6,
-     "source": "Original animation with contact and timing pass, rigging/refine.py",
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
      "food_xyz": [
-      0.0,
-      0.454147,
-      0.45993
+      -0.074353,
+      0.472435,
+      0.465504
      ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/sloth/sleep.json",
-     "seconds": 5,
-     "source": "Original animation with contact and timing pass, rigging/refine.py",
+     "seconds": 6.7,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -3013,12 +3013,12 @@
     "special": {
      "status": "draft",
      "file": "animals/sloth/special.json",
-     "seconds": 3.7,
-     "source": "Original animation with contact and timing pass, rigging/refine.py",
+     "seconds": 5.6,
+     "source": "Original animation, rigging/collection.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
-     "what": "Head turn"
+     "what": "Look around"
     }
    },
    "sounds": {
@@ -3070,9 +3070,9 @@
     "status": "draft",
     "file": "test_models/sloth.glb",
     "map": "maps/sloth.json",
-    "by": "Animal Database, original procedural model",
+    "by": "Animal Database, original sculpt and rig",
     "license": "CC0 1.0",
-    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
+    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/collection.py",
     "public_ok": true
    }
   },
