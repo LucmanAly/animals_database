@@ -1,6 +1,16 @@
 # Progress
 
-Continuing through the requested phases for review. Only group 2 has group approval. All new files are drafts. Existing recordings keep their prior status. Illustrative audio is synthetic, including any young calls. The models use original geometry or credited CC0 meshes. Use view.html via a local server. The movements are hand animated. No Kirin data.
+Phases 2–8 are built and ready for review on `remaining-animals`. Only group 2 has group approval. All new files are drafts. Existing recordings keep their prior status. Illustrative audio is synthetic, including any young calls. The models use original geometry or credited CC0 meshes. Use view.html via a local server. The movements are hand animated. No Kirin data.
+
+## Review checkpoint
+
+The catalog covers 40 principal animals and 11 background entries. Groups 5–11 added 31 rigs and 142 clips. They have 76 playable sounds including 8 previously cataloged recordings, 57 designed effects for principal animals and 11 background effects. The 15 silent slots all have notes. No previously held recordings were used. The whale, seal and walrus have original effects instead.
+
+Use `python -m http.server` from the repository root and open `view.html`. Select a species and action, then drag to rotate the camera. The 11 background entries have idle and special loops. Group pages 5 through 11 offer the available sounds with credits. The review package delivered separately has four group films and one combined background reel with matching offline listening pages.
+
+Run `python check.py` and `python rigging/check_wild.py`. The second check covers the new skin weights, joint indices, inverse bind matrices, model maps, action sets and loop boundaries. See [the rebuild notes](rigging/WILD.md).
+
+These are draft approximations. The feeding loops demonstrate gestures without a food prop. Some source meshes have limited jaw separation. Foot contact, grips, and the fit of the fins and wings need visual review. The fireflies expose and conceal their yellow markings without lighting the surroundings. Review synthetic calls as sound design. Playback and file checks do not establish authenticity.
 
 ## Group 5 — Long legs and long arms
 
@@ -37,7 +47,7 @@ The existing adult calls were adjusted to about -19 LUFS. The 3 other effects fo
 Ground movements only. Wings are folded on the source meshes. Quick steps are a faster ground gait, and eating uses raised food at the coordinates in each eat slot. Small skin intersections and stylized blinking remain possible. The eagle starter is preserved as eagle_simple.glb.
 The render shows six actions per bird. No speech is included.
 
-## Remaining phases
+## Phase index
 
 Each row is a review group. Phase 1 corresponds to catalog group 4. Background creatures need scope-specific behaviors, not the full ten-slot land animal checklist.
 
