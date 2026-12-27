@@ -353,5 +353,16 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Dolphin, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Dolphin, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Dolphin, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Whale model: Grab3D humpback-whale (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/humpback-whale/
+- Whale, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Whale, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Whale, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Whale, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Whale, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Whale, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Whale, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Whale, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Whale, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Whale, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Bat, call: see page, CC BY 2.5, https://commons.wikimedia.org/?curid=1090653
 - Bee, call: YleArkisto, CC BY 4.0, https://freesound.org/s/263673

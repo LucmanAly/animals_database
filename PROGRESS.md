@@ -12,7 +12,7 @@ Snake, Tortoise, Sea turtle, Seal, Sea lion. 30 movements and 16 sounds. Listen 
 
 ## Group 7 — Ocean giants
 
-Walrus, Dolphin. 12 movements and 8 sounds. Listen in group7.html. Swimming is in place. Flukes, fins and arm bends are approximate.
+Walrus, Dolphin, Whale. 18 movements and 12 sounds. Listen in group7.html. Swimming is in place. Flukes, fins and arm bends are approximate.
 
 ## Group 4
 
