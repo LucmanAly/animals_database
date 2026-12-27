@@ -2,5 +2,11 @@
  "body": "body",
  "head": "head",
  "wing_r": "wing_r",
- "wing_l": "wing_l"
+ "wing_l": "wing_l",
+ "tip_r": "tip_r",
+ "trailing_wing_r": "trailing_wing_r",
+ "trailing_tip_r": "trailing_tip_r",
+ "tip_l": "tip_l",
+ "trailing_wing_l": "trailing_wing_l",
+ "trailing_tip_l": "trailing_tip_l"
 }

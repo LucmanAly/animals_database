@@ -2,6 +2,16 @@
 
 Phases 2–8 are built and ready for review on `remaining-animals`. Only group 2 has group approval. All new files are drafts. Existing recordings keep their prior status. Illustrative audio is synthetic, including any young calls. The models use original geometry or credited CC0 meshes. Use view.html via a local server. The movements are hand animated. No Kirin data.
 
+## Contact, feeding and wing revision · December 27, 2026
+
+Open [the motion viewer](motion.html) through a local HTTP server. It has orbit controls, six actions per animal, scrubbing and speed controls. Use Feed and Replay feeding with sound to hear each synchronized effect at normal speed.
+
+- Groups 5–8 have 20 calibrated feeding clips and 20 freshly synthesized effects. Food sits at the measured contact point or approaches it and is taken at 46% of the cycle. The flower stays in place. The food transfer is a visual approximation.
+- The ostrich, flamingo, pelican, meerkat, sloth, tortoise and two crabs have revised slow and fast gaits. At 201 samples per loop, maximum drift of a tracked point during a planted phase was under 0.00006 model units. Some other vertices can intersect the ground by about 0.0012 units. The sloth uses two supports.
+- Bat wings use wrist and tip rotation. Bee and butterfly wings flex across the span and trailing edge. The flight cycles are illustrative slow motion.
+- All 15 unfilled sound slots have individual explanations in the catalog and listening pages. No substitute was passed off as a juvenile or adult recording. The [turtle data](https://doi.org/10.1038/s41598-024-67501-z) have usage restrictions and the [hermit crab clip](https://freesound.org/people/RabsRich/sounds/14600/) uses Sampling+. Neither was imported.
+- Run `python rigging/check_contacts.py` to verify stance drift, height, mesh clearance and loop sampling. No new draft was approved.
+
 ## Review checkpoint
 
 The catalog covers 40 principal animals and 11 background entries. Groups 5–11 added 31 rigs and 142 clips. They have 76 playable sounds including 8 previously cataloged recordings, 57 designed effects for principal animals and 11 background effects. The 15 silent slots all have notes. No previously held recordings were used. The whale, seal and walrus have original effects instead.
@@ -10,15 +20,15 @@ Use `python -m http.server` from the repository root and open `view.html`. Selec
 
 Run `python check.py` and `python rigging/check_wild.py`. The second check covers the new skin weights, joint indices, inverse bind matrices, model maps, action sets and loop boundaries. See [the rebuild notes](rigging/WILD.md).
 
-These are draft approximations. The feeding loops demonstrate gestures without a food prop. Some source meshes have limited jaw separation. Foot contact, grips, and the fit of the fins and wings need visual review. The fireflies expose and conceal their yellow markings without lighting the surroundings. Review synthetic calls as sound design. Playback and file checks do not establish authenticity.
+These are draft approximations. Some source meshes have limited jaw separation. Foot contact, grips, and the fit of the fins and wings need visual review. The fireflies expose and conceal their yellow markings without lighting the surroundings. Review synthetic calls as sound design. Playback and file checks do not establish authenticity.
 
 ## Group 5 — Long legs and long arms
 
-Ostrich, Flamingo, Pelican, Meerkat, Sloth. 30 movements and 20 sounds. Listen in group5.html. Birds walk on land. The meerkat takes upright shuffling steps. The sloth hangs from an implied branch, with approximate grips. Resting poses are abbreviated.
+Ostrich, Flamingo, Pelican, Meerkat, Sloth. 30 movements and 20 sounds. Listen in group5.html. Birds walk on land. The meerkat takes upright shuffling steps. The sloth follows two support rails. Resting poses are abbreviated.
 
 ## Group 6 — From land to water
 
-Snake, Tortoise, Sea turtle, Seal, Sea lion. 30 movements and 16 sounds. Listen in group6.html. The snake undulates in place. The seal and sea lion swim. Tortoise foot contact and folds are approximate.
+Snake, Tortoise, Sea turtle, Seal, Sea lion. 30 movements and 16 sounds. Listen in group6.html. The snake undulates in place. The seal and sea lion swim. The tortoise uses separate lower legs and ankles.
 
 ## Group 7 — Ocean giants
 
@@ -26,7 +36,7 @@ Walrus, Dolphin, Whale, Shark, Octopus. 30 movements and 16 sounds. Listen in gr
 
 ## Group 8 — Wings and claws
 
-Bat, Bee, Butterfly, Crab, Hermit crab. 30 movements and 13 sounds. Listen in group8.html. Wing cycles are slowed down for review. Leg pairs and grip are approximate.
+Bat, Bee, Butterfly, Crab, Hermit crab. 30 movements and 13 sounds. Listen in group8.html. Wing cycles are slowed down for review. The walking crab rigs use six and eight tracked tips respectively.
 
 ## Group 9 — Small appearances
 

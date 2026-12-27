@@ -9,5 +9,7 @@
  "wrist_r": "wrist_r",
  "ear_l": "ear_l",
  "wing_l": "wing_l",
- "wrist_l": "wrist_l"
+ "wrist_l": "wrist_l",
+ "tip_r": "tip_r",
+ "tip_l": "tip_l"
 }

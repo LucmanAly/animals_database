@@ -9,5 +9,9 @@
  "front_elbow_l": "front_elbow_l",
  "back_leg_l": "back_leg_l",
  "back_knee_l": "back_knee_l",
- "jaw": "jaw"
+ "jaw": "jaw",
+ "grip_frontr": "grip_frontr",
+ "grip_backr": "grip_backr",
+ "grip_frontl": "grip_frontl",
+ "grip_backl": "grip_backl"
 }

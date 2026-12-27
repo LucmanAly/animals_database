@@ -8,5 +8,13 @@
  "front_leg_r": "front_leg_r",
  "back_leg_r": "back_leg_r",
  "front_leg_l": "front_leg_l",
- "back_leg_l": "back_leg_l"
+ "back_leg_l": "back_leg_l",
+ "shin_frontr": "shin_frontr",
+ "ankle_frontr": "ankle_frontr",
+ "shin_backr": "shin_backr",
+ "ankle_backr": "ankle_backr",
+ "shin_frontl": "shin_frontl",
+ "ankle_frontl": "ankle_frontl",
+ "shin_backl": "shin_backl",
+ "ankle_backl": "ankle_backl"
 }

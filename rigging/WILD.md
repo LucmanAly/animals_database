@@ -5,11 +5,18 @@ The checked-in GLBs and JSON clips work without the build tools. To regenerate a
 ```sh
 python rigging/wild.py ostrich
 python moves/wild_audio.py ostrich
+python rigging/refine.py
+python moves/feeding.py
 python check.py --credits
+python rigging/check_contacts.py
 python rigging/check_wild.py
 ```
 
 The audio builder also needs FFmpeg. It makes effects only. It does not replace the field recordings. It writes synthetic calls for the seal, walrus and whale to effect.mp3 to keep those files separate from the held recordings.
+
+## Contact conventions
+
+Run `refine.py` after rebuilding base meshes and clips. It adds missing joints and upgrades the original clips. Running it again on the revised clips skips them. The feeding builder regenerates all 20 designed feeding tracks. Renderers should use the optional `meal` data in the eat clip with `contact.js`, binding accessories before the first call to play. The model stays in place. For travel, multiply stride by body height and advance along travelAxis, which defaults to z. The crabs move sideways along x. The stance fraction is the part of each cycle that a limb is planted.
 
 ## Imported shapes
 
@@ -35,6 +42,7 @@ The optional preparation script lists the Node dependencies. For example, with s
 export ANIMAL_SRC=../src
 node rigging/prepare/wild.mjs sea-turtle
 python rigging/wild.py turtle
+python rigging/refine.py
 ```
 
 The animation builder expects a single triangle primitive with one JPEG texture for imported meshes. Original shapes use vertex colors. Loop timing and the in-place poses live in wild.py. The generator does not assign approval status. Recheck credits and keep regenerated work in draft pending review.

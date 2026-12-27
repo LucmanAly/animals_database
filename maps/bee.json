@@ -9,5 +9,11 @@
  "wing_l": "wing_l",
  "leg_l0": "leg_l0",
  "leg_l1": "leg_l1",
- "leg_l2": "leg_l2"
+ "leg_l2": "leg_l2",
+ "tip_r": "tip_r",
+ "trailing_wing_r": "trailing_wing_r",
+ "trailing_tip_r": "trailing_tip_r",
+ "tip_l": "tip_l",
+ "trailing_wing_l": "trailing_wing_l",
+ "trailing_tip_l": "trailing_tip_l"
 }

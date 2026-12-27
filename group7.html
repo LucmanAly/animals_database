@@ -8,7 +8,7 @@ button{font:inherit;cursor:pointer;border:0;border-radius:30px;background:#25446
 @media(max-width:550px){article{grid-template-columns:102px auto;font-size:14px}}
 </style>
 <b>ANIMALS &nbsp; / &nbsp; GROUP 7</b><h1>Ocean giants</h1>
-<p>Existing recordings and synthetic effects are labeled separately. Silent entries are omitted. Tap a playing clip to stop it.</p>
+<p>Existing recordings and synthetic effects are labeled separately. Silent entries include a reason. Tap a playing clip to stop it.</p>
 <main></main><div role="status"></div>
 <script>
 const data=/*inline*/null;
@@ -21,7 +21,14 @@ function build(rows){
  const box=document.createElement('section');document.querySelector('main').append(box);
  const heading=document.createElement('h2');heading.textContent=a.name;box.append(heading);
  for(const [k,l] of Object.entries({voice:'Dialogue',call:'Call',baby:'Young',eat:'Eating',move:'Motion'})){
- const x=k==='voice'?a.voice:a.sounds[k];if(!x?.file)continue;
+ const x=k==='voice'?a.voice:a.sounds[k];if(!x?.file){
+  if(x?.status==='missing' && x.note){
+   const note=document.createElement('small');
+   note.textContent=l+' omitted — '+x.note;
+   box.append(note);
+  }
+  continue;
+ }
  const row=document.createElement('article'),b=document.createElement('button'),s=document.createElement('div'),d=document.createElement('small'),link=document.createElement('a');
  b.dataset.kind=l;b.textContent='▶ '+l;b.setAttribute('aria-pressed','false');b.setAttribute('aria-label',a.name+' '+l);
  b.onclick=()=>{const same=active===b;stop();if(same)return;active=b;b.setAttribute('aria-pressed','true');b.textContent='Ⅱ '+l;player.src=x.file;player.play().catch(()=>{if(active===b)stop()})};

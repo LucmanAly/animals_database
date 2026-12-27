@@ -226,209 +226,209 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Penguin, eat: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Penguin, move: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Ostrich model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Ostrich, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Ostrich, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Ostrich, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Ostrich, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Ostrich, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Ostrich, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Ostrich, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Ostrich, call: TheKingOfGeeks360, CC0, https://freesound.org/s/867550
 - Ostrich, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Ostrich, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Ostrich, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Ostrich, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Flamingo model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Flamingo, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Flamingo, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Flamingo, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Flamingo, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Flamingo, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Flamingo, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Flamingo, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Flamingo, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Flamingo, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Flamingo, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Flamingo, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Flamingo, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Flamingo, call: TheKingOfGeeks360, CC0, https://freesound.org/s/852645
 - Flamingo, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Flamingo, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Flamingo, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Flamingo, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Pelican model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Pelican, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Pelican, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Pelican, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Pelican, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Pelican, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Pelican, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Pelican, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Pelican, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Pelican, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Pelican, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Pelican, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Pelican, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Meerkat model: Grab3D meerkat (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/meerkat/
-- Meerkat, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Meerkat, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Meerkat, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Meerkat, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Meerkat, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Meerkat, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Meerkat, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Meerkat, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Meerkat, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Meerkat, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Meerkat, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Meerkat, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Meerkat, call: jimipoo32, CC BY 3.0, https://freesound.org/s/489874
 - Meerkat, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Meerkat, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Meerkat, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Meerkat, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sloth model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Sloth, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sloth, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sloth, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sloth, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sloth, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Sloth, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Sloth, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Sloth, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Snake model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
 - Snake, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Snake, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Snake, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Snake, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Snake, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Snake, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Snake, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Snake, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Snake, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Snake, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Snake, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Tortoise model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Tortoise, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Tortoise, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Tortoise, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Tortoise, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Tortoise, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Tortoise, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tortoise, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tortoise, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tortoise, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tortoise, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tortoise, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Tortoise, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Tortoise, call: TheKingOfGeeks360, CC0, https://freesound.org/s/871251
-- Tortoise, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Tortoise, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Tortoise, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sea turtle model: Grab3D sea-turtle (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/sea-turtle/
 - Sea turtle, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea turtle, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea turtle, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sea turtle, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sea turtle, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea turtle, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea turtle, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sea turtle, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Sea turtle, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Sea turtle, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Seal model: Grab3D seal (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/seal/
 - Seal, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Seal, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Seal, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Seal, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Seal, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Seal, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Seal, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Seal, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Seal, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Seal, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Seal, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Seal, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sea lion model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
 - Sea lion, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea lion, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea lion, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Sea lion, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sea lion, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea lion, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea lion, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Sea lion, call: designerschoice, recorded by Kylie Judy, CC BY 4.0, https://freesound.org/s/864106
 - Sea lion, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Sea lion, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Sea lion, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Sea lion, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Walrus model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
 - Walrus, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Walrus, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Walrus, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Walrus, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Walrus, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Walrus, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Walrus, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Walrus, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Walrus, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Walrus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Walrus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Walrus, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Dolphin model: Grab3D dolphin (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/dolphin/
 - Dolphin, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Dolphin, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Dolphin, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Dolphin, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Dolphin, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Dolphin, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Dolphin, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Dolphin, call: ZooSpensefull.com, CC BY 3.0, https://opengameart.org/content/dolphin-sounds
 - Dolphin, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Dolphin, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Dolphin, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Dolphin, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Whale model: Grab3D humpback-whale (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/humpback-whale/
 - Whale, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Whale, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Whale, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Whale, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Whale, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Whale, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Whale, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Whale, call: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Whale, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Whale, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Whale, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Whale, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Shark model: Grab3D great-white-shark (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/great-white-shark/
 - Shark, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Shark, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Shark, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Shark, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Shark, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Shark, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Shark, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Shark, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Shark, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Shark, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Octopus model: Grab3D octopus (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/octopus/
 - Octopus, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Octopus, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Octopus, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Octopus, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Octopus, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Octopus, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Octopus, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Octopus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Octopus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Octopus, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Bat model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Bat, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bat, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bat, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bat, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bat, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bat, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Bat, call: Yannick Dauby, CC BY 2.5, https://commons.wikimedia.org/?curid=1090653
 - Bat, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Bat, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Bat, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Bat, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Bee model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Bee, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bee, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bee, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bee, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bee, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Bee, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bee, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bee, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bee, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bee, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bee, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bee, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Bee, call: YleArkisto, CC BY 4.0, https://freesound.org/s/263673
-- Bee, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Bee, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Bee, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Butterfly model: Grab3D butterfly (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/butterfly/
-- Butterfly, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Butterfly, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Butterfly, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Butterfly, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Butterfly, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Butterfly, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Butterfly, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Butterfly, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Butterfly, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Butterfly, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Butterfly, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Butterfly, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Butterfly, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Butterfly, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Butterfly, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Crab model: Grab3D crab (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/crab/
-- Crab, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Crab, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Crab, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Crab, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Crab, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Crab, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Crab, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Crab, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Crab, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Crab, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Crab, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Crab, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Crab, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Crab, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Crab, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Hermit crab model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
-- Hermit crab, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Hermit crab, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Hermit crab, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Hermit crab, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Hermit crab, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Hermit crab, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
-- Hermit crab, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Hermit crab, idle: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hermit crab, walk: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hermit crab, run: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hermit crab, eat: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hermit crab, sleep: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hermit crab, special: Original animation with contact and timing pass, rigging/refine.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hermit crab, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py
 - Hermit crab, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Lioness model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
 - Lioness, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database

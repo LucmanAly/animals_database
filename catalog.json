@@ -2470,7 +2470,7 @@
      "status": "draft",
      "file": "animals/ostrich/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2479,7 +2479,7 @@
      "status": "draft",
      "file": "animals/ostrich/walk.json",
      "seconds": 1.1,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2488,7 +2488,7 @@
      "status": "draft",
      "file": "animals/ostrich/run.json",
      "seconds": 0.635,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2497,16 +2497,21 @@
      "status": "draft",
      "file": "animals/ostrich/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.0,
+      0.365843,
+      0.557683
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/ostrich/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2515,7 +2520,7 @@
      "status": "draft",
      "file": "animals/ostrich/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -2548,10 +2553,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/ostrich/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Beak taps and seeds (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -2587,7 +2592,7 @@
      "status": "draft",
      "file": "animals/flamingo/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2596,7 +2601,7 @@
      "status": "draft",
      "file": "animals/flamingo/walk.json",
      "seconds": 1.1,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2605,7 +2610,7 @@
      "status": "draft",
      "file": "animals/flamingo/run.json",
      "seconds": 0.635,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2614,16 +2619,21 @@
      "status": "draft",
      "file": "animals/flamingo/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.0,
+      0.397733,
+      0.491454
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/flamingo/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2632,7 +2642,7 @@
      "status": "draft",
      "file": "animals/flamingo/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -2665,10 +2675,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/flamingo/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Water flick and gulp (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -2706,7 +2716,7 @@
      "status": "draft",
      "file": "animals/pelican/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2715,7 +2725,7 @@
      "status": "draft",
      "file": "animals/pelican/walk.json",
      "seconds": 1.23,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2724,7 +2734,7 @@
      "status": "draft",
      "file": "animals/pelican/run.json",
      "seconds": 0.635,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2733,16 +2743,21 @@
      "status": "draft",
      "file": "animals/pelican/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.0,
+      0.064186,
+      0.568835
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/pelican/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2751,7 +2766,7 @@
      "status": "draft",
      "file": "animals/pelican/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -2784,10 +2799,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/pelican/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Water swish and gulp (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -2825,7 +2840,7 @@
      "status": "draft",
      "file": "animals/meerkat/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2834,7 +2849,7 @@
      "status": "draft",
      "file": "animals/meerkat/walk.json",
      "seconds": 0.74,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2843,7 +2858,7 @@
      "status": "draft",
      "file": "animals/meerkat/run.json",
      "seconds": 0.635,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2852,16 +2867,21 @@
      "status": "draft",
      "file": "animals/meerkat/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      -0.004,
+      0.755169,
+      0.379849
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/meerkat/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2870,7 +2890,7 @@
      "status": "draft",
      "file": "animals/meerkat/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -2903,10 +2923,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/meerkat/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Small crisp bite (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -2944,7 +2964,7 @@
      "status": "draft",
      "file": "animals/sloth/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2953,7 +2973,7 @@
      "status": "draft",
      "file": "animals/sloth/walk.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2962,7 +2982,7 @@
      "status": "draft",
      "file": "animals/sloth/run.json",
      "seconds": 2.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2971,16 +2991,21 @@
      "status": "draft",
      "file": "animals/sloth/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.0,
+      0.454147,
+      0.45993
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/sloth/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -2989,7 +3014,7 @@
      "status": "draft",
      "file": "animals/sloth/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -3022,10 +3047,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/sloth/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Leaf tear and chewing (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -3088,10 +3113,15 @@
      "status": "draft",
      "file": "animals/snake/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.010593,
+      0.061433,
+      0.689843
+     ]
     },
     "sleep": {
      "status": "draft",
@@ -3126,17 +3156,17 @@
     },
     "baby": {
      "status": "missing",
-     "note": "No distinct verified young call. Left silent."
+     "note": "Young animal. A general hiss does not verify the age of a hatchling."
     },
     "eat": {
      "status": "draft",
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/snake/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Soft swallow (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -3174,7 +3204,7 @@
      "status": "draft",
      "file": "animals/tortoise/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -3183,7 +3213,7 @@
      "status": "draft",
      "file": "animals/tortoise/walk.json",
      "seconds": 2.46,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -3192,7 +3222,7 @@
      "status": "draft",
      "file": "animals/tortoise/run.json",
      "seconds": 1.39,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -3201,16 +3231,21 @@
      "status": "draft",
      "file": "animals/tortoise/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.0,
+      0.038647,
+      0.502974
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/tortoise/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -3219,7 +3254,7 @@
      "status": "draft",
      "file": "animals/tortoise/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -3239,17 +3274,17 @@
     },
     "baby": {
      "status": "missing",
-     "note": "No distinct verified young call. Left silent."
+     "note": "Young animal. The existing tortoise recording does not establish a hatchling call."
     },
     "eat": {
      "status": "draft",
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/tortoise/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Leaf tear and chewing (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -3312,10 +3347,15 @@
      "status": "draft",
      "file": "animals/turtle/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      -4.9e-05,
+      0.251516,
+      0.654131
+     ]
     },
     "sleep": {
      "status": "draft",
@@ -3340,21 +3380,21 @@
    "sounds": {
     "call": {
      "status": "missing",
-     "note": "No distinct verified call. Left silent."
+     "note": "Adult. No age-matched sea turtle recording cleared for redistribution. The data for the 2024 vocalization study are restricted."
     },
     "baby": {
      "status": "missing",
-     "note": "No distinct verified young call. Left silent."
+     "note": "Young animal. No age-matched sea turtle recording cleared for redistribution. The data for the 2024 vocalization study are restricted."
     },
     "eat": {
      "status": "draft",
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/turtle/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Plant tug (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -3417,10 +3457,15 @@
      "status": "draft",
      "file": "animals/seal/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.053593,
+      0.174412,
+      0.62045
+     ]
     },
     "sleep": {
      "status": "draft",
@@ -3468,10 +3513,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/seal/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Water swish and gulp (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -3534,10 +3579,15 @@
      "status": "draft",
      "file": "animals/sealion/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      -0.000465,
+      0.229912,
+      0.652324
+     ]
     },
     "sleep": {
      "status": "draft",
@@ -3585,10 +3635,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/sealion/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Water swish and gulp (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -3651,10 +3701,15 @@
      "status": "draft",
      "file": "animals/walrus/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      -0.000308,
+      0.254752,
+      0.639035
+     ]
     },
     "sleep": {
      "status": "draft",
@@ -3702,10 +3757,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/walrus/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Shell tap and suction (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -3768,10 +3823,15 @@
      "status": "draft",
      "file": "animals/dolphin/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.000276,
+      0.061717,
+      0.655989
+     ]
     },
     "sleep": {
      "status": "draft",
@@ -3819,10 +3879,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/dolphin/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Water swish and gulp (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -3885,10 +3945,15 @@
      "status": "draft",
      "file": "animals/whale/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      -0.000371,
+      0.191821,
+      0.636237
+     ]
     },
     "sleep": {
      "status": "draft",
@@ -3936,10 +4001,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/whale/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Water filtering (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -4002,10 +4067,15 @@
      "status": "draft",
      "file": "animals/shark/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.000176,
+      0.08728,
+      0.618315
+     ]
     },
     "sleep": {
      "status": "draft",
@@ -4030,21 +4100,21 @@
    "sounds": {
     "call": {
      "status": "missing",
-     "note": "No distinct verified call. Left silent."
+     "note": "Adult. No verified call for the great white model. Rig shark recordings would be a different species."
     },
     "baby": {
      "status": "missing",
-     "note": "No distinct verified young call. Left silent."
+     "note": "Young animal. No verified call for the great white model. Rig shark recordings would be a different species."
     },
     "eat": {
      "status": "draft",
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/shark/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Water swish and gulp (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -4107,10 +4177,15 @@
      "status": "draft",
      "file": "animals/octopus/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.0,
+      0.081,
+      0.143
+     ]
     },
     "sleep": {
      "status": "draft",
@@ -4135,21 +4210,21 @@
    "sounds": {
     "call": {
      "status": "missing",
-     "note": "No distinct verified call. Left silent."
+     "note": "Adult. No verified vocalization for the modeled octopus. Feeding and swimming have separate effects."
     },
     "baby": {
      "status": "missing",
-     "note": "No distinct verified young call. Left silent."
+     "note": "Young animal. No verified vocalization for the modeled octopus. Feeding and swimming have separate effects."
     },
     "eat": {
      "status": "draft",
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/octopus/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Water flick and gulp (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -4185,7 +4260,7 @@
      "status": "draft",
      "file": "animals/bat/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4194,7 +4269,7 @@
      "status": "draft",
      "file": "animals/bat/walk.json",
      "seconds": 0.45,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4203,7 +4278,7 @@
      "status": "draft",
      "file": "animals/bat/run.json",
      "seconds": 0.283,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4212,16 +4287,21 @@
      "status": "draft",
      "file": "animals/bat/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      5.1e-05,
+      0.134935,
+      0.292303
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/bat/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4230,7 +4310,7 @@
      "status": "draft",
      "file": "animals/bat/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -4263,10 +4343,10 @@
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/bat/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Wing flutter and catch (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -4302,7 +4382,7 @@
      "status": "draft",
      "file": "animals/bee/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4311,7 +4391,7 @@
      "status": "draft",
      "file": "animals/bee/walk.json",
      "seconds": 0.255,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4320,7 +4400,7 @@
      "status": "draft",
      "file": "animals/bee/run.json",
      "seconds": 0.17,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4329,16 +4409,21 @@
      "status": "draft",
      "file": "animals/bee/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.000627,
+      -0.035174,
+      0.476237
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/bee/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4347,7 +4432,7 @@
      "status": "draft",
      "file": "animals/bee/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -4367,17 +4452,17 @@
     },
     "baby": {
      "status": "missing",
-     "note": "No distinct verified young call. Left silent."
+     "note": "Young animal. The existing bee recording does not establish a larval sound."
     },
     "eat": {
      "status": "draft",
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/bee/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Nectar sip (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -4413,7 +4498,7 @@
      "status": "draft",
      "file": "animals/butterfly/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4422,7 +4507,7 @@
      "status": "draft",
      "file": "animals/butterfly/walk.json",
      "seconds": 0.61,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4431,7 +4516,7 @@
      "status": "draft",
      "file": "animals/butterfly/run.json",
      "seconds": 0.315,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4440,16 +4525,21 @@
      "status": "draft",
      "file": "animals/butterfly/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.000141,
+      -0.062916,
+      0.277186
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/butterfly/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4458,7 +4548,7 @@
      "status": "draft",
      "file": "animals/butterfly/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -4468,21 +4558,21 @@
    "sounds": {
     "call": {
      "status": "missing",
-     "note": "No distinct verified call. Left silent."
+     "note": "Adult. No verified sound for this blue butterfly. A cracker butterfly recording would be a different animal."
     },
     "baby": {
      "status": "missing",
-     "note": "No distinct verified young call. Left silent."
+     "note": "Young animal. No verified sound for this blue butterfly. A cracker butterfly recording would be a different animal."
     },
     "eat": {
      "status": "draft",
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/butterfly/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Nectar sip (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -4518,7 +4608,7 @@
      "status": "draft",
      "file": "animals/redcrab/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4527,7 +4617,7 @@
      "status": "draft",
      "file": "animals/redcrab/walk.json",
      "seconds": 1.1,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4536,7 +4626,7 @@
      "status": "draft",
      "file": "animals/redcrab/run.json",
      "seconds": 0.635,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4545,16 +4635,21 @@
      "status": "draft",
      "file": "animals/redcrab/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      -0.048775,
+      0.167659,
+      0.302693
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/redcrab/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4563,7 +4658,7 @@
      "status": "draft",
      "file": "animals/redcrab/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -4573,21 +4668,21 @@
    "sounds": {
     "call": {
      "status": "missing",
-     "note": "No distinct verified call. Left silent."
+     "note": "Adult. The model is a generic shore crab. No species and age match with a suitable redistribution license."
     },
     "baby": {
      "status": "missing",
-     "note": "No distinct verified young call. Left silent."
+     "note": "Young animal. The model is a generic shore crab. No species and age match with a suitable redistribution license."
     },
     "eat": {
      "status": "draft",
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/redcrab/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Plant tug (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",
@@ -4623,7 +4718,7 @@
      "status": "draft",
      "file": "animals/hermit/idle.json",
      "seconds": 4.4,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4632,7 +4727,7 @@
      "status": "draft",
      "file": "animals/hermit/walk.json",
      "seconds": 1.25,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4641,7 +4736,7 @@
      "status": "draft",
      "file": "animals/hermit/run.json",
      "seconds": 0.635,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4650,16 +4745,21 @@
      "status": "draft",
      "file": "animals/hermit/eat.json",
      "seconds": 3.6,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
-     "public_ok": true
+     "public_ok": true,
+     "food_xyz": [
+      0.038169,
+      0.286885,
+      0.383408
+     ]
     },
     "sleep": {
      "status": "draft",
      "file": "animals/hermit/sleep.json",
      "seconds": 5,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true
@@ -4668,7 +4768,7 @@
      "status": "draft",
      "file": "animals/hermit/special.json",
      "seconds": 3.7,
-     "source": "Original animation, rigging/wild.py",
+     "source": "Original animation with contact and timing pass, rigging/refine.py",
      "url": "https://github.com/LucmanAly/animals_database",
      "license": "own work, no outside source",
      "public_ok": true,
@@ -4678,21 +4778,21 @@
    "sounds": {
     "call": {
      "status": "missing",
-     "note": "No distinct verified call. Left silent."
+     "note": "Adult. The hermit crab recording considered uses Sampling+, outside this collection’s permitted licenses."
     },
     "baby": {
      "status": "missing",
-     "note": "No distinct verified young call. Left silent."
+     "note": "Young animal. The hermit crab recording considered uses Sampling+, outside this collection’s permitted licenses."
     },
     "eat": {
      "status": "draft",
      "by": "Animal Database sound design",
      "license": "CC0 1.0",
      "file": "animals/hermit/eat.mp3",
-     "what": "Feeding (synthetic effect)",
-     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "what": "Soft fruit nip (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/feeding.py",
      "public_ok": true,
-     "seconds": 2.9
+     "seconds": 3.6
     },
     "move": {
      "status": "draft",

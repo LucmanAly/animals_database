@@ -10,6 +10,8 @@ const $ = i => document.getElementById(i), get = async u => (await fetch(u)).jso
 const RIG = { coral:'coral', anemone:'anemone', giantclam:'giantclam', littlefish:'littlefish', jellyfish:'jellyfish', seahorse:'seahorse', angelfish:'angelfish', seastar:'seastar', fireflies:'fireflies', treefrog:'treefrog', lioness:'lioness', hermit:'hermit', redcrab:'redcrab', butterfly:'butterfly', bee:'bee', bat:'bat', octopus:'octopus', shark:'shark', whale:'whale', dolphin:'dolphin', walrus:'walrus', sealion:'sealion', seal:'seal', turtle:'turtle', tortoise:'tortoise', snake:'snake', sloth:'sloth', meerkat:'meerkat', pelican:'pelican', flamingo:'flamingo', ostrich:'ostrich', hen:'hen', eagle:'eagle', owl:'owl', parrot:'parrot', penguin:'penguin', giraffe:'giraffe', hippo:'hippo', camel:'camel', monkey:'monkey', fennec:'fennec', cow:'cow', sheep:'sheep', goat:'goat', zebra:'zebra', bear:'bear', lion: 'lion', tiger: 'tiger', horse: 'horse', fox: 'fox', fox_simple: 'fox_rig', horse_simple: 'horse_rig', dog: 'fox_rig', elephant: 'elephant_rig' }; // add a line for each new map
 const g = new T.WebGLRenderer({ canvas: $('c'), antialias: true, preserveDrawingBuffer: true }), s = new T.Scene(), cam = new T.PerspectiveCamera(26, 1, .01, 500); s.background = new T.Color('#cfe8f4');
 s.add(new T.HemisphereLight('#ffffff', '#b0a880', 3)); const sun = new T.DirectionalLight('#ffffff', 2.5); sun.position.set(5, 6, 3); s.add(sun); const grid = new T.GridHelper(40, 80, '#88aaaa', '#aabbcc'); s.add(grid);
+import {attachments} from './contact.js';
+let accessories;
 let model, rig, clip, box, hold = false; const size = () => { g.setPixelRatio(Math.min(2, devicePixelRatio)); g.setSize(innerWidth, innerHeight); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); }; addEventListener('resize', size); size();
 let azimuth=1.17, elevation=.17, drag=null;
 const canvas=$('c');
@@ -27,7 +29,7 @@ canvas.onlostpointercapture=()=>{drag=null};
 window.at=(t,turn)=>{hold=true;draw(t,turn)};
 function draw(t,turn){
   if(!clip)return;
-  play(rig,clip,t);
+  play(rig,clip,t);accessories?.update(t);
   const z=box.getSize(new T.Vector3()),q=box.getCenter(new T.Vector3());
   const inset=Math.min($('bar').offsetHeight,innerHeight*.48);
   const room=Math.min(innerWidth, innerHeight-inset);
@@ -42,6 +44,7 @@ function draw(t,turn){
 }
 let asked = 0;
 window.show = async (id, action, on) => { const me = ++asked, x = D.animals.find(a => a.id === id).motions[action]; clip = null;
+  accessories?.dispose();accessories=null;
   elevation=['butterfly','bat','turtle','snake','seastar','octopus','redcrab'].includes(id)?1.02:.17;
   azimuth=1.17;
   if(model){
@@ -52,7 +55,12 @@ window.show = async (id, action, on) => { const me = ++asked, x = D.animals.find
     L.loadAsync(`test_models/${on}.glb`),get(`maps/${RIG[on]}.json`),get(x.file)
   ]);
   const m=asset.scene;
-  if (me !== asked) return null; if (model) s.remove(model); model = m; model.traverse(o => { o.frustumCulled = false; }); s.add(model); rig = bind(T, model, map); box = new T.Box3().setFromObject(model); grid.position.y = box.min.y; clip = motion; $('i').textContent = `${x.status}, ${clip.seconds} s`; return clip.seconds; };
+  if (me !== asked) return null; if (model) s.remove(model); model = m; model.traverse(o => { o.frustumCulled = false; }); s.add(model); rig = bind(T, model, map); box = new T.Box3().setFromObject(model); grid.position.y = box.min.y; clip = motion;
+  if(on===clip.animal && (clip.meal||on==='sloth')){
+    accessories=attachments(s,rig,clip);
+    if(clip.meal)box.expandByPoint(new T.Vector3(...clip.meal.location));
+  }
+  $('i').textContent = `${x.status}, ${clip.seconds} s`; return clip.seconds; };
 window.showRaw = async (id, action, on) => { const m = D.animals.find(a => a.id === id).motions, x = m[action]; m[action] = { status: 'draft', file: `animals/${id}/${action}.json` }; const r = await show(id, action, on); m[action] = x; return r; }; // a clip that is not in the catalog yet
 const fill = (e, l) => { e.replaceChildren(...l.map(v => new Option(v, v))); }, go = () => { hold = false; return window.show($('a').value, $('m').value, $('on').value); };
 fill($('a'), D.animals.map(a => a.id)); fill($('m'), Object.keys(D.animals[0].motions)); fill($('on'), Object.keys(RIG)); $('on').value='lion'; for (const i of ['a', 'm', 'on']) $(i).onchange = go;
