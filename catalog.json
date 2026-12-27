@@ -2345,46 +2345,120 @@
    "food": "fish",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/penguin/idle.json",
+     "seconds": 4,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/penguin/walk.json",
+     "seconds": 1.03,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/penguin/run.json",
+     "seconds": 0.64,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/penguin/eat.json",
+     "seconds": 3.6,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "food_xyz": [
+      0,
+      0.255,
+      0.747
+     ]
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/penguin/sleep.json",
+     "seconds": 3.2,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/penguin/special.json",
+     "seconds": 4,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "flipper display"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/penguin/call.mp3",
-     "seconds": 1.69,
+     "seconds": 1.698,
      "license": "CC0",
      "by": "Bidone",
      "url": "https://opengameart.org/content/penguin-sounds",
-     "public_ok": true
+     "public_ok": true,
+     "what": "Penguin call, trimmed and leveled"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/penguin/baby.mp3",
+     "what": "Young bird call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 2.09
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/penguin/eat.mp3",
+     "what": "Fish gulp (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 3.187
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/penguin/move.mp3",
+     "what": "Snow steps (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 2.691
     }
    },
    "look_at": [],
-   "habitat": "ice"
+   "habitat": "ice",
+   "model": "test_models/penguin.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/penguin.glb",
+    "map": "maps/penguin.json",
+    "by": "Grab3D penguin (AI-assisted), simplified, aligned and rigged here with articulated eyelids",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/penguin/",
+    "public_ok": true
+   }
   },
   {
    "id": "ostrich",

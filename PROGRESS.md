@@ -1,10 +1,10 @@
 # Progress
 
-**Now:** building group 4. The request to start the next phase leaves groups 1 and 3 in draft. Group 2 is approved.
+**Now:** waiting for OK on group 4. The request to start the next phase leaves groups 1 and 3 in draft. Group 2 is approved.
 
 ## Group 4
 
-Hen, Eagle, Owl, Parrot. 4 of 5 birds have 6 motion clips and 4 sounds each. Open group4.html for listening and view.html for the 3D models through a local HTTP server. See the credits for sources.
+Hen, Eagle, Owl, Parrot, Penguin. 5 of 5 birds have 6 motion clips and 4 sounds each. Open group4.html for listening and view.html for the 3D models through a local HTTP server. See the credits for sources.
 The existing adult calls were adjusted to about -19 LUFS. The 3 other effects for each bird are synthetic, including illustrative chick calls. All ten slots remain draft for review.
 Ground movements only. Wings are folded on the source meshes. Quick steps are a faster ground gait, and eating uses raised food at the coordinates in each eat slot. Small skin intersections and stylized blinking remain possible. The eagle starter is preserved as eagle_simple.glb.
 The render shows six actions per bird. No speech is included.

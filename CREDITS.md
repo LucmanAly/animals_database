@@ -214,7 +214,17 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Parrot, baby: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Parrot, eat: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Parrot, move: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Penguin model: Grab3D penguin (AI-assisted), simplified, aligned and rigged here with articulated eyelids, CC0 1.0, https://grab3d.com/models/animals/penguin/
+- Penguin, idle: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Penguin, walk: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Penguin, run: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Penguin, eat: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Penguin, sleep: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Penguin, special: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Penguin, call: Bidone, CC0, https://opengameart.org/content/penguin-sounds
+- Penguin, baby: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Penguin, eat: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Penguin, move: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Ostrich, call: TheKingOfGeeks360, CC0, https://freesound.org/s/867550
 - Flamingo, call: TheKingOfGeeks360, CC0, https://freesound.org/s/852645
 - Meerkat, call: jimipoo32, CC BY 3.0, https://freesound.org/s/489874
