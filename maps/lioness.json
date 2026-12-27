@@ -1,0 +1,15 @@
+{
+ "body": "body",
+ "chest": "chest",
+ "neck": "neck",
+ "head": "head",
+ "jaw": "jaw",
+ "ear_r": "ear_r",
+ "front_leg_r": "front_leg_r",
+ "back_leg_r": "back_leg_r",
+ "ear_l": "ear_l",
+ "front_leg_l": "front_leg_l",
+ "back_leg_l": "back_leg_l",
+ "tail": "tail",
+ "tail_2": "tail_2"
+}

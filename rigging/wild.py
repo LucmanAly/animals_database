@@ -67,6 +67,7 @@ def put(P,N,F,col,b):
  else:w[:,list(bones).index(b)]=1
  if w.shape[1]<4:w=np.pad(w,((0,0),(0,4-w.shape[1])))
  j=np.argsort(-w,axis=1)[:,:4];w=np.take_along_axis(w,j,axis=1)
+ j[w==0]=0
  parts.append((p,unit(n),uv,j,w/w.sum(1,keepdims=True),F.ravel()+count))
  count+=len(p)
 def grid(h,w):
@@ -264,6 +265,7 @@ def pose(act,t):
 def clips():
  folder=Path('animals')/id;folder.mkdir(exist_ok=True)
  for act,sec in zip(['idle','walk','run','eat','sleep','special'],[4.4,{'sloth':4.4,'meerkat':.74,'pelican':1.23,'tortoise':2.46,'turtle':2.15,'whale':3.26,'shark':2.16,'octopus':2.33,'walrus':2.5,'bee':.255,'butterfly':.61,'bat':.45,'hermit':1.25}.get(id,1.1),2.6 if id=='sloth' else 1.39 if id in ('whale','tortoise','turtle','walrus','octopus') else {'bee':.17,'butterfly':.315,'bat':.283}.get(id,.635),3.6,5,3.7]):
+  if id in 'lioness treefrog fireflies seastar angelfish seahorse jellyfish littlefish giantclam anemone coral'.split() and act not in ('idle','special'):continue
   samples=64
   frames=[pose(act,j/samples) for j in range(samples)];frames.append(frames[0])
   def keys(data):
@@ -415,6 +417,8 @@ def habitat_pose(act,t,r):
    r['arm_'+str(j)]=[w*cos(a),.085*v,-w*sin(a)]
    r['arm_'+str(j)+'_tip']=[-.89*w*cos(a),.127*c,.89*w*sin(a)]
  elif id in water_src or id in ('walrus','sealion'):
+  if id=='littlefish':
+   amp=1.18 if sp else .38;v=sin(u*4);u*=4;move[2]=.142*sin(t*tau)**3 if sp else .022*sin(t*tau)
   side=id in ('shark','littlefish');fin=id in ('turtle','sealion','walrus')
   r['body']=[.094*v*amp,.085*c*amp,.085*v*amp]
   move[1]=.043*amp*v
@@ -545,7 +549,7 @@ def small_build():
  if id=='bat':bat()
  elif id=='bee':bee()
  elif id=='hermit':hermit()
- elif id in ['redcrab','treefrog','butterfly','jellyfish']:imported({'redcrab':'crab','treefrog':'frog'}.get(id,id),tiny_rig)
+ elif id in ['redcrab','butterfly','jellyfish']:imported({'redcrab':'crab'}.get(id,id),tiny_rig)
  else:extra_build()
 def small_pose(act,t,r):
  u=t*tau;v=sin(u);c=cos(u);walk=act in ('walk','run');run=act=='run';rest=act=='sleep';e=sin(u/2)**4 if act=='eat' else 0;sp=act=='special'
@@ -579,6 +583,193 @@ def small_pose(act,t,r):
   if walk:move[0]=.039*v
  else:return extra_pose(act,t,r)
  return r,move/h,stride/h
+
+def lioness():
+ coat='bc834d';cream='e7c397'
+ bone('body',[0,.372,0]);bone('chest',[0,.38,.16]);bone('neck',[0,.439,.242],'chest');bone('head',[0,.49,.328],'neck');bone('jaw',[0,.463,.413],'head')
+ def bind(p):
+  w=smooth(.001,.229,p[:,2]);return dict(body=1-w,chest=w)
+ tube([[0,.365,-.389],[0,.381,-.29],[0,.393,-.113],[0,.367,.1],[0,.38,.22],[0,.416,.319]],[(.002,.012),(.12,.146),(.103,.118),(.141,.166),(.133,.165),(.034,.049)],shade(coat,6,38),bind,34,6)
+ tube([[0,.401,.14],[0,.44,.223],[0,.497,.338],[0,.496,.399]],[.137,.136,.108,.068],shade(coat,7,38),'neck',26)
+ ball([0,.506,.389],[.111,.104,.117],shade('c68a51',8,32),'head',m=36)
+ ball([0,.492,.466],[.059,.061,.086],shade(coat),'head',(-.34,0,0),24)
+ for s,k in sides:
+  ear=bone('ear_'+k,[s*.072,.566,.344],'head')
+  ball([s*.094,.591,.343],[.045,.054,.021],brown,ear,(-.19,s*.341,-.4*s),24)
+  ball([s*.094,.592,.356],[.038,.047,.016],shade('deb885'),ear,(-.19,s*.34,-s*.4),24)
+  ball([s*.055,.513,.482],[.027,.015,.012],'39231c','head',(.05,s*.43,s*.19))
+  ball([s*.056,.514,.488],.012,'d5a650','head')
+  ball([s*.057,.514,.496],.008,black,'head');ball([s*.058,.519,.502],.003,ivory,'head',m=10)
+  ball([s*.033,.458,.503],[.049,.034,.056],shade(cream,6,20),'head')
+  for i in range(4):
+   q=[s*.054,.453+i*.005,.543-i*.001]
+   tube([q,[s*.104,.449+i*.006,.57],[s*.142,.436+i*.011,.583]],[.001,.0008,.00025],ivory,'head',6,2,(0,1,0))
+  for front in (True,False):
+   z=.21 if front else -.279;x=.084*s
+   b=bone(('front_leg_' if front else 'back_leg_')+k,[x,.374,z],'chest' if front else 'body')
+   q=[[x,.477,z-.018],[x,.343,z],[x,.226,z-.043],[x,.104,z-.011],[x,.039,z]] if front else [[x,.478,z],[x,.355,z+.03],[x,.238,z+.089],[x,.139,z-.02],[x,.035,z+.011]]
+   tube(q,[.017,.066 if front else .081,.045 if front else .053,.026,.024],shade(coat,6,13),b,20,5)
+   ball([x,.031,z+.023],[.042,.03,.06],shade(coat),b)
+   for j in [-1,0,1]:ball([x+j*.022,.021,z+.069-.006*abs(j)],[.016,.02,.023],shade(cream),b)
+ ball([0,.482,.55],[.036,.018,.017],'49302b','head')
+ ball([0,.43,.489],[.06,.021,.054],black,'jaw')
+ ball([0,.422,.493],[.056,.024,.051],cream,'jaw')
+ bone('tail',[0,.417,-.324]);bone('tail_2',[0,.213,-.466],'tail')
+ def tail(p):
+  w=smooth(.26,.135,p[:,1]);return dict(tail=1-w,tail_2=w)
+ tube([[0,.42,-.307],[0,.394,-.409],[0,.199,-.468],[.036,.092,-.497],[.144,.068,-.51]],[.024,.019,.014,.012,.01],shade(coat),tail,12,6,(0,0,1))
+ ball([.148,.066,-.505],[.045,.021,.019],shade('543123'),'tail_2',(0,-.24,0))
+ finish()
+def treefrog():
+ bone('body',[0,.205,0]);bone('head',[0,.26,.142]);bone('jaw',[0,.221,.215],'head')
+ ball([0,.212,-.051],[.167,.136,.31],shade('59a832',8,58),ang=(-.26,0,0),m=30)
+ ball([0,.271,.19],[.215,.128,.185],shade('6ab139',5,45),'head',m=30)
+ ball([0,.216,.211],[.203,.074,.161],shade('eadba9'),'jaw',m=24)
+ for s,k in sides:
+  ball([s*.135,.353,.238],[.085,.096,.093],shade('60942c'),'head',m=24)
+  ball([s*.155,.367,.276],[.076,.077,.069],'d93c17','head',m=24)
+  ball([s*.191,.374,.326],[.016,.057,.018],black,'head',(0,s*.621,0))
+  ball([s*.196,.396,.339],.011,ivory,'head')
+  ball([s*.055,.3,.36],[.006,.009,.006],brown,'head')
+  for front in (True,False):
+   z=.15 if front else -.195
+   b=bone(('front_leg_' if front else 'back_leg_')+k,[s*.096,.214,z])
+   path=[[s*.097,.213,.15],[s*.243,.132,.038],[s*.233,.037,.276]] if front else [[s*.086,.156,-.188],[s*.212,.194,-.026],[s*.295,.071,-.309],[s*.317,.03,-.095]]
+   tube(path,[.048,.042,.022] if front else [.077,.068,.041,.023],shade('75b333',7,22),b,16,5)
+   if not front:ball([s*.159,.192,-.081],[.043,.065,.157],'347997',b,m=18)
+   for j in range(-1,3):
+    p=A(path[-1]);tip=p+[s*(j-.19)*.068,-p[1]+.015,.119-.024*abs(j)]
+    tube([p,tip],[.015,.008],'f4831f',b,8);ball(tip,[.023,.014,.024],'ff9829',b,m=12)
+ finish()
+def lights():
+ bone('body',[0,.422,0])
+ for j in range(7):
+  p=A([.38*sin(2.44*j),.4+.27*sin(j*1.76),.404*cos(j*2.44)])
+  b=bone('bug_'+str(j),p+[0,-.092,0]);tip=bone('lamp_'+str(j),p,b)
+  ball(p,[.021,.02,.052],black,b)
+  ball(p+[0,0,.036],[.019,.019,.021],'b54821',b)
+  ball(p+[0,0,-.052],[.018,.017,.027],'edff45',tip)
+  for s,k in sides:
+   ball(p+[s*.025,.012,-.015],[.013,.004,.051],'acb09c',b,(.19,-s*.62,0),12)
+   tube([p+[s*.009,.006,.046],p+[s*.022,.014,.081]],[.002,.001],black,b,6)
+ finish()
+def star():
+ bone('body',[0,.066,0]);ball([0,.071,0],[.164,.061,.164],shade('d45824',12),m=26)
+ for j in range(5):
+  u=j*tau/5;d=A([sin(u),0,cos(u)])
+  b=bone('arm_'+str(j),d*.109+[0,.066,0])
+  path=[d*a+[0,h,0] for a,h in [(.041,.076),(.166,.066),(.366,.037),(.466,.016)]]
+  tube(path,[(.11,.062),(.091,.059),(.045,.034),(.008,.009)],shade('e36e33',12,44),b,16,4,(cos(u),0,-sin(u)))
+  for a in np.linspace(.121,.434,10):
+   for s in [-1,0,1]:
+    ball(d*a+A([0,.17-.296*a-.011*abs(s),0])+A([cos(u),0,-sin(u)])*(.47-a)*s*.153,.016-.02*a,'ffbf77',b,m=8)
+ finish()
+def reef_fish():
+ horse=id=='seahorse'
+ bone('body',[0,.49,0]);bone('head',[0,.778,.012] if horse else [0,.45,.15])
+ if horse:
+  bone('tail',[0,.329,-.011]);bone('tail_tip',[0,.096,-.158],'tail')
+  tube([[0,.272,.016],[0,.479,.028],[0,.656,-.067],[0,.792,-.027]],[.061,.128,.074,.094],shade('e9a32e',11,17),'body',22,6)
+  ball([0,.811,.026],[.102,.104,.149],shade('e5a030',10),'head',m=26)
+  tube([[0,.817,.06],[0,.766,.172],[0,.735,.295]],[.077,.031,.036],gold,'head',18)
+  eyes([.086,.833,.074],.027,brown)
+  tube([[0,.346,.021],[0,.17,.034],[0,.084,-.072],[0,.101,-.186],[0,.181,-.21],[0,.195,-.133],[0,.15,-.133]],[.073,.054,.037,.025,.02,.014,.003],shade('e19626'),lambda p:{'tail':smooth(-.17,-.072,p[:,2]),'tail_tip':1-smooth(-.17,-.072,p[:,2])},16,6)
+  for j in range(7):
+   a=.348+.056*j
+   ball([0,a,-.083-.021*j],[.017,.029,.046],shade('b5632a'),m=10)
+  for j in range(4):tube([[0,.875,-.074+j*.035],[0,.971-.019*abs(j-2),-.112+j*.046]],[.031,.002],gold,'head')
+ else:
+  bone('tail',[0,.445,-.179]);bone('tail_tip',[0,.445,-.284],'tail')
+  def stripes(p,n):
+   v=p[:,2]+.124*(p[:,1]-.46)
+   return np.where((abs(np.sin(18*v+.17))<.389)[:,None],[29,36,50],[224,211,159])+rng.normal(size=(len(p),1))*6
+  ball([0,.445,0],[.088,.271,.293],stripes,m=52)
+  for s in [-1,1]:
+   tube([[0,.461+s*.17,.069],[0,.461+s*.31,-.093],[0,.461+s*.437,-.252]],[(.027,.161),(.016,.089),(.002,.004)],shade('ca8e34',11),'body',14,7)
+  tube([[0,.446,-.195],[0,.446,-.28],[0,.446,-.429]],[(.04,.109),(.02,.047),(.007,.153)],shade('ebae43',11),'tail_tip',18,5)
+  ball([0,.432,.241],[.054,.068,.079],shade('dfac3b'),'head')
+  eyes([.051,.483,.216],.029,gold)
+  for s in [-1,1]:tube([[s*.021,.354,.116],[s*.042,.128,.022],[s*.053,.03,-.087]],[.009,.004,.001],'ffdfa3')
+ for s,k in sides:
+  b=bone('fin_'+k,[s*.059,.561,-.018] if horse else [s*.062,.428,.09])
+  ball(bones[b][1]+[s*.048,0,-.051],[.011,.043,.088],'ffce70',b,(.18,-s*.65,0))
+ finish()
+def reef():
+ bone('body',[0,.189,0])
+ if id=='giantclam':
+  for j in [1,-1]:
+   b=bone('valve_'+str(j),[0,.251,-.267])
+   a,t=np.meshgrid(np.linspace(-pi*.49,pi*.49,86),np.linspace(.01,1,24))
+   length=.723*(1+.065*np.cos(12*a));z=length*np.cos(a)*t-.267;x=.681*length*np.sin(a)*t
+   h=(.191*np.sin(t*2.07)+.046*np.cos(a*12)*t)*np.cos(a*.63)
+   P=np.stack((x,.251+j*h,z),-1)
+   N=unit(np.cross(np.gradient(P,axis=0),np.gradient(P,axis=1)))*j
+   put(P,N,grid(*a.shape),shade('c9ad8b',8),b)
+   tube(P[-1],np.full(86,.014),'f7e4bb',b,8,1,(0,1,0))
+   tube(P[-1]*[.95,1,.95]-[0,.027*j,0],np.full(86,.023),shade('2774a1',17),b,10,1,(0,1,0))
+  ball([0,.248,-.07],[.264,.112,.209],shade('415480',14))
+ elif id=='anemone':
+  tube([[0,0,0],[0,.214,0],[0,.312,0]],[.221,.162,.274],shade('bd5b4a'),m=36)
+  ball([0,.292,0],[.281,.055,.281],shade('ee9360'),m=32)
+  for j in range(12):
+   u=tau*j/12;d=A([sin(u),0,cos(u)]);b=bone('tendril_'+str(j),d*.142+[0,.279,0])
+   for i in range(4):
+    p=d*(.064+.053*i)+[0,.306,0];end=p+d*(.076+i*.046)+[.048*sin(j+i),rng.uniform(.197,.405),.046*cos(j+i)]
+    tube([p,p*.6+end*.4+d*.072,end],[.022,.019,.013],shade('ea8669' if i%2 else 'f3a874'),b,9,5)
+    ball(end,.023,'ffdd98',b,m=10)
+ else:
+  ball([0,.064,0],[.346,.067,.221],shade('926a55',12),m=22)
+  for j in range(9):
+   u=j*2.4;d=A([sin(u),0,cos(u)]);p=d*.117+[0,.041,0];b=bone('polyp_'+str(j),p)
+   end=p+d*.216+[0,.51+.199*sin(j),0]
+   tube([p,p*.5+end*.5+d*.035,end],[.058,.043,.022],shade('dd6144',10),b,13,5)
+   ball(end,.023,'f69b79',b)
+   for l in range(5):
+    q=p+(end-p)*(.23+l*.137)
+    tip=q+[.107*cos(l*2+j),.131,.092*sin(l*2+j)]
+    tube([q,tip-[0,.086,0],tip],[.033,.024,.016],shade('e77353'),b,10,4)
+    ball(tip,.017,'ffaf8b',b,m=10)
+ finish()
+def extra_build():
+ {'lioness':lioness,'treefrog':treefrog,'fireflies':lights,'seastar':star,'seahorse':reef_fish,'angelfish':reef_fish}.get(id,reef)()
+def extra_pose(act,t,r):
+ u=t*tau;v=sin(u);c=cos(u);sp=act=='special';a=.5*(1-c);h=bones['body'][1][1];m=A([0.,0.,0.])
+ if id=='lioness':
+  r['chest'][0]=.013*v;r['neck'][0]=-.16*a*sp;r['head']=[.041*c,(.79 if sp else .204)*v,.064*v]
+  r['tail'][1]=.22*c;r['tail_2'][1]=.43*sin(2*u-.61)
+  for s,k in sides:r['ear_'+k][1]=s*.31*sin(2*u+s)
+ elif id=='treefrog':
+  jump=sp*max(0,-cos(u))**2
+  m[1]=.443*jump;r['body'][0]=-.43*jump*v;r['head'][1]=.198*v
+  for s,k in sides:
+   r['back_leg_'+k][0]=.931*jump;r['front_leg_'+k][0]=-.49*jump
+ elif id=='fireflies':
+  for j in range(7):
+   r['bug_'+str(j)]=[.34*cos(u+j),.51*sin(u+j),.316*sin(2*u+j)]
+   r['lamp_'+str(j)][0]=1.54*(1+cos((2 if sp else 1)*u+j))
+ elif id=='seastar':
+  for j in range(5):
+   q=tau*j/5;l=(.65 if sp else .107)*(.5+.5*cos(u+j))
+   r['arm_'+str(j)]=[-l*cos(q),.039*v,l*sin(q)]
+ elif id=='jellyfish':
+  m[1]=.114*v
+  for j in range(8):
+   q=tau*j/8;l=(.315 if sp else .148)*v
+   r['bell_'+str(j)]=[l*cos(q),0,-l*sin(q)];r['thread_'+str(j)]=[.143*sin(2*u+j),0,.126*cos(u+j)]
+ elif id in ('seahorse','angelfish'):
+  m[1]=.043*v;r['body'][1]=.18*c;r['head'][0]=.094*v
+  if id=='seahorse':r['tail'][0]=.19*v;r['tail_tip'][0]=(.84 if sp else .28)*v
+  else:r['tail'][1]=.291*v;r['tail_tip'][1]=.32*sin(u-.42)
+  for s,k in sides:r['fin_'+k][1]=s*(.73 if sp else .27)*sin(4*u)
+ elif id=='giantclam':
+  for s,k in sides:r['valve_'+str(s)][0]=s*(.203 if sp else .057)*a
+ elif id=='coral':
+  for j in range(9):r['polyp_'+str(j)][2]=(.024 if sp else .009)*sin(u+.53*j)
+ else:
+  for j in range(12):
+   q=tau*j/12;l=.59*a if sp else .097*v
+   r['tendril_'+str(j)]=[-l*cos(q)+.154*sin(u+j),0,l*sin(q)+.173*cos(u+j)]
+ return r,m/h,0
 
 def build(name):
  global bones,parts,count,id,rng

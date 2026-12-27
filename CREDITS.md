@@ -430,3 +430,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Hermit crab, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Hermit crab, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Hermit crab, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Lioness model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
+- Lioness, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Lioness, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Lioness, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py

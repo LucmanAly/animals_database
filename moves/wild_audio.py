@@ -25,10 +25,24 @@ def make(id):
  calls=dict(pelican=163,sloth=870,seal=310,walrus=103,whale=154,snake=0)
  babies=dict(ostrich=1860,flamingo=1250,pelican=769,meerkat=2070,sloth=1380,seal=629,sealion=497,walrus=453,dolphin=2730,whale=407,bat=3620)
  for k in ['call','baby','eat','move']:
+  extra=id in 'lioness treefrog fireflies seastar angelfish seahorse jellyfish littlefish giantclam anemone coral'.split()
+  if extra and k!='move':continue
   dur={'baby':2.2,'call':3.32,'move':3.,'eat':2.86}[k]
   y=np.zeros(round(sr*dur));path=folder/(k+'.mp3')
   if k=='call' and id in ('seal','walrus','whale'):path=folder/'effect.mp3'
-  if k in ('baby','call'):
+  if extra:
+   if id in ('lioness','treefrog','fireflies'):
+    for t0 in ([.3,.89,1.59,2.34] if id=='lioness' else [1.08,2.604] if id=='treefrog' else [.184,.38,.64,1.59,1.77,1.95]):
+     if id!='fireflies':event(t0,.24,bw=(81,436),vol=2.36)
+     for j in range(13):event(t0+rng.uniform(0,.18),.079,bw=(941,5500),vol=.16)
+   else:
+    for t0 in [.06,1,1.92]:
+     event(t0,1.39,bw=(76,341+i%370),vol=1.86)
+     for j in range(14):
+      f0=rng.uniform(240,890)
+      event(t0+rng.uniform(0,.69),.092,f0,f0*1.38,vol=.031)
+    if id=='giantclam':event(1.81,.148,bw=(212,823),vol=1.96)
+  elif k in ('baby','call'):
    base=(calls if k=='call' else babies).get(id)
    if base is None:continue
    for j,t in enumerate([.08,1.33] if k=='call' else [.12,.71,1.29]):

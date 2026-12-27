@@ -4717,6 +4717,55 @@
     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
     "public_ok": true
    }
+  },
+  {
+   "id": "lioness",
+   "name": "Lioness",
+   "group": 9,
+   "habitat": "savanna",
+   "motions": {
+    "idle": {
+     "status": "draft",
+     "file": "animals/lioness/idle.json",
+     "seconds": 4.4,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
+    },
+    "special": {
+     "status": "draft",
+     "file": "animals/lioness/special.json",
+     "seconds": 3.7,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Lookout"
+    }
+   },
+   "sounds": {
+    "move": {
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/lioness/move.mp3",
+     "what": "Grass rustle (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.03
+    }
+   },
+   "model": "test_models/lioness.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/lioness.glb",
+    "map": "maps/lioness.json",
+    "by": "Animal Database, original procedural model",
+    "license": "CC0 1.0",
+    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
+    "public_ok": true
+   }
   }
  ]
 }
