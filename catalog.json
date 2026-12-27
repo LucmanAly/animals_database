@@ -1973,48 +1973,122 @@
    "food": "fish",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/eagle/idle.json",
+     "seconds": 4,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/eagle/walk.json",
+     "seconds": 1.15,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/eagle/run.json",
+     "seconds": 0.74,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/eagle/eat.json",
+     "seconds": 3.6,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "food_xyz": [
+      0,
+      0.226,
+      0.738
+     ]
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/eagle/sleep.json",
+     "seconds": 3.2,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/eagle/special.json",
+     "seconds": 4,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "call skyward"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/eagle/call.mp3",
-     "seconds": 3.1,
+     "seconds": 3.082,
      "license": "CC0",
      "by": "CCCanary",
      "url": "https://freesound.org/s/350753",
-     "public_ok": true
+     "public_ok": true,
+     "what": "Eagle call, trimmed and leveled"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/eagle/baby.mp3",
+     "what": "Young bird call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 2.09
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/eagle/eat.mp3",
+     "what": "Fish gulp (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 3.187
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/eagle/move.mp3",
+     "what": "Talons on rock (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 2.691
     }
    },
    "look_at": [
     "starter/mesh2motion/bird: take-off, flap, glide, land, hop, walk, idle"
    ],
-   "habitat": "air"
+   "habitat": "air",
+   "model": "test_models/eagle.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/eagle.glb",
+    "map": "maps/eagle.json",
+    "by": "Grab3D eagle (AI-assisted), simplified, aligned and rigged here with articulated eyelids",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/eagle/",
+    "public_ok": true
+   }
   },
   {
    "id": "owl",

@@ -181,7 +181,17 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Hen, baby: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Hen, eat: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Hen, move: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Eagle model: Grab3D eagle (AI-assisted), simplified, aligned and rigged here with articulated eyelids, CC0 1.0, https://grab3d.com/models/animals/eagle/
+- Eagle, idle: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Eagle, walk: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Eagle, run: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Eagle, eat: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Eagle, sleep: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Eagle, special: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Eagle, call: CCCanary, CC0, https://freesound.org/s/350753
+- Eagle, baby: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Eagle, eat: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Eagle, move: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Owl, call: craigsmith, CC0, https://freesound.org/s/479588
 - Parrot, call: loganzsound, CC0, https://freesound.org/s/875522
 - Penguin, call: Bidone, CC0, https://opengameart.org/content/penguin-sounds

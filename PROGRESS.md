@@ -4,7 +4,7 @@
 
 ## Group 4
 
-Hen. 1 of 5 birds have 6 motion clips and 4 sounds each. Open group4.html for listening and view.html for the 3D models through a local HTTP server. See the credits for sources.
+Hen, Eagle. 2 of 5 birds have 6 motion clips and 4 sounds each. Open group4.html for listening and view.html for the 3D models through a local HTTP server. See the credits for sources.
 The existing adult calls were adjusted to about -19 LUFS. The 3 other effects for each bird are synthetic, including illustrative chick calls. All ten slots remain draft for review.
 Ground movements only. Wings are folded on the source meshes. Quick steps are a faster ground gait, and eating uses raised food at the coordinates in each eat slot. Small skin intersections and stylized blinking remain possible. The eagle starter is preserved as eagle_simple.glb.
 The render shows six actions per bird. No speech is included.
