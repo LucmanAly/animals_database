@@ -1,0 +1,20 @@
+{
+ "body": "body",
+ "head": "head",
+ "arm_0": "arm_0",
+ "arm_0_tip": "arm_0_tip",
+ "arm_1": "arm_1",
+ "arm_1_tip": "arm_1_tip",
+ "arm_2": "arm_2",
+ "arm_2_tip": "arm_2_tip",
+ "arm_3": "arm_3",
+ "arm_3_tip": "arm_3_tip",
+ "arm_4": "arm_4",
+ "arm_4_tip": "arm_4_tip",
+ "arm_5": "arm_5",
+ "arm_5_tip": "arm_5_tip",
+ "arm_6": "arm_6",
+ "arm_6_tip": "arm_6_tip",
+ "arm_7": "arm_7",
+ "arm_7_tip": "arm_7_tip"
+}
