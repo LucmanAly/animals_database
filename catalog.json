@@ -5011,6 +5011,55 @@
     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
     "public_ok": true
    }
+  },
+  {
+   "id": "jellyfish",
+   "name": "Jellyfish",
+   "group": 10,
+   "habitat": "sea",
+   "motions": {
+    "idle": {
+     "status": "draft",
+     "file": "animals/jellyfish/idle.json",
+     "seconds": 4.4,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
+    },
+    "special": {
+     "status": "draft",
+     "file": "animals/jellyfish/special.json",
+     "seconds": 3.7,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Pulse"
+    }
+   },
+   "sounds": {
+    "move": {
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/jellyfish/move.mp3",
+     "what": "Water ambience (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.03
+    }
+   },
+   "model": "test_models/jellyfish.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/jellyfish.glb",
+    "map": "maps/jellyfish.json",
+    "by": "Grab3D jellyfish (AI-assisted), simplified and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/jellyfish/",
+    "public_ok": true
+   }
   }
  ]
 }

@@ -24,7 +24,7 @@ Lioness, Tree frog, Fireflies, Sea star. 8 movements and 4 sounds. Listen in gro
 
 ## Group 10 — Reef swimmers
 
-Angelfish, Sea horse. 4 movements and 2 sounds. Listen in group10.html. Two background loops per model. Audio provides ambient effects only.
+Angelfish, Sea horse, Jellyfish. 6 movements and 3 sounds. Listen in group10.html. Two background loops per model. Audio provides ambient effects only.
 
 ## Group 4
 
