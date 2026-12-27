@@ -8,7 +8,7 @@ Ostrich, Flamingo, Pelican, Meerkat, Sloth. 30 movements and 20 sounds. Listen i
 
 ## Group 6 — From land to water
 
-Snake, Tortoise, Sea turtle, Seal. 24 movements and 12 sounds. Listen in group6.html. The snake undulates in place. The seal and sea lion swim. Tortoise foot contact and folds are approximate.
+Snake, Tortoise, Sea turtle, Seal, Sea lion. 30 movements and 16 sounds. Listen in group6.html. The snake undulates in place. The seal and sea lion swim. Tortoise foot contact and folds are approximate.
 
 ## Group 4
 
