@@ -4182,22 +4182,59 @@
    "food": "moth",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/bat/idle.json",
+     "seconds": 4.4,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/bat/walk.json",
+     "seconds": 0.45,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/bat/run.json",
+     "seconds": 0.283,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/bat/eat.json",
+     "seconds": 3.6,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/bat/sleep.json",
+     "seconds": 5,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/bat/special.json",
+     "seconds": 3.7,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Bank"
     }
    },
    "sounds": {
@@ -4206,22 +4243,54 @@
      "file": "animals/bat/call.mp3",
      "seconds": 2.88,
      "license": "CC BY 2.5",
-     "by": "see page",
+     "by": "Yannick Dauby",
      "url": "https://commons.wikimedia.org/?curid=1090653",
-     "public_ok": true
+     "public_ok": true,
+     "what": "Bat recording"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/bat/baby.mp3",
+     "what": "Young call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 2.247
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/bat/eat.mp3",
+     "what": "Feeding (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 2.9
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/bat/move.mp3",
+     "what": "Movement (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.03
     }
    },
    "look_at": [],
-   "habitat": "air"
+   "habitat": "air",
+   "model": "test_models/bat.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/bat.glb",
+    "map": "maps/bat.json",
+    "by": "Animal Database, original procedural model",
+    "license": "CC0 1.0",
+    "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py",
+    "public_ok": true
+   }
   },
   {
    "id": "bee",

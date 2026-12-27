@@ -382,5 +382,15 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Octopus, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Octopus, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Octopus, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
-- Bat, call: see page, CC BY 2.5, https://commons.wikimedia.org/?curid=1090653
+- Bat model: Animal Database, original procedural model, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/rigging/wild.py
+- Bat, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Bat, call: Yannick Dauby, CC BY 2.5, https://commons.wikimedia.org/?curid=1090653
+- Bat, baby: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Bat, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Bat, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Bee, call: YleArkisto, CC BY 4.0, https://freesound.org/s/263673

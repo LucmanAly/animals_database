@@ -263,7 +263,7 @@ def pose(act,t):
 
 def clips():
  folder=Path('animals')/id;folder.mkdir(exist_ok=True)
- for act,sec in zip(['idle','walk','run','eat','sleep','special'],[4.4,{'sloth':4.4,'meerkat':.74,'pelican':1.23,'tortoise':2.46,'turtle':2.15,'whale':3.26,'shark':2.16,'octopus':2.33,'walrus':2.5}.get(id,1.1),2.6 if id=='sloth' else 1.39 if id in ('whale','tortoise','turtle','walrus','octopus') else .635,3.6,5,3.7]):
+ for act,sec in zip(['idle','walk','run','eat','sleep','special'],[4.4,{'sloth':4.4,'meerkat':.74,'pelican':1.23,'tortoise':2.46,'turtle':2.15,'whale':3.26,'shark':2.16,'octopus':2.33,'walrus':2.5,'bee':.255,'butterfly':.61,'bat':.45,'hermit':1.25}.get(id,1.1),2.6 if id=='sloth' else 1.39 if id in ('whale','tortoise','turtle','walrus','octopus') else {'bee':.17,'butterfly':.315,'bat':.283}.get(id,.635),3.6,5,3.7]):
   samples=64
   frames=[pose(act,j/samples) for j in range(samples)];frames.append(frames[0])
   def keys(data):
@@ -433,6 +433,151 @@ def habitat_pose(act,t,r):
    if key in r:r[key][int(side)]=(.244 if side else .194)*amp*sin(u-j*.91)
   if walk:stride=.78 if run else .55
  else:return small_pose(act,t,r)
+ return r,move/h,stride/h
+
+def tiny_rig(x,y,z):
+ h={'butterfly':.061,'redcrab':.203,'jellyfish':.683,'treefrog':.237}[id]
+ bone('body',[0,h,0]);w={}
+ if id=='butterfly':
+  bone('head',[0,h,.148]);w['head']=smooth(.124,.217,z)*smooth(.091,.035,abs(x))
+  for s,k in sides:
+   b=bone('wing_'+k,[s*.02,h,0])
+   w[b]=smooth(.016,.05,s*x)*(1-w['head'])
+ elif id=='redcrab':
+  for s,k in sides:
+   b=bone('claw_'+k,[s*.164,.191,.126])
+   claw=smooth(.09,.201,z)*smooth(.012,.108,s*x)
+   w[b]=claw
+   a=smooth(.2,.318,s*x)*(1-claw)
+   for j in range(4):
+    b=bone('leg_'+k+str(j),[s*.174,.204,.091-j*.095])
+    w[b]=a*np.maximum(0,1-abs(np.clip((.103-z)/.114,0,3)-j))
+ elif id=='treefrog':
+  bone('head',[0,.344,.123]);w['head']=smooth(.282,.407,y)
+  for s,k in sides:
+   b=bone('back_leg_'+k,[s*.172,.16,-.159]);w[b]=(1-w['head'])*smooth(.02,.19,x*s)*smooth(.01,-.18,z)
+   b=bone('front_leg_'+k,[s*.113,.226,.114]);w[b]=smooth(.236,.092,y)*smooth(.015,.168,z)*smooth(.034,.132,s*x)
+ else:
+  for j in range(8):
+   a=tau*j/8;k=bone('bell_'+str(j),[.089*sin(a),.858,.089*cos(a)])
+   theta=np.arctan2(x,z)*8/tau;sector=np.maximum(0,1-abs((theta-j+4)%8-4))
+   tip=bone('thread_'+str(j),[.113*sin(a),.541,.113*cos(a)],k)
+   t=smooth(.601,.45,y)
+   w[k]=sector*smooth(.936,.657,y)*(1-t);w[tip]=sector*t
+ return w
+def bat():
+ bone('body',[0,.232,0]);bone('head',[0,.244,.105]);bone('jaw',[0,.239,.158],'head')
+ ball([0,.23,.008],[.058,.056,.139],shade('654534',12,29),m=28)
+ ball([0,.254,.133],[.055,.051,.06],shade('71523a',9),'head',m=24)
+ ball([0,.244,.178],[.029,.021,.036],brown,'head');ball([0,.248,.209],[.019,.013,.012],black,'head')
+ ball([0,.225,.182],[.024,.009,.026],'8e6255','jaw')
+ eyes([.035,.269,.171],.01,'361d16',forward=1.65)
+ for s,k in sides:
+  ear=bone('ear_'+k,[.037*s,.271,.124],'head')
+  ball([s*.053,.304,.114],[.027,.058,.012],brown,ear,(.13,s*.51,-s*.47))
+  ball([s*.056,.306,.122],[.018,.047,.008],'b37663',ear,(.13,s*.51,-s*.47))
+  b=bone('wing_'+k,[s*.036,.24,.066]);q=bone('wrist_'+k,[s*.247,.249,.145],b)
+  def blend(p):
+   t=smooth(.172,.296,p[:,0]*s);return {b:1-t,q:t}
+  wrist=A([s*.247,.249,.145])
+  tips=A([[s*x,y,z] for x,y,z in [(.051,.237,.083),(.163,.231,.039),(.247,.248,.145),(.552,.205,.014),(.412,.194,-.091),(.289,.191,-.144),(.169,.199,-.155),(.039,.2,-.159),(.034,.224,.014),(.051,.237,.083)]])
+  anchor=A([s*.216,.237,.008])
+  for j,(a,d) in enumerate(zip(tips,tips[1:])):
+   u,v=np.meshgrid(np.linspace(0,1,13),np.linspace(.002,1,10));edge=a+(d-a)*u[...,None]
+   if 3<=j<7:edge[:,:,2]+=.029*np.sin(u*pi)
+   P=anchor+(edge-anchor)*v[...,None];P[:,:,1]+=.014*np.sin(v*pi)
+   N=unit(np.cross(np.gradient(P,axis=1),np.gradient(P,axis=0)))
+   if s<0:N=-N
+   put(P,N,grid(*u.shape),shade('4b3435',5),blend)
+  tube(tips[:3],[.016,.011,.009],brown,blend,10,3,(0,1,0))
+  for j in range(3,8):
+   end=tips[j];origin=wrist if j!=7 else tips[0]
+   tube([origin,(origin+end)*.5+[0,.013,0],end],[.006,.004,.001],'8d6353',blend,8,4,(0,1,0))
+  tube([tips[7],[s*.041,.199,-.189]],[.009,.003],black)
+ finish()
+def bee():
+ bone('body',[0,.266,0]);bone('head',[0,.267,.153]);bone('tail',[0,.252,-.104])
+ ball([0,.267,.045],[.143,.154,.171],shade('976224',26,20),m=32)
+ def stripes(p,n):
+  t=p[:,2]+n[:,1]*.019
+  return np.where((np.sin(t*47)>.15)[:,None],[222,143,32],[48,32,19])+rng.normal(size=(len(t),1))*15
+ tube([[0,.244,-.063],[0,.237,-.217],[0,.251,-.332],[0,.273,-.464]],[(.071,.082),(.15,.144),(.126,.115),(.002,.003)],stripes,'tail',32,13)
+ ball([0,.261,.229],[.126,.123,.107],shade('493420',10),'head',m=28)
+ for s,k in sides:
+  ball([s*.09,.28,.27],[.052,.098,.058],'211d1c','head',(.2,s*.31,s*.3),20)
+  ball([s*.104,.322,.312],.009,'d8c9a1','head')
+  tube([[s*.041,.324,.304],[s*.079,.381,.365],[s*.135,.371,.428]],[.009,.006,.003],black,'head')
+  b=bone('wing_'+k,[s*.08,.377,.086])
+  for j in range(2):
+   root=A([s*.081,.377,.089-j*.053]);tip=A([s*(.527-.168*j),.419,-.215-j*.139])
+   along=tip-root;across=unit(np.cross(along,[0,1,0]))*.091
+   u,v=np.meshgrid(np.linspace(.002,.998,26),np.linspace(-1,1,11))
+   P=root+along*u[...,None]+across*(v*np.sin(u*pi)**.51*(.62+.63*u))[...,None]
+   P[:,:,1]+=.027*np.sin(u*pi)+.014*v*v
+   put(P,np.tile([0.,1.,0.],(*u.shape,1)),grid(*u.shape),'dbded0',b)
+   for row in [0,4,7,10]:tube(P[row],np.linspace(.004,.001,26),'90774c',b,6,1,(0,1,0))
+  for j in range(3):
+   z=.154-j*.128;leg=bone('leg_'+k+str(j),[s*.082,.187,z])
+   tube([[s*.082,.187,z],[s*.187,.159,z],[s*.237,.047,z+.091*(1-j)],[s*.287,.035,z+.113*(1-j)]],[.026,.022,.012,.003],shade('603814'),leg,12,5,(0,0,1))
+   if j==2:ball([s*.226,.083,z-.067],[.03,.048,.034],gold,leg)
+ tube([[0,.21,.289],[0,.167,.396],[0,.14,.461]],[.016,.007,.003],brown,'head')
+ finish()
+def hermit():
+ bone('body',[0,.172,0]);bone('head',[0,.155,.088])
+ ball([0,.154,.087],[.206,.121,.156],shade('bc4f2c',14),'head',m=28)
+ def shell(p,n):return 25*np.cos(67*p[:,2]+4*n[:,0])+13*np.sin(176*p[:,1])
+ ball([0,.288,-.149],[.281,.27,.306],shade('b17e59',6,0,shell),m=40)
+ u=np.linspace(0,tau*2.48,116);radius=.198*np.exp(-.167*u)
+ tube(np.stack([radius*np.cos(u),.319+radius*np.sin(u),-.241-.235*(1-np.exp(-.21*u))],1),.119*np.exp(-.15*u),shade('d6a876',6,0,shell),m=16,steps=1,axis=(0,0,1))
+ for s,k in sides:
+  for j in range(4):
+   z=.155-j*.088;b=bone('leg_'+k+str(j),[s*.132,.126,z])
+   tube([[s*.132,.126,z],[s*(.28+.023*j),.19,z],[s*(.366+.012*j),.077,z+.036],[s*.389,.006,z+.095]],[.049,.039,.025,.002],shade('c76239',10),b,14,5,(0,0,1))
+  b=bone('claw_'+k,[s*.123,.128,.159],'head');r=.089 if s<0 else .065
+  tube([[s*.123,.128,.159],[s*.213,.091,.244],[s*.169,.113,.324]],[.047,.043,.036],shade('b34a2a'),b)
+  ball([s*.169,.113,.324],[r,r,.099],shade('c94d2d',11),b)
+  for t in [-1,1]:tube([[s*.169,.113+t*.031,.367],[s*.14,.113+t*.041,.435],[s*.12,.114+t*.012,.474]],[.038,.029,.003],shade('dc7851'),b)
+  tube([[s*.082,.194,.173],[s*.091,.283,.244]],[.02,.015],'e4935c','head')
+  ball([s*.091,.283,.244],.024,black,'head')
+  tube([[s*.028,.192,.201],[s*.067,.286,.342],[s*.152,.279,.517]],[.008,.004,.001],brown,'head')
+ finish()
+def small_build():
+ if id=='bat':bat()
+ elif id=='bee':bee()
+ elif id=='hermit':hermit()
+ elif id in ['redcrab','treefrog','butterfly','jellyfish']:imported({'redcrab':'crab','treefrog':'frog'}.get(id,id),tiny_rig)
+ else:extra_build()
+def small_pose(act,t,r):
+ u=t*tau;v=sin(u);c=cos(u);walk=act in ('walk','run');run=act=='run';rest=act=='sleep';e=sin(u/2)**4 if act=='eat' else 0;sp=act=='special'
+ h=bones['body'][1][1];move=A([0.,0.,0.]);stride=0
+ if id in ('bee','butterfly','bat'):
+  batwing=id=='bat';bee0=id=='bee';flaps=1 if walk else 3 if bee0 else 2
+  flap=sin(u*flaps)
+  move[1]=h*(.04 if rest else .24 if sp else .138)*flap
+  r['body']=[(.072*v+.68*e) if not rest else (1.48 if batwing else 0),.148*v, .72*v if sp and batwing else .083*c]
+  r['head']=[.36*e,.21*c,.09*v]
+  if batwing:r['jaw'][0]=.19*e*(1-cos(5*u))
+  if bee0:r['tail'][0]=.1*v
+  for s,k in sides:
+   w=.134 if bee0 else .31
+   a=(1.37 if id=='butterfly' else -1.17 if batwing else -.1) if rest else w+(.65 if walk else .84 if run else .21 if e else .416)*flap
+   if sp and id=='butterfly':a=.08+.095*flap
+   r['wing_'+k]=[.068*v,s*.132*c,s*a]
+   if batwing:r['wrist_'+k][2]=s*(.31*sin(u*flaps-.9) if not rest else -.72)
+   if bee0:
+    for j in range(3):r['leg_'+k+str(j)][0]=.12*v-.35*e+.04*j
+  if walk:stride=.359 if run else .225
+ elif id in ('hermit','redcrab'):
+  if id=='hermit':
+   r['head'][0]=.32*e+.37*rest+.49*sp*(1-c)
+  r['body'][2]=.029*v
+  for s,k in sides:
+   r['claw_'+k]=[-.51*e*(1+sin(3*u+s))-.51*(1-c)*sp*(id=='redcrab'),-s*.46*e,s*.116*c]
+   for j in range(4):
+    a=u+pi*j+s*pi/2
+    r['leg_'+k+str(j)]=[0,.11*sin(a) if walk else .017*v,s*(.206*max(0,cos(a)) if walk else .026*v)]
+  if walk:move[0]=.039*v
+ else:return extra_pose(act,t,r)
  return r,move/h,stride/h
 
 def build(name):

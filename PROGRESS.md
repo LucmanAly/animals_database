@@ -14,6 +14,10 @@ Snake, Tortoise, Sea turtle, Seal, Sea lion. 30 movements and 16 sounds. Listen 
 
 Walrus, Dolphin, Whale, Shark, Octopus. 30 movements and 16 sounds. Listen in group7.html. Swimming is in place. Flukes, fins and arm bends are approximate.
 
+## Group 8 — Wings and claws
+
+Bat. 6 movements and 4 sounds. Listen in group8.html. Wing cycles are slowed down for review. Leg pairs and grip are approximate.
+
 ## Group 4
 
 Hen, Eagle, Owl, Parrot, Penguin. 5 of 5 birds have 6 motion clips and 4 sounds each. Open group4.html for listening and view.html for the 3D models through a local HTTP server. See the credits for sources.
