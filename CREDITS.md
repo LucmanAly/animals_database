@@ -458,3 +458,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Jellyfish, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Jellyfish, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Jellyfish, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Little fish model: Grab3D clownfish (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/clownfish/
+- Little fish, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Little fish, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Little fish, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
