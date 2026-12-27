@@ -3387,46 +3387,115 @@
    "food": "fish",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/seal/idle.json",
+     "seconds": 4.4,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/seal/walk.json",
+     "seconds": 1.1,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/seal/run.json",
+     "seconds": 0.635,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/seal/eat.json",
+     "seconds": 3.6,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/seal/sleep.json",
+     "seconds": 5,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/seal/special.json",
+     "seconds": 3.7,
+     "source": "Original animation, rigging/wild.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "Look back"
     }
    },
    "sounds": {
     "call": {
-     "status": "held",
-     "file": "animals/seal/call.mp3",
-     "seconds": 4.97,
-     "license": "check source page",
-     "by": "NOAA Fisheries, S. Van Parijs",
-     "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
-     "public_ok": false
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/seal/effect.mp3",
+     "what": "Illustrative call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.37
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/seal/baby.mp3",
+     "what": "Young call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 2.247
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/seal/eat.mp3",
+     "what": "Feeding (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 2.9
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Database sound design",
+     "license": "CC0 1.0",
+     "file": "animals/seal/move.mp3",
+     "what": "Movement (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py",
+     "public_ok": true,
+     "seconds": 3.03
     }
    },
    "look_at": [],
-   "habitat": "ice"
+   "habitat": "ice",
+   "model": "test_models/seal.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/seal.glb",
+    "map": "maps/seal.json",
+    "by": "Grab3D seal (AI-assisted), simplified and rigged here",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/seal/",
+    "public_ok": true
+   }
   },
   {
    "id": "sealion",
