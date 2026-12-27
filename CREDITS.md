@@ -300,6 +300,15 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Tortoise, call: TheKingOfGeeks360, CC0, https://freesound.org/s/871251
 - Tortoise, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Tortoise, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Sea turtle model: Grab3D sea-turtle (AI-assisted), simplified and rigged here, CC0 1.0, https://grab3d.com/models/animals/sea-turtle/
+- Sea turtle, idle: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sea turtle, walk: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sea turtle, run: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sea turtle, eat: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sea turtle, sleep: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sea turtle, special: Original animation, rigging/wild.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Sea turtle, eat: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
+- Sea turtle, move: Animal Database sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/remaining-animals/moves/wild_audio.py
 - Sea lion, call: designerschoice, recorded by Kylie Judy, CC BY 4.0, https://freesound.org/s/864106
 - Dolphin, call: ZooSpensefull.com, CC BY 3.0, https://opengameart.org/content/dolphin-sounds
 - Bat, call: see page, CC BY 2.5, https://commons.wikimedia.org/?curid=1090653
