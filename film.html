@@ -5,7 +5,7 @@
 import * as T from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'; import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'; import { bind, play } from './play.js';
 const W = 1280, H = 720, g = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }), s = new T.Scene(), cam = new T.PerspectiveCamera(26, W / H, .01, 500), x = document.getElementById('c').getContext('2d'), L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder);
 g.setSize(W, H); g.shadowMap.enabled = true; g.shadowMap.type = T.PCFSoftShadowMap; s.add(new T.HemisphereLight('#ffffff', '#c9b48a', 2.6)); const sun = new T.DirectionalLight('#fff4dc', 2.8); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); s.add(sun, sun.target);
-const sky = { desert: ['#ffebc6', '#e5ac6f'],  savanna: ['#f6dfae', '#d9b668'], jungle: ['#cfe6bd', '#86ad62'], farm: ['#cdeaf5', '#9cc56a'], ice: ['#b9d6e8', '#b4c6d3'] };
+const sky = { air: ['#d0e8f5','#a6b6ab'], desert: ['#ffebc6', '#e5ac6f'],  savanna: ['#f6dfae', '#d9b668'], jungle: ['#cfe6bd', '#86ad62'], farm: ['#cdeaf5', '#9cc56a'], ice: ['#b9d6e8', '#b4c6d3'] };
 const ground = new T.Mesh(new T.PlaneGeometry(200, 200).rotateX(-Math.PI / 2), new T.MeshStandardMaterial({ roughness: 1 })); ground.receiveShadow = true; s.add(ground); const tufts = new T.Group(); s.add(tufts);
 let m, rig, c, high, len, base, props = [];
 window.load = async (model, home) => {
@@ -18,6 +18,16 @@ window.load = async (model, home) => {
 };
 window.clip = async f => { c = await (await fetch(f)).json(); for (const p of props) s.remove(p); props = []; return c.seconds; };
 window.food = (kind, z) => { const add = (geo, col, p) => { const e = new T.Mesh(geo, new T.MeshStandardMaterial({ color: col, roughness: .8 })); e.position.set(...p.map(v => v * high)); e.castShadow = true; s.add(e); props.push(e); };
+  if (['hen','eagle','owl','parrot','penguin'].includes(c.animal)) {
+    const y={hen:.073,eagle:.226,owl:.317,parrot:.191,penguin:.255}[c.animal],
+      x=c.animal==='parrot'?.062:0, r=kind==='seeds'?.013:.033;
+    const h=y-1.72*r;
+    add(new T.CylinderGeometry(.136,.154,h,24),'#947554',[x/high,h*.5/high,z/high]);
+    for(let i=0;i<(kind==='seeds'?19:1);i++)
+      add(new T.SphereGeometry(r,18,10).scale(1,1,kind==='fish'?2.8:1),{seeds:'#f9bd48',fish:'#569bbc',papaya:'#ff8039',beetle:'#533526'}[kind],
+          [(x+i*.005*Math.cos(i))/high,(y-r)/high,(z+i*.005*Math.sin(i))/high]);
+    return;
+  }
   if (kind === 'branch') {
     add(new T.CylinderGeometry(.026*high,.05*high,1.1*high,10).rotateX(1.43),'#82532c',[0,2.12,z+.53]);
     for(let i=0;i<45;i++)add(new T.SphereGeometry(.048*high,10,6).scale(1,.46,2).rotateY(Math.sin(i)),'#548a35',[.1*Math.cos(i),2.024+.06*Math.sin(i)+i*.003,z+.03+i*.019]);
@@ -44,3 +54,4 @@ window.shot = (t, name, act, sound, note, fade = 1, far = 1, close = 0) => {
   if (fade < 1) { x.globalAlpha = 1 - fade; x.fillStyle = '#fff'; x.fillRect(0, 0, W, H); x.globalAlpha = 1; } };
 window.pic = () => document.getElementById('c').toDataURL('image/jpeg', .93); document.title = 'ready';
 </script>
+

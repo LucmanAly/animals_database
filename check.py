@@ -32,7 +32,7 @@ print('\n'.join(bad) or 'No faults.')
 for n, g in sorted(G.items()): print(f"group {n}: {g['ready']} ready, {g['draft']} draft, {g['held']} held, {g['quiet']} empty with a reason, of {g['full']}   {' '.join(g['ids'])}")
 print('all:', sum(g['ready'] for g in G.values()), 'ready of', sum(g['full'] for g in G.values()))
 if '--credits' in sys.argv:
-    L = ['# Credits', '', 'Made by check.py from catalog.json. Keep these with any public copy, video or game that uses the files.', '', '- Animals lion, tiger, horse and arctic fox (`test_models/lion.glb`, `tiger.glb`, `horse.glb`, `fox.glb`): Grab3D, CC0 1.0, https://grab3d.com . The still models (lion, tiger, Arabian horse, arctic wolf) are AI-assisted: made with the image-to-3D tool Meshy and cleaned in Blender by Grab3D. Straightened, given bones, mouth and eyelids here; the arctic fox was shaped here from the wolf. Shops that ask about AI content (for example Steam) want to know this', '- Test animals fox_simple, dog, horse_simple, eagle, snake, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app', '- Test animal elephant: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender', '']
+    L = ['# Credits', '', 'Made by check.py from catalog.json. Keep these with any public copy, video or game that uses the files.', '', '- Animals lion, tiger, horse and arctic fox (`test_models/lion.glb`, `tiger.glb`, `horse.glb`, `fox.glb`): Grab3D, CC0 1.0, https://grab3d.com . The still models (lion, tiger, Arabian horse, arctic wolf) are AI-assisted: made with the image-to-3D tool Meshy and cleaned in Blender by Grab3D. Straightened, given bones, mouth and eyelids here; the arctic fox was shaped here from the wolf. Shops that ask about AI content (for example Steam) want to know this', '- Test animals fox_simple, dog, horse_simple, eagle_simple, snake, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app', '- Test animal elephant: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender', '']
     for a in D['animals']:
         if a.get('model_credit'):
             L.append(f"- {a['name']} model: {a['model_credit']['by']}, {a['model_credit']['license']}, {a['model_credit']['url']}")
@@ -44,3 +44,4 @@ if '--credits' in sys.argv:
                 if x['status'] in ('ready', 'draft'): L.append(f"- {a['name']}, {name}: {x.get('by') or x.get('source') or 'author on the linked page'}, {x['license']}, {x['url']}")
     open(R + '/CREDITS.md', 'w').write('\n'.join(L) + '\n')
 sys.exit(bool(bad))
+

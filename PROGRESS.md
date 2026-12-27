@@ -1,6 +1,28 @@
 # Progress
 
-**Now:** waiting for OK on group 3. Luqman requested group 3 on 2026-12-26. Group 1 version 2 remains unapproved.
+**Now:** building group 4. The request to start the next phase leaves groups 1 and 3 in draft. Group 2 is approved.
+
+## Group 4
+
+Hen. 1 of 5 birds have 6 motion clips and 4 sounds each. Open group4.html for listening and view.html for the 3D models through a local HTTP server. See the credits for sources.
+The existing adult calls were adjusted to about -19 LUFS. The 3 other effects for each bird are synthetic, including illustrative chick calls. All ten slots remain draft for review.
+Ground movements only. Wings are folded on the source meshes. Quick steps are a faster ground gait, and eating uses raised food at the coordinates in each eat slot. Small skin intersections and stylized blinking remain possible. The eagle starter is preserved as eagle_simple.glb.
+The render shows six actions per bird. No speech is included.
+
+## Remaining phases
+
+Each row is a review group. Phase 1 corresponds to catalog group 4. Background creatures need scope-specific behaviors, not the full ten-slot land animal checklist.
+
+| Phase | Focus | Animals |
+|---|---|---|
+| 1 | Birds on the ground | Hen, eagle, owl, parrot, penguin |
+| 2 | Group 5 | Ostrich, flamingo, pelican, meerkat, sloth |
+| 3 | Group 6 | Snake, tortoise, sea turtle, seal, sea lion |
+| 4 | Group 7 | Walrus, dolphin, whale, shark, octopus |
+| 5 | Group 8 | Bat, bee, butterfly, crab, hermit crab |
+| 6 | Land and beach extras | Lioness, tree frog, fireflies, sea star |
+| 7 | Swimming extras | Angelfish, sea horse, jellyfish, little fish |
+| 8 | Reef extras | Giant clam, sea anemone, coral |
 
 ## Group 3
 50 draft slots across giraffe, hippo, camel, monkey, fennec. Each has six original motion clips, four designed effects and a separate spoken line in the optional `voice` field.
@@ -49,3 +71,4 @@ Weak:
 - The five calls of group 1 were -11 to -15 LUFS: brought to -19 and set back to `draft` until Luqman has listened. The calls of the other groups are not levelled yet.
 - 10 places are `held`: 7 walks made from Kirin data (no licence stated) and the whale, seal and walrus calls (licence to be checked on the NOAA page).
 - Movements and sounds were checked in pictures and by measuring, not by ear.
+

@@ -10,6 +10,7 @@ R = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(R + '/catalog
 SHOW = dict(lion=('lion', 'meat', 1.05, 'special', ''), tiger=('tiger', 'meat', 1.05, 'idle', ''), elephant=('elephant', '', 0, 'special', ''), horse=('horse', 'grass', .62, 'special', ''), fox=('fox', 'berries', 1.2, 'idle', ''))
 SHOW.update(cow=('cow','grass',.79,'special',''), sheep=('sheep','grass',.59,'idle',''), goat=('goat','leaves',.71,'idle',''), zebra=('zebra','grass',.52,'special',''), bear=('bear','fish',.97,'idle',''))
 SHOW.update(giraffe=('giraffe','branch',.57,'idle',''),hippo=('hippo','rushes',.95,'special',''),camel=('camel','bush',1.04,'idle',''),monkey=('monkey','figs',.62,'special',''),fennec=('fennec','dates',.99,'idle',''))
+SHOW.update(hen=('hen','seeds',.664,'special',''),eagle=('eagle','fish',.738,'special',''),owl=('owl','beetle',.523,'idle',''),parrot=('parrot','papaya',.739,'special',''),penguin=('penguin','fish',.747,'idle',''))
 SECONDS = dict(idle=5.0, walk=3.0, run=2.6, eat=4.0, sleep=2.6, special=4.6); NAMES = dict(idle='Standing', walk='Walking', run='Running', eat='Eating', sleep='Sleeping')
 def close(t): u = min(1, max(0, (t - 2.4) / 1.2)); return 1 - u * u * (3 - 2 * u)  # begins at the face, then shows the whole animal
 class H(http.server.SimpleHTTPRequestHandler):
@@ -25,7 +26,7 @@ def one(a, url, folder, stills):
             if m['status'] not in ('draft', 'ready'): continue
             long = g.evaluate('f=>clip(f)', m['file']); T = min(SECONDS[act], long) if act == 'special' else SECONDS[act]
             if act == 'eat' and food: g.evaluate('a=>food(...a)', [food, ahead])
-            S = [(kind, a['sounds'][kind]) for kind in (['call'] if act == call else []) + (['move'] if act in ('walk', 'run') else ['eat'] if act == 'eat' else []) if a['sounds'][kind]['status'] in ('draft', 'ready')]
+            S = [(kind, a['sounds'][kind]) for kind in (['call'] if act == call else []) + (['move'] if act in ('walk', 'run') else ['eat'] if act == 'eat' else ['baby'] if a['group']==4 and act in ('special','idle') and act!=call else []) if a['sounds'][kind]['status'] in ('draft', 'ready')]
             for kind, s in S: cues.append((at + (.9 if act == 'special' else .3 if kind == 'call' else 0), s['file'], T, kind))
             says = '' if not S else {'call': 'call'}.get(S[0][0], S[0][1].get('what', '')); start = 2. if act == 'eat' and a['id'] == 'elephant' else 0
             for i in (([12] if act == 'idle' else [int(T * FPS * .45)]) if stills else range(round(T * FPS))):
@@ -49,3 +50,4 @@ def main():
         else: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-i', f'{t}/%05d.jpg', *ins, '-filter_complex', ';'.join(fl) + ';' + ''.join(f'[s{i + 1}]' for i in range(len(fl))) + f'amix=inputs={len(fl)}:normalize=0,apad[a]', '-map', '0:v', '-map', '[a]', '-t', f'{at:.3f}', '-c:v', 'libx264', '-crf', '20', '-preset', 'fast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], check=True)
     print(out, round(at, 1), 'seconds')
 main()
+

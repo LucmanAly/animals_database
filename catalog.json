@@ -1851,46 +1851,120 @@
    "food": "seeds",
    "motions": {
     "idle": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hen/idle.json",
+     "seconds": 4,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "walk": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hen/walk.json",
+     "seconds": 0.84,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "run": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hen/run.json",
+     "seconds": 0.52,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hen/eat.json",
+     "seconds": 3.6,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "food_xyz": [
+      0,
+      0.073,
+      0.664
+     ]
     },
     "sleep": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hen/sleep.json",
+     "seconds": 3.2,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true
     },
     "special": {
-     "status": "missing"
+     "status": "draft",
+     "file": "animals/hen/special.json",
+     "seconds": 4,
+     "source": "Original bird animation, moves/group4.py",
+     "url": "https://github.com/LucmanAly/animals_database",
+     "license": "own work, no outside source",
+     "public_ok": true,
+     "what": "feather shake"
     }
    },
    "sounds": {
     "call": {
-     "status": "ready",
+     "status": "draft",
      "file": "animals/hen/call.mp3",
-     "seconds": 2.66,
+     "seconds": 2.638,
      "license": "CC BY",
      "by": "pillonoise",
      "url": "https://freesound.org/s/164216",
-     "public_ok": true
+     "public_ok": true,
+     "what": "Hen call, trimmed and leveled"
     },
     "baby": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/hen/baby.mp3",
+     "what": "Young bird call (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 2.09
     },
     "eat": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/hen/eat.mp3",
+     "what": "Seeds (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 3.187
     },
     "move": {
-     "status": "missing"
+     "status": "draft",
+     "by": "Animal Island sound design",
+     "license": "CC0 1.0",
+     "file": "animals/hen/move.mp3",
+     "what": "Straw and foot taps (synthetic effect)",
+     "url": "https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py",
+     "public_ok": true,
+     "seconds": 2.691
     }
    },
    "look_at": [],
-   "habitat": "farm"
+   "habitat": "farm",
+   "model": "test_models/hen.glb",
+   "model_credit": {
+    "status": "draft",
+    "file": "test_models/hen.glb",
+    "map": "maps/hen.json",
+    "by": "Grab3D chicken (AI-assisted), simplified, aligned and rigged here with articulated eyelids",
+    "license": "CC0 1.0",
+    "url": "https://grab3d.com/models/animals/chicken/",
+    "public_ok": true
+   }
   },
   {
    "id": "eagle",

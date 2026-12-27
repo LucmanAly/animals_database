@@ -3,7 +3,7 @@
 Made by check.py from catalog.json. Keep these with any public copy, video or game that uses the files.
 
 - Animals lion, tiger, horse and arctic fox (`test_models/lion.glb`, `tiger.glb`, `horse.glb`, `fox.glb`): Grab3D, CC0 1.0, https://grab3d.com . The still models (lion, tiger, Arabian horse, arctic wolf) are AI-assisted: made with the image-to-3D tool Meshy and cleaned in Blender by Grab3D. Straightened, given bones, mouth and eyelids here; the arctic fox was shaped here from the wolf. Shops that ask about AI content (for example Steam) want to know this
-- Test animals fox_simple, dog, horse_simple, eagle, snake, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
+- Test animals fox_simple, dog, horse_simple, eagle_simple, snake, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Test animal elephant: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 
 - Lion, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -170,7 +170,17 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Fennec fox, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Fennec fox, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Fennec fox, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Hen model: Grab3D chicken (AI-assisted), simplified, aligned and rigged here with articulated eyelids, CC0 1.0, https://grab3d.com/models/animals/chicken/
+- Hen, idle: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hen, walk: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hen, run: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hen, eat: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hen, sleep: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
+- Hen, special: Original bird animation, moves/group4.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Hen, call: pillonoise, CC BY, https://freesound.org/s/164216
+- Hen, baby: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Hen, eat: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
+- Hen, move: Animal Island sound design, CC0 1.0, https://github.com/LucmanAly/animals_database/blob/group4-birds/moves/bird_audio.py
 - Eagle, call: CCCanary, CC0, https://freesound.org/s/350753
 - Owl, call: craigsmith, CC0, https://freesound.org/s/479588
 - Parrot, call: loganzsound, CC0, https://freesound.org/s/875522

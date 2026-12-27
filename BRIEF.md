@@ -41,7 +41,7 @@ Inside a group, do not stop for small questions: choose, and note it.
 - `make_film.py` and `film.html`: the film of a group. `python3 make_film.py 1 OUT.mp4`.
 - `make_sound.py`: cuts a sound and brings it to -19 LUFS. `sounds/eat/`: eating sounds that animals share.
 - `check.py`: finds faults and counts. `python3 check.py --credits` also writes `CREDITS.md`.
-- `test_models/`: lion, tiger, horse, arctic fox (CC0, see Models), elephant (CC BY 4.0), and simple ones: fox_simple, horse_simple, dog, eagle, snake (CC0).
+- `test_models/`: lion, tiger, horse, arctic fox (CC0, see Models), elephant (CC BY 4.0), and simple ones: fox_simple, horse_simple, dog, eagle_simple, snake (CC0).
 - `rigging/`: gives a still model bones, a mouth that opens and eyelids that close. `starter/mesh2motion/`: free fox, horse, bird and snake movements. `lib/three`: Three.js, MIT.
 
 ## Clip format
@@ -51,7 +51,9 @@ Four legs: `body chest neck neck_2 head jaw lid_l lid_r ear_l ear_r tail tail_2 
 
 A walk or run stays in one place. `stride`, if it is there, is how far the animal should travel in one loop (1 = the height of the body bone), so that the feet do not slide.
 
-Before the first bird, snake or sea animal: choose a small set of names for that body, write it here, add it to the parent list `UP` in `convert.html`, make its map, and add it to `RIG` in `view.html`.
+Birds use body → neck → head → jaw, lid_l and lid_r under head, tail and wing_l / wing_r under body, and bird_leg → bird_hock → bird_foot under body with _l or _r for each side. Positive pitch tips the bill down. The Group 4 clips use folded wings and ground locomotion. Run python moves/group4.py hen to rebuild a set of clips.
+
+Before the first snake or sea animal: choose a small set of names for that body, write it here, add it to the parent list `UP` in `convert.html`, make its map, and add it to `RIG` in `view.html`.
 
 ## Sources, best first
 | Source | Use it for | Licence |
@@ -87,3 +89,4 @@ Luqman wants animals that **look like the real animal: face, proportions, tail**
 - **This repository is public.** Push only files with a cleared licence and `"public_ok": true`. A file stays in the history even after it is deleted.
 - `held` places: make them new from a free source, or clear the licence on the source page.
 - Keep `PROGRESS.md` and `CREDITS.md` up to date with every push. Leave no unpushed work when usage runs low.
+
