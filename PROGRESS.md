@@ -4,7 +4,7 @@ Continuing through the requested phases for review. Only group 2 has group appro
 
 ## Group 5 — Long legs and long arms
 
-Ostrich. 6 movements and 4 sounds. Listen in group5.html. Birds walk on land. The meerkat takes upright shuffling steps. The sloth hangs from an implied branch, with approximate grips. Resting poses are abbreviated.
+Ostrich, Flamingo. 12 movements and 8 sounds. Listen in group5.html. Birds walk on land. The meerkat takes upright shuffling steps. The sloth hangs from an implied branch, with approximate grips. Resting poses are abbreviated.
 
 ## Group 4
 
