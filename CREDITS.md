@@ -73,3 +73,5 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Dolphin, call: ZooSpensefull.com, CC BY 3.0, https://opengameart.org/content/dolphin-sounds
 - Bat, call: see page, CC BY 2.5, https://commons.wikimedia.org/?curid=1090653
 - Bee, call: YleArkisto, CC BY 4.0, https://freesound.org/s/263673
+
+- [Lantern Hollow](https://github.com/LucmanAly/animals_database/tree/main/characters/lantern-hollow) — Original Halloween characters, animation and portrait made with AI-assisted procedural modeling. Licence recorded as own work, no outside source.

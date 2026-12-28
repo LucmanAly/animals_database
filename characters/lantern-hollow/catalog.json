@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "preview": "Lantern-Hollow-Families.jpg",
+  "families": [
+    {
+      "id": "zombie",
+      "animation": "Garden Shuffle",
+      "seconds": 10,
+      "fps": 24,
+      "loop": true,
+      "models": [
+        {
+          "id": "dahlia",
+          "name": "Dahlia",
+          "role": "mother",
+          "public_ok": true,
+          "glb": "zombie/Dahlia.glb",
+          "usdz": "zombie/Dahlia.usdz"
+        },
+        {
+          "id": "bud",
+          "name": "Bud",
+          "role": "child",
+          "public_ok": true,
+          "glb": "zombie/Bud.glb",
+          "usdz": "zombie/Bud.usdz"
+        },
+        {
+          "id": "moss",
+          "name": "Moss",
+          "role": "father",
+          "public_ok": true,
+          "glb": "zombie/Moss.glb",
+          "usdz": "zombie/Moss.usdz"
+        },
+        {
+          "id": "zombie-family",
+          "name": "Zombie Family",
+          "role": "family",
+          "public_ok": true,
+          "glb": "zombie/Zombie-Family.glb",
+          "usdz": "zombie/Zombie-Family.usdz"
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "animation": "Moonbone Swing",
+      "seconds": 10,
+      "fps": 24,
+      "loop": true,
+      "models": [
+        {
+          "id": "viola",
+          "name": "Viola",
+          "role": "mother",
+          "public_ok": true,
+          "glb": "skeleton/Viola.glb",
+          "usdz": "skeleton/Viola.usdz"
+        },
+        {
+          "id": "pip",
+          "name": "Pip",
+          "role": "child",
+          "public_ok": true,
+          "glb": "skeleton/Pip.glb",
+          "usdz": "skeleton/Pip.usdz"
+        },
+        {
+          "id": "otto",
+          "name": "Otto",
+          "role": "father",
+          "public_ok": true,
+          "glb": "skeleton/Otto.glb",
+          "usdz": "skeleton/Otto.usdz"
+        },
+        {
+          "id": "skeleton-family",
+          "name": "Skeleton Family",
+          "role": "family",
+          "public_ok": true,
+          "glb": "skeleton/Skeleton-Family.glb",
+          "usdz": "skeleton/Skeleton-Family.usdz"
+        }
+      ]
+    },
+    {
+      "id": "vampire",
+      "animation": "The Velvet Ball",
+      "seconds": 10,
+      "fps": 24,
+      "loop": true,
+      "models": [
+        {
+          "id": "vesper",
+          "name": "Vesper",
+          "role": "mother",
+          "public_ok": true,
+          "glb": "vampire/Vesper.glb",
+          "usdz": "vampire/Vesper.usdz"
+        },
+        {
+          "id": "fig",
+          "name": "Fig",
+          "role": "child",
+          "public_ok": true,
+          "glb": "vampire/Fig.glb",
+          "usdz": "vampire/Fig.usdz"
+        },
+        {
+          "id": "lucien",
+          "name": "Lucien",
+          "role": "father",
+          "public_ok": true,
+          "glb": "vampire/Lucien.glb",
+          "usdz": "vampire/Lucien.usdz"
+        },
+        {
+          "id": "vampire-family",
+          "name": "Vampire Family",
+          "role": "family",
+          "public_ok": true,
+          "glb": "vampire/Vampire-Family.glb",
+          "usdz": "vampire/Vampire-Family.usdz"
+        }
+      ]
+    }
+  ]
+}

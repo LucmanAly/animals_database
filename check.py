@@ -23,6 +23,25 @@ for a in D['animals']:
                     if any(len(q) != 4 for q in k) or any(k[i][0] >= k[i + 1][0] for i in range(len(k) - 1)): bad.append(f'{w}: {b} keys')
                     if any(abs(v) > 3.2 for q in k for v in q[1:]): bad.append(f'{w}: {b} turns or moves too far')
                     if c['loop'] and any(abs(k[0][i] - k[-1][i]) > .02 for i in (1, 2, 3)): bad.append(f'{w}: {b} jumps where the loop closes')
+# Standalone animated models have their own catalogs and never count toward animal groups.
+for collection in D.get('character_collections', []):
+    path = os.path.join(R, collection['file'])
+    if not collection.get('public_ok') or not collection.get('license'):
+        bad.append(f"{collection['id']}: missing clearance or licence")
+    if not os.path.isfile(path):
+        bad.append(f"{path}: catalog not found")
+        continue
+    with open(path) as f:
+        catalog = json.load(f)
+    files = [catalog['preview']]
+    for family in catalog['families']:
+        for model in family['models']:
+            if not model.get('public_ok'):
+                bad.append(f"{model['id']}: not cleared for public use")
+            files.extend([model['glb'], model['usdz']])
+    for filename in files:
+        if not os.path.isfile(os.path.join(os.path.dirname(path), filename)):
+            bad.append(f"{collection['id']}: {filename} not found")
 print('\n'.join(bad) or 'No faults.')
 for n, g in sorted(G.items()): print(f"group {n}: {g['ready']} ready, {g['draft']} draft, {g['held']} held, {g['quiet']} empty with a reason, of {g['full']}   {' '.join(g['ids'])}")
 print('all:', sum(g['ready'] for g in G.values()), 'ready of', sum(g['full'] for g in G.values()))
@@ -32,5 +51,7 @@ if '--credits' in sys.argv:
         for kind in ('motions', 'sounds'):
             for name, x in a[kind].items():
                 if x['status'] in ('ready', 'draft'): L.append(f"- {a['name']}, {name}: {x.get('by') or x.get('source') or 'author on the linked page'}, {x['license']}, {x['url']}")
+    for collection in D.get('character_collections', []):
+        L.append(f"\n- [{collection['name']}]({collection['url']}) — {collection['source']}. Licence recorded as {collection['license']}.")
     open(R + '/CREDITS.md', 'w').write('\n'.join(L) + '\n')
 sys.exit(bool(bad))

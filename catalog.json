@@ -2216,5 +2216,17 @@
    "look_at": [],
    "habitat": "beach"
   }
+ ],
+ "character_collections": [
+  {
+   "id": "lantern-hollow",
+   "name": "Lantern Hollow",
+   "file": "characters/lantern-hollow/catalog.json",
+   "status": "draft",
+   "source": "Original Halloween characters, animation and portrait made with AI-assisted procedural modeling",
+   "url": "https://github.com/LucmanAly/animals_database/tree/main/characters/lantern-hollow",
+   "license": "own work, no outside source",
+   "public_ok": true
+  }
  ]
 }

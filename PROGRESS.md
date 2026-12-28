@@ -24,3 +24,7 @@ Weak:
 - The five calls of group 1 were -11 to -15 LUFS: brought to -19 and set back to `draft` until Luqman has listened. The calls of the other groups are not levelled yet.
 - 10 places are `held`: 7 walks made from Kirin data (no licence stated) and the whale, seal and walrus calls (licence to be checked on the NOAA page).
 - Movements and sounds were checked in pictures and by measuring, not by ear.
+
+## Separate character collection
+
+2026-12-27 — [Lantern Hollow](characters/lantern-hollow/) adds the zombie, skeleton and vampire families. The nine solos and three family dances are available as animated GLB and USDZ files. These drafts are outside the eight animal groups and do not change group 1's review status.
