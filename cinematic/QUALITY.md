@@ -53,7 +53,7 @@ A last pass on all but the elephant: the skin around the eyes and lips drifted o
 - The movements are made by rules and by hand, not captured from real animals. Small irregularities of a living animal are missing.
 - Fur is stiff. It follows the skin; only mane, tail and belly swing. Strands show as single blades in extreme close-up.
 - Ears, tails and feet can touch or cross the body: there is no collision test apart from the ground.
-- File size: 9 to 30 MB, lite 6 to 17 MB. Not tested on a real phone.
+- File size: masters 9 to 30 MB, web 5 to 13 MB, lite 3 to 6 MB. Not tested on a real phone.
 
 **Lion** The short coat is a picture, not hair. The lower mane can stand off the chest in the gallop.
 **Tiger** The forelegs have almost no stripes: the sculpt came that way.

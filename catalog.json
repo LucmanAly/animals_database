@@ -106,6 +106,7 @@
    "cinematic": {
     "status": "draft",
     "model": "cinematic/models/lion.glb",
+    "web": "cinematic/models/web/lion.glb",
     "lite": "cinematic/models/lite/lion.glb",
     "map": "cinematic/maps/lion.json",
     "license": "CC0 1.0",
@@ -534,6 +535,7 @@
    "cinematic": {
     "status": "draft",
     "model": "cinematic/models/tiger.glb",
+    "web": "cinematic/models/web/tiger.glb",
     "lite": "cinematic/models/lite/tiger.glb",
     "map": "cinematic/maps/tiger.json",
     "license": "CC0 1.0",
@@ -961,6 +963,7 @@
    "cinematic": {
     "status": "draft",
     "model": "cinematic/models/elephant.glb",
+    "web": "cinematic/models/web/elephant.glb",
     "lite": "cinematic/models/lite/elephant.glb",
     "map": "cinematic/maps/elephant.json",
     "license": "CC BY 4.0",
@@ -1351,6 +1354,7 @@
    "cinematic": {
     "status": "draft",
     "model": "cinematic/models/horse.glb",
+    "web": "cinematic/models/web/horse.glb",
     "lite": "cinematic/models/lite/horse.glb",
     "map": "cinematic/maps/horse.json",
     "license": "CC0 1.0",
@@ -1760,6 +1764,7 @@
    "cinematic": {
     "status": "draft",
     "model": "cinematic/models/fox.glb",
+    "web": "cinematic/models/web/fox.glb",
     "lite": "cinematic/models/lite/fox.glb",
     "map": "cinematic/maps/fox.json",
     "license": "CC0 1.0",

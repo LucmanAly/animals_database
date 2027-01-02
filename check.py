@@ -31,7 +31,7 @@ for a in D['animals']:
 for a in D['animals']:  # the cinematic set: same rules, files in cinematic/
     q = a.get('cinematic')
     if not q: continue
-    for k in ('model', 'lite', 'map'):
+    for k in ('model', 'web', 'lite', 'map'):
         if not os.path.isfile(os.path.join(R, q[k])): bad.append(f"{a['id']} cinematic {k}: file not found")
     for name, x in {**q['motions'], **{'face_' + n: f for n, f in q['faces'].items()}}.items():
         w = f"{a['id']} {name} (cinematic)"; p = os.path.join(R, x['file'])

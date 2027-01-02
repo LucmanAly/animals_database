@@ -5,3 +5,4 @@ __pycache__/
 *.nbi
 *.nbc
 cinematic/_tmp/
+node_modules/

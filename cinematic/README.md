@@ -6,19 +6,25 @@ Everything here is `draft` until Luqman has looked at it.
 | Want to | Use |
 |---|---|
 | Compare before and after | `python3 -m http.server` in the repository root, then open `cinematic/viewer.html` (`?lite` for phones) |
-| Use an animal in Blender, Unity or with `AnimationMixer` | `models/<id>.glb`: all movements and faces are inside as glTF animations, 30 or 60 fps |
+| Show an animal on a website or in a game, full quality | `models/web/<id>.glb`: 5 to 13 MB, same triangles, fur, bones and clips as the masters; needs the Meshopt decoder, see below |
+| Edit an animal in Blender or Unity | `models/<id>.glb`, the masters, 9 to 30 MB: all movements and faces are inside as glTF animations, 30 or 60 fps |
 | Use it in a Three.js game | `blend.js` with the clips in `clips/<id>/` |
-| Save memory on a phone | `models/lite/<id>.glb`: 1024 px pictures, a third to half of the fur, same bones and clips |
+| Save memory on a phone | `models/lite/<id>.glb`, 3 to 6 MB, same decoder: 1024 px pictures, a third to half of the fur, same bones and clips |
 | Switch the fur off | `model.getObjectByName('coat_fur').visible = false` |
 | Build it all again | `sh cinematic/make_all.sh` (about 7 minutes on two cores) |
 
 ```js
-import { Actor } from './cinematic/blend.js';
+import { Actor } from './cinematic/blend.js'; import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+loader.setMeshoptDecoder(MeshoptDecoder);  // needed for models/web and models/lite
 const gltf = await loader.loadAsync('cinematic/models/lite/lion.glb'), a = new Actor(THREE, gltf, await get('cinematic/maps/lion.json'));
 scene.add(a.root); a.play(idle); a.face(happy);
 a.play(walkStart); a.onend = c => c.next === 'walk' && a.play(walk, { fade: .05 });
 // every frame: a.update(deltaSeconds)  (also moves a.root, so the feet stay where they are put)
 ```
+
+## How the small files are made
+`build/compress.mjs` (Node): geometry and clips packed with `EXT_meshopt_compression`, positions in 16 bits, pictures as WebP. No triangles, hairs, bones or clips are removed. `compare.py` takes the same seven pictures of two files and measures the difference; whole-animal views come out at SSIM 0.995 or higher (1 = identical), extreme close-ups at 0.968 or higher. Merging small triangles was tried and left out: 5% smaller, but it changed the faces.
+The Python package of Blender 5.3.1 has no Meshopt decoder and cannot open the small files, so use the masters there. Memory on the graphics card stays about the same: only the download shrinks.
 
 ## Clip format
 The same as in `BRIEF.md`, so `play.js` plays these clips. Three optional additions:
