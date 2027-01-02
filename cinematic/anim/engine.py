@@ -43,6 +43,11 @@ class Skel:
         v, J, w, lib = s.skin; ix = s.sole[k]; y = 0
         for q in range(4): bl = [lib[j] for j in J[ix, q]]; y = y + np.stack([P[b][:, 1] + D[b][:, 1] @ (v[i] - s.rest[b]) for b, i in zip(bl, ix)], 1) * w[ix, q]
         return y.min(1)
+    def points(s, D, P, k):
+        """the skin of a sole in space: frames x points x 3"""
+        v, J, w, lib = s.skin; ix = s.sole[k]; o = 0
+        for q in range(4): bl = [lib[j] for j in J[ix, q]]; o = o + np.stack([P[b] + np.einsum('nij,j->ni', D[b], v[i] - s.rest[b]) for b, i in zip(bl, ix)], 1) * w[ix, q][None, :, None]
+        return o
     def fk(s, R, move, shift, upto=None):
         """R: bone -> turns (frames x 3 x 3). -> world turns D, places P"""
         n = len(move); D, P = {}, {}; I = np.tile(np.eye(3), (n, 1, 1))

@@ -52,7 +52,7 @@ class Move:
         sk = s.sk; D, P = sk.fk(s.R, s.v('move'), s.sh); s.miss = {}; s.info = {}
         for k in FEET:
             l = sk.leg[k]; fore = k[:5] == 'front'; hip = P[l['n'][0]]; u = sk.up[l['n'][0]]; fo = lambda a, d=0.: s.foot(k, a, d); girdle = D['withers' if fore and 'withers' in D else 'chest' if fore else 'body']; side = mv(girdle @ euler(np.stack([0 * fo('splay'), 0 * fo('splay'), fo('splay')], -1)), np.array([1., 0, 0]))
-            spec = dict(pos=fo('pos', np.zeros(3)) + np.outer(s.fix[k] if hasattr(s, 'fix') else 0 * s.t, [0, 1, 0]), roll=fo('roll'), pitch=fo('pitch'), yaw=fo('yaw'), lean=fo('lean'), fold=fo('fold') if fore else fo('bias'), past=fo('past'), air=fo('air', 0.), ratio=s.K[0].get(k, {}).get('ratio', .8)); 
+            spec = dict(pos=fo('pos', np.zeros(3)) + (s.pin[k] if getattr(s, 'pin', None) else 0.) + np.outer(s.fix[k] if hasattr(s, 'fix') else 0 * s.t, [0, 1, 0]), roll=fo('roll'), pitch=fo('pitch'), yaw=fo('yaw'), lean=fo('lean'), fold=fo('fold') if fore else fo('bias'), past=fo('past'), air=fo('air', 0.), ratio=s.K[0].get(k, {}).get('ratio', .8)); 
             if getattr(s, 'soften', 0):  # a foot that would have to reach farther than its leg is long comes down a little later, in one smooth curve, instead of hanging on a stretched leg
                 from scipy.ndimage import gaussian_filter1d as gf, maximum_filter1d as mf
                 j = (spec['pos'] * sk.high + l['r'][3]) - hip; d = np.linalg.norm(j, axis=1); ex = np.maximum(d - s.soften * l['full'], 0); ex = gf(mf(ex, 2 * int(s.fps * .035) + 1, mode='nearest'), s.fps * .022, mode='nearest'); spec['pos'] = spec['pos'] - (ex / d)[:, None] * j / sk.high
@@ -101,13 +101,48 @@ class Move:
             D, P = sk.fk(s.R, mv_, s.sh); d = (sk.rest[kid] if kid else sk.rest[b] + (sk.rest[b] - sk.rest[ch[-2]]) * .9) - sk.rest[b]; L = np.linalg.norm(d); w = mv(D[b], unit(d)); y = P[b][:, 1] + L * w[:, 1]; need = np.clip((r - y) / L, 0, 1.6); need = np.where(need > 0, np.arcsin(np.clip(w[:, 1] + need, -1, .98)) - np.arcsin(np.clip(w[:, 1], -1, 1)), 0)
             if s.loop: need = np.maximum(smooth_loop(need, 8), 0)
             ax = np.cross(w, np.array([0, 1., 0])); ax = unit(ax); q = turnvec(ax * need[:, None]); u = D[sk.up[b]]; s.R[b] = np.swapaxes(u, -1, -2) @ q @ D[b]
+    def steps(s):
+        """lying down and getting up: between two poses a foot must not glide over the ground. Its path becomes places where it stands still and lifted steps from one to the next"""
+        from scipy.ndimage import gaussian_filter1d as gf
+        s.pin, s.held, s.up, s.clear, f = {}, {}, {}, {k: np.zeros(s.N) for k in FEET}, s.fps
+        for k in FEET:
+            P = np.array(s.foot(k, 'pos', np.zeros(3)), float); q = P[:, [0, 2]]; v = gf(np.linalg.norm(np.gradient(q, axis=0), axis=1) * f, f * .04, mode='nearest'); mv_ = v > .22
+            def runs(m): e = np.flatnonzero(np.diff(np.r_[0, m.astype(int), 0])); return list(zip(e[::2], e[1::2]))
+            for a, b in runs(mv_):
+                if b - a < .07 * f: mv_[a:b] = False
+            for a, b in runs(~mv_):
+                if b - a < .07 * f and a > 0 and b < s.N: mv_[a:b] = True
+            for a, b in runs(~mv_):  # a slow drift becomes one small step in its middle
+                w = q[a:b]; d = np.linalg.norm(w[-1] - w[0])
+                if d > .022 and b - a > .34 * f: m = a + int(np.argmin(np.abs(np.linalg.norm(w - w[0], axis=1) - d / 2))); h = int(.13 * f); m = min(max(m, a + h + 2), b - h - 2); mv_[m - h:m + h] = True
+            H = runs(~mv_); val = [np.median(q[a:b], axis=0) for a, b in H]
+            if not H: s.pin[k] = np.zeros((s.N, 3)); s.held[k] = []; s.up[k] = np.zeros(s.N); continue
+            if H[0][0] == 0: val[0] = q[0]
+            if H[-1][1] == s.N: val[-1] = q[-1]
+            new, y = q.copy(), P[:, 1].copy()
+            for (a, b), w in zip(H, val): new[a:b] = w
+            for i in range(len(H) - 1):
+                a, b = H[i][1], H[i + 1][0]; u = (np.arange(a, b) - a + .5) / (b - a); e = u * u * u * (10 + u * (-15 + 6 * u)); new[a:b] = val[i] + (val[i + 1] - val[i]) * e[:, None]; d = np.linalg.norm(val[i + 1] - val[i]); y[a:b] = np.maximum(y[a:b], np.clip(.35 * d, .018, .085) * np.sin(np.pi * u) ** 1.2 + P[a, 1] * (1 - e) + P[min(b, s.N - 1), 1] * e); s.clear[k][a:b] = np.clip(.35 * d, .018, .085) * np.sin(np.pi * u) ** .8
+            s.pin[k] = np.stack([new[:, 0] - q[:, 0], y - P[:, 1], new[:, 1] - q[:, 1]], 1); s.held[k] = H; s.up[k] = np.zeros(s.N)
+            for (_, a), (b, _) in zip(H[:-1], H[1:]): s.up[k][a:b] = 1
+    def hold(s, D, P, w=.85, last=False):
+        """what the gliding joints did to a standing foot is taken back, so it stays on its spot"""
+        from scipy.ndimage import gaussian_filter1d as gf
+        for k, H in s.held.items():
+            A = s.sk.points(D, P, k) / s.sk.high; y = A[..., 1]; c = np.exp(-(y - y.min(1, keepdims=True)) / .004); c = (c[1:] * c[:-1]) ** .5; u = ((A[1:] - A[:-1]) * c[..., None]).sum(1) / c.sum(1)[:, None]; z = np.r_[np.zeros((1, 3)), np.cumsum(u, 0)]; d = np.zeros((s.N, 3))  # how far the touching skin has crept
+            for a, b in H: d[a:b] = (z[a] if a == 0 else z[b - 1] if b == s.N else np.median(z[a:b], axis=0)) - z[a:b]
+            if last and k[0] == 'f':  # a folded fore leg rests on its knee. Where the hoof cannot stay on its spot it hangs just off the ground
+                folded = s.foot(k, 'pitch') > .5; off = gf(((np.linalg.norm(d, axis=1) > .012) & folded).astype(float), s.fps * .05, mode='nearest'); off = np.clip(off * 2, 0, 1); s.clear[k] = np.maximum(s.clear[k], .016 * off); s.up[k] = np.maximum(s.up[k], off)
+            d[:, 1] = 0; s.pin[k] += w * np.clip(gf(d, s.fps * .012, axis=0, mode='nearest'), -.06, .06)
     def ground(s):
         """lifts or lowers each foot until its skin just touches the floor when it stands, and never goes below"""
         from scipy.ndimage import gaussian_filter1d
         s.fix = {k: np.zeros(s.N) for k in FEET}
-        for rnd in range(5):
+        if getattr(s, 'plants', False): s.steps()
+        for rnd in range(5 if not getattr(s, 'plants', False) else 12):
             s.legs(); D, P = s.sk.fk(s.R, s.v('move'), s.sh)
-            for k in FEET: y = s.sk.lowest(D, P, k) / s.sk.high; pl = s.foot(k, 'plant', 1.); c = np.where(y < .0005, .0005 - y, -(y - .0005) * pl); c = np.clip(c, -.05, .12); s.fix[k] += gaussian_filter1d(c, s.fps * .006, mode='wrap' if s.loop else 'nearest')
+            if getattr(s, 'plants', False) and rnd > 1: s.hold(D, P, last=rnd == 7)
+            for k in FEET: y = s.sk.lowest(D, P, k) / s.sk.high; pl = s.foot(k, 'plant', 1.) * (1 - s.up[k] if getattr(s, 'plants', False) else 1); lo = .0005 + (s.clear[k] if getattr(s, 'plants', False) else 0.); c = np.where(y < lo, lo - y, -(y - lo) * pl); c = np.clip(c, -.05, .12); s.fix[k] += gaussian_filter1d(c, s.fps * .006, mode='wrap' if s.loop else 'nearest')
         s.legs()
     def solve(s): s.bones(); s.face(); s.ground(); s.loose(); s.floor(); s.D, s.P = s.sk.fk(s.R, s.v('move'), s.sh); return s
     def write(s, action, tol=.0022, folder=None, **extra):
