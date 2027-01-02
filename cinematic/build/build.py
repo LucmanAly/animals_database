@@ -58,8 +58,8 @@ def build(a, tex=4096, hairs=1., out=None):
             q = np.array(q, float); k = np.where(q[:, 0] < 0, -1., 1.); h = skin(q * [0, 1, 1] + np.c_[k * .4, 0 * k, 0 * k], np.c_[-k, 0 * k, 0 * k])[:, 0]; lim = np.where(np.isnan(h), 9, np.abs(h)) - .009 * sz; m = np.abs(q[:, 0]) > lim; q[m, 0] = k[m] * np.maximum(lim[m], 0); P.v[i] = q
     if a in ('bear', 'zebra', 'sheep', 'cow', 'goat'):  # the inside of the cheek, from the corner of the mouth back behind the skin, so that no daylight shows there
         for k, e0 in ((-1, E[0]), (1, E[-1])):
-            U, Z = np.linspace(0, 1, 9), np.linspace(0, 1, 6); row = np.stack([[e0[0] * (1 + .30 * q), e0[1] + (mo['hinge'][1] - e0[1]) * .30 * q, e0[2] - .075 * sz * q] for q in Z]); h = skin(row + [k * .4, 0, 0], np.array([-k, 0, 0.])); row[1:, 0] = k * np.fmin(np.abs(row[1:, 0]), np.abs(h[1:, 0]) - .012 * sz)
-            P.grid(np.repeat(row[:, None], 9, 1), np.array([.07, .03, .03]), [('head', 'jaw', float(u)) for _ in Z for u in U]); P.grid(np.repeat(row[:, None], 9, 1), np.array([.07, .03, .03]), [('head', 'jaw', float(u)) for _ in Z for u in U], flip=True)
+            U, Z = np.linspace(0, 1, 9), np.linspace(0, 1, 6); row = np.stack([[e0[0] * (1 + .35 * q), e0[1] + (mo['hinge'][1] - e0[1]) * .30 * q, e0[2] - .060 * sz * q] for q in Z]); h = skin(row + [k * .4, 0, 0], np.array([-k, 0, 0.])); row[1:, 0] = k * np.fmin(np.abs(row[1:, 0]), np.abs(h[1:, 0]) - (.014 - .008 * Z[1:]) * sz)
+            P.grid(np.repeat(row[:, None], 9, 1), np.array([.07, .03, .03]), [('head', 'jaw', float(u * (1 - q) + .5 * q)) for q in Z for u in U]); P.grid(np.repeat(row[:, None], 9, 1), np.array([.07, .03, .03]), [('head', 'jaw', float(u * (1 - q) + .5 * q)) for q in Z for u in U], flip=True)
     for s, e in eyes.items():
         turn.update(e.build(skin, B, s)); [J.__setitem__(b + s, ('head', e.mid.copy())) for b in ('eye_', 'lid_', 'lidlow_')]
     coats.extras(a, P, B, skin, c)

@@ -8,6 +8,8 @@ def scatter(v, f, dens, n, seed=5):
     rng = np.random.default_rng(seed); t = v[f]; ar = np.linalg.norm(np.cross(t[:, 1] - t[:, 0], t[:, 2] - t[:, 0]), axis=1) * dens[f].mean(1); k = rng.choice(len(f), n, p=ar / ar.sum()); r = rng.random((n, 2)); m = r.sum(1) > 1; r[m] = 1 - r[m]; return k, np.c_[1 - r.sum(1), r]
 def curls(k, w, v, N, f, size, width, col, W, turns=1.25, lift=.5, seed=6, seg=6, dark=.70, light=1.06):
     """wool: little ribbons that roll up in a spiral on top of the fleece. size: radius of the curl"""
+    from scipy.spatial import cKDTree
+    P = (v[f[k]] * w[..., None]).sum(1); near = cKDTree(P).query(P, 7)[0][:, -1]; keep = near < 2.2 * np.quantile(near, .9); k, w = k[keep], w[keep]; size, width, col = [x[keep] if np.ndim(x) and len(x) == len(keep) else x for x in (size, width, col)]  # no curl stands alone
     rng = np.random.default_rng(seed); n = len(k); F = f[k]; P = (v[F] * w[..., None]).sum(1); M = unit((N[F] * w[..., None]).sum(1)); D = unit(np.cross(M, rng.normal(size=(n, 3)))); S = np.cross(M, D); R = (size * rng.uniform(.6, 1.25, n))[:, None]; B = (width * rng.uniform(.8, 1.2, n))[:, None]; tr = (turns * rng.uniform(.7, 1.2, n) * rng.choice([-1, 1], n))[:, None]; tone = rng.normal(1, .05, n)[:, None]; li = (lift * rng.uniform(.6, 1.4, n))[:, None]; V, C, Q = [], [], []
     at = lambda u: P + (D * np.cos(2 * np.pi * tr * u) + S * np.sin(2 * np.pi * tr * u)) * R * (1 - .72 * u) + M * R * (li * np.sin(np.pi * min(1, u * .62 + .05)) - .10 * (u < .01))
     for i in range(seg + 1):

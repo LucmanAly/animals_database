@@ -23,3 +23,14 @@ No filmed arctic fox with a clear side view and no gait measurements of arctic f
 | Knee | 134 | 122 | 124 | 108 |
 
 The knee stays about 12 to 16 degrees too bent because the sculpt itself stands with bent knees.
+
+## Group 2
+| Source | Used for |
+|---|---|
+| Shine et al. 2015, J Exp Biol, grizzly bears | no trot: walk, then a running walk at 2 to 3 m/s, then gallop; feet down 76% of the stride minus 12% per m/s; the fore paw presses on its inner side. **Polar bears were not measured there.** |
+| Tijssen et al. 2021, PMC8294546, dairy cows | walk: fore feet down 68%, hind feet 64% of the stride; leg swings 25° ahead and 46° (fore) or 29° (hind) back; withers rise and fall 4 to 5 cm |
+| Safayi et al., PMC9986303, sheep | stride 0.77 s, feet down 0.41 to 0.43 s |
+| Boissy et al. 2011, sheep ears | level when calm, back in fear, up in anger, one ahead and one back when surprised |
+| Equine reviews above | zebra: horse values, 0.86 walking and 1.36 trotting strides a second. No zebra measurements were found |
+
+Goat: the coat is modelled on photographs of the Valais Blackneck goat (Wikimedia Commons). Its gaits are adapted from the sheep's with more spring, not measured.

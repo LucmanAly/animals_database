@@ -2,6 +2,13 @@
 
 Phases 2–8 are built and ready for review on `remaining-animals`. Only group 2 has group approval. All new files are drafts. Existing recordings keep their prior status. Illustrative audio is synthetic, including any young calls. The models use original geometry or credited CC0 meshes. Use view.html via a local server. The movements are hand animated. No Kirin data.
 
+## Cinematic upgrade v2 · January 2, 2027 · waiting for OK
+
+Branch `cinematic-upgrade-v2`, made from `cinematic-upgrade-v1` at 9d93deb. Not merged into main.
+- Corrections: `index_clips.py` keeps the web file (with a test in `tests/`), root motion in every exported animation that travels (checked in Blender and Three.js), softer landings, a game edition of about 2 MB, and a speed test for several animals.
+- Group 2: polar bear, zebra, sheep, cow and goat rebuilt in `cinematic/`, with 138 movements and 40 faces. Their first versions are unchanged.
+- Measurements, weaknesses and sizes: [cinematic/QUALITY.md](cinematic/QUALITY.md). Not yet tested on a real phone.
+
 ## Cinematic upgrade v1 · January 2, 2027 · waiting for OK
 
 Branch `cinematic-upgrade-v1`, made from `remaining-animals`. New versions of lion, tiger, elephant, horse and arctic fox in `cinematic/`, with 122 movements and 40 faces. The first models and clips are unchanged. `play.js` gained `shift` and `reset`; older clips play as before. Start with [cinematic/README.md](cinematic/README.md) and [cinematic/QUALITY.md](cinematic/QUALITY.md). All new entries are drafts.

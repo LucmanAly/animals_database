@@ -6,7 +6,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Test animals fox_simple, dog, horse_simple, eagle_simple, snake_simple, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Test animal elephant: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 
-- Lion, cinematic version (`cinematic/models/lion.glb`, 25 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
+- Lion, cinematic version (`cinematic/models/lion.glb`, 26 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
 - Lion, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Lion, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Lion, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -16,7 +16,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Lion, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg
 - Lion, eat: craigsmith, CC0, https://freesound.org/s/675434
 - Lion, move: Nox_Sound, CC0, https://freesound.org/s/559082
-- Tiger, cinematic version (`cinematic/models/tiger.glb`, 25 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
+- Tiger, cinematic version (`cinematic/models/tiger.glb`, 26 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
 - Tiger, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Tiger, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Tiger, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -36,7 +36,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Elephant, call: craigsmith, CC0, https://freesound.org/s/437949
 - Elephant, eat: Vrymaa, CC0, https://freesound.org/s/807393
 - Elephant, move: Edelhanie, CC BY 4.0, https://freesound.org/s/594664
-- Horse, cinematic version (`cinematic/models/horse.glb`, 23 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
+- Horse, cinematic version (`cinematic/models/horse.glb`, 24 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
 - Horse, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Horse, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Horse, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -46,7 +46,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Horse, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Wiehern.ogg
 - Horse, eat: gibarroule, CC0, https://freesound.org/s/365138
 - Horse, move: craigsmith, CC0, https://freesound.org/s/675422
-- Arctic fox, cinematic version (`cinematic/models/fox.glb`, 28 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
+- Arctic fox, cinematic version (`cinematic/models/fox.glb`, 29 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
 - Arctic fox, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Arctic fox, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Arctic fox, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -56,6 +56,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Arctic fox, call: gadzooks (red fox), CC0, https://freesound.org/s/397655
 - Arctic fox, eat: jmcv, CC0, https://freesound.org/s/382007
 - Arctic fox, move: HighPeakEmma, CC0, https://freesound.org/s/670680
+- Cow, cinematic version (`cinematic/models/cow.glb`, 27 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com/models/animals/cow/. Movements: own work, made with cinematic/anim
 - Cow model: Grab3D, AI-assisted mesh, aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/cow/
 - Cow, idle: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
 - Cow, walk: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -67,6 +68,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Cow, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Cow, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Cow, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Sheep, cinematic version (`cinematic/models/sheep.glb`, 26 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com/models/animals/sheep/. Movements: own work, made with cinematic/anim
 - Sheep model: Grab3D, AI-assisted mesh, aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/sheep/
 - Sheep dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Sheep, idle: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -79,6 +81,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Sheep, baby: Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg
 - Sheep, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Sheep, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Goat, cinematic version (`cinematic/models/goat.glb`, 30 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com/models/animals/goat/. Movements: own work, made with cinematic/anim
 - Goat model: Grab3D, AI-assisted mesh, aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/goat/
 - Goat dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Goat, idle: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -91,6 +94,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Goat, baby: Technopeasant, CC0, https://opengameart.org/content/baby-animals-sounds-pack
 - Goat, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Goat, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Zebra, cinematic version (`cinematic/models/zebra.glb`, 26 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com/models/animals/zebra/. Movements: own work, made with cinematic/anim
 - Zebra model: Grab3D, AI-assisted mesh, aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/zebra/
 - Zebra dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Zebra, idle: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -103,6 +107,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Zebra, baby: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Zebra, eat: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Zebra, move: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+- Polar bear, cinematic version (`cinematic/models/bear.glb`, 29 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com/models/animals/polar-bear/. Movements: own work, made with cinematic/anim
 - Polar bear model: Grab3D, AI-assisted mesh, aligned and rigged here, CC0 1.0, https://grab3d.com/models/animals/polar-bear/
 - Polar bear dialogue: OpenAI Sound, Original AI output, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
 - Polar bear, idle: Hand-authored in moves/group2.py using pose.py, own work, no outside source, https://github.com/LucmanAly/animals_database
