@@ -190,10 +190,10 @@ def main():
         if not want(a, n): continue
         s = get(a); ex = dict(ex)
         if (a, n) in TRAVEL: q = TRAVEL[a, n]; ex['travel'] = leap_travel(q[0], *q[1:5], q[5])
-        m = Move(s, T, loop, lambda t: f(s, t, T), 60); m.soften = ex.pop('soften', .955 if n in ('jump', 'pounce') else 0); m.glide = ex.pop('glide', .07 if n in ('lie_down', 'get_up') and a not in CAT else 0); m.solve().write(n, tol=.003, **ex)
+        m = Move(s, T, loop, lambda t: f(s, t, T), 60); m.soften = ex.pop('soften', .955 if n in ('jump', 'pounce') else 0); m.glide = ex.pop('glide', dict(cow=.17, sheep=.17, goat=.17).get(a, .07) if n in ('lie_down', 'get_up') and a not in CAT else 0); m.glide_at = (.05, .11) if a in ('sheep', 'cow', 'goat') else (.16, .34); m.solve().write(n, tol=.003, **ex)
     for a in ALL:
         if any(want(a, n) for n in ('walk_start', 'walk_stop', 'turn_l', 'turn_r', 'trot_stop')):
-            s = get(a); sec, g = CLIPS[a, 'walk'][0](s); q = PAR[a, 'walk']; st, lg, du = q['stride'], q['legs'], q['duty']; ce = dict(front=q['centre']['front'], back=q['centre']['back'], w=q['width']['front']); li = dict(front=q['lift']['front'] * 1.2, back=q['lift']['back']); hl = HEEL.get(a, .65)
+            s = get(a); sec, g = CLIPS[a, 'walk'][0](s); q = PAR[a, 'walk']; st, lg, du = q['stride'], q['legs'], q['duty']; ce = dict(front=q['centre']['front'], back=q['centre']['back'], w=q['width']['front']); li = dict(front=q['lift']['front'] * 1.2, back=q['lift']['back']); li = {k: v * (1.9 if a == 'cow' else 1.) for k, v in li.items()}; hl = HEEL.get(a, .65)
             if want(a, 'walk_start'): T, f, tr = planned(s, g, lg, du, li, sec, 2., lambda p: st * float(step(p, 0., 1.0)), lead=.25, centre=ce, heel=hl, w_in=lambda p: float(step(p, 0, 1.))); Move(s, T, False, f, 60).solve().write('walk_start', tol=.003, travel=tr, next='walk')
             if want(a, 'walk_stop'): T, f, tr = planned(s, g, lg, du, li, sec, 1.78, lambda p: st * (1 - float(step(p, .25, 1.6))), last=.85, hold=.45, begin='walk', centre=ce, heel=hl, w_in=lambda p: 1 - float(step(p, .5, 1.75))); Move(s, T, False, f, 60).solve().write('walk_stop', tol=.003, travel=tr, before='walk')
             for n, sg in (('turn_l', 1), ('turn_r', -1)):

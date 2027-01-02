@@ -44,13 +44,16 @@ def _(sk, t, T):
 @act('bear', 'get_up', 2.5)
 def _(sk, t, T):
     S, L = pose(sk, 'stand'), pose(sk, 'lie'); m = plus(mix(L, S, .5), dict(body=[-.16, 0, 0], neck=[-.1, 0, 0])); [m.__setitem__(f, mix(L[f], S[f], .8)) for f in FEET if f[0] == 'f']; return plus(flow([(0, L), (T * .46, m), (T * .9, S), (T, S)])(t), dict(head=[.10 * hop(t, 0, T * .5, 1), 0, 0]))
-DOWN = dict(cow=(4.8, 4.6), sheep=(2.9, 2.5), goat=(2.7, 2.2))
+def one_knee(K, S, k, on, up):
+    """half way between kneeling and standing: one fore foot already stands, the other leg still kneels"""
+    p = mix(K, S, k); p[on] = dict(S[on]); p[up] = dict(K[up]); return p
+DOWN = dict(cow=(4.8, 4.6), sheep=(3.1, 3.0), goat=(3.0, 2.8))
 @act(RUM, 'lie_down', {a: x[0] for a, x in DOWN.items()}, what='fore knees first, then the hindquarters')
 def _(sk, t, T):
-    S, K, L = (pose(sk, n) for n in ('stand', 'kneel', 'lie')); sn = plus(S, dict(neck=[.42 if sk.id == 'cow' else .30, 0, 0], move=[0, -.02, -.01])); return plus(flow([(0, S), (T * .17, sn), (T * .50, K), (T * .62, plus(K, dict(move=[.02, 0, 0]))), (T * .93, L), (T, L)])(t), dict(lid=.25 * hop(t, .3, T, 1) + pulse(t, T * .4), breath=-1.2 * hop(t, T * .8, T, 1), nose=.4 * hop(t, T * .1, T * .3, 1), tail_base=[0, .2 * math.sin(3 * t) * hop(t, 0, T * .8, 1), 0]))
+    S, K, L = (pose(sk, n) for n in ('stand', 'kneel', 'lie')); sn = plus(S, dict(neck=[.42 if sk.id == 'cow' else .30, 0, 0], move=[0, -.02, -.01])); q = one_knee(K, sn, .5, 'front_r', 'front_l'); lift = {f: dict(pos=[0, (.07 if sk.id == 'cow' else .11) * hop(t, T * a, T * (a + .18), 1), 0]) for f, a in (('front_l', .15), ('front_r', .32))}; return plus(plus(flow([(0, S), (T * .17, sn), (T * .33, q), (T * .50, K), (T * .62, plus(K, dict(move=[.02, 0, 0]))), (T * .93, L), (T, L)])(t), lift), dict(lid=.25 * hop(t, .3, T, 1) + pulse(t, T * .4), breath=-1.2 * hop(t, T * .8, T, 1), nose=.4 * hop(t, T * .1, T * .3, 1), tail_base=[0, .2 * math.sin(3 * t) * hop(t, 0, T * .8, 1), 0]))
 @act(RUM, 'get_up', {a: x[1] for a, x in DOWN.items()}, what='swings the head forward, hindquarters first, then off the knees')
 def _(sk, t, T):
-    S, K, L = (pose(sk, n) for n in ('stand', 'kneel', 'lie')); lunge = plus(L, dict(neck=[.16, 0, 0], head=[-.24, 0, 0], move=[0, .05, .05], body=[.05, 0, 0])); return plus(flow([(0, L), (T * .16, lunge), (T * .50, K), (T * .60, K), (T * .90, S), (T, S)])(t), dict(head=[.10 * hop(t, T * .5, T * .85, 1), 0, 0], lid=pulse(t, .2, T * .7), ear_up=.12 * hop(t, T * .6, T, 1)))
+    S, K, L = (pose(sk, n) for n in ('stand', 'kneel', 'lie')); lunge = plus(L, dict(neck=[.16, 0, 0], head=[-.24, 0, 0], move=[0, .05, .05], body=[.05, 0, 0])); q = one_knee(K, S, .5, 'front_l', 'front_r'); lift = {f: dict(pos=[0, (.07 if sk.id == 'cow' else .11) * hop(t, T * a, T * (a + .19), 1), 0]) for f, a in (('front_l', .55), ('front_r', .73))}; return plus(plus(flow([(0, L), (T * .16, lunge), (T * .48, K), (T * .56, K), (T * .74, q), (T * .92, S), (T, S)])(t), lift), dict(head=[.10 * hop(t, T * .5, T * .85, 1), 0, 0], lid=pulse(t, .2, T * .7), ear_up=.12 * hop(t, T * .6, T, 1)))
 @act('zebra', 'lie_down', 3.1)
 def _(sk, t, T):
     S, L = pose(sk, 'stand'), pose(sk, 'lie'); m = mix(S, L, .62); [m.__setitem__(f, mix(S.get(f, {}), L[f], .15)) for f in FEET if f[0] == 'b']; m = plus(m, dict(body=[.18, 0, 0], move=[0, .18, 0], neck=[.25, 0, 0])); return plus(flow([(0, S), (T * .22, plus(S, dict(move=[0, -.06, -.02], neck=[.45, 0, 0]))), (T * .55, m), (T * .93, L), (T, L)])(t), dict(lid=.25 * hop(t, .2, T, 1), ear_y=.2 * hop(t, .5, T, 1)))
@@ -108,7 +111,7 @@ def _(sk, t, T):
 def _(sk, t, T):
     u = t / T; p = dict(move=[.012 * W(u, 1), -.28 + .012 * W(u, 2, .1), 0], body=[.02 + .015 * W(u, 2), .03 * W(u, 1), .06 * W(u, 1, .05)], bend=[-.04, .04 * W(u, 1, .1), -.03 * W(u, 1)], neck=[-.20 + .02 * W(u, 2), -.05 * W(u, 1), 0], head=[.14, -.05 * W(u, 1), -.05 * W(u, 1)], breath=W(u, 1), lid=.10 + pulse(t, .7), nose=.5, ear_p=-.15, smile=.1)
     for s, g, o in (('l', 1, 0.), ('r', -1, .5)):
-        v = (u + o) % 1; c, d = math.cos(TAU * v), math.sin(TAU * v); p['front_' + s] = dict(pos=[.02 * g, .33 + .16 * d, .16 + .38 * c], fold=.55 + .75 * max(0, d), pitch=.45 + .55 * d, roll=0., air=1., plant=0., yaw=-.2 * g, rise=.03 * d); e, h = math.cos(TAU * v + .6), math.sin(TAU * v + .6); p['back_' + s] = dict(pos=[.06 * g, .33 + .05 * h, -.34 + .10 * e], bias=.25, pitch=1.1 + .2 * h, air=1., plant=0., yaw=.15 * g)
+        v = (u + o) % 1; c, d = math.cos(TAU * v), math.sin(TAU * v); p['front_' + s] = dict(pos=[.02 * g, .33 + .16 * d, .16 + .38 * c], fold=.55 + .75 * (.5 + .5 * d) ** 2, pitch=.45 + .55 * d, roll=0., air=1., plant=0., yaw=-.2 * g, rise=.03 * d); e, h = math.cos(TAU * v + .6), math.sin(TAU * v + .6); p['back_' + s] = dict(pos=[.06 * g, .33 + .05 * h, -.34 + .10 * e], bias=.25, pitch=1.1 + .2 * h, air=1., plant=0., yaw=.15 * g)
     return p
 @act('bear', 'sniff', 4.6, True, what='lifts the nose and tests the wind')
 def _(sk, t, T): n = max(0, wave(t, T, 18)) ** 1.5; w = wave(t, T, 1); return plus(plus(pose(sk, 'stand'), alive(t, T, blinks=(2.3,))), dict(neck=[-.34 + .05 * wave(t, T, 2), .22 * w, 0], head=[-.16 + .02 * n, .16 * w, .06 * w], nose=1.1 * n, jaw=.03 + .02 * n, breath=.8 * wave(t, T, 18), lid=.25, ear_p=.08, move=[.01 * w, .006, .01]))

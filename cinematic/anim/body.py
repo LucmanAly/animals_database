@@ -65,11 +65,11 @@ class Move:
                     for b in l['n'][:3]: r = np.unwrap(vec(s.R[b]), axis=0); s.R[b] = turnvec(r + (gf(r, s.fps * .045, axis=0, mode='nearest') - r) * np.clip(free * 1.5, 0, 1))
             if getattr(s, 'glide', 0):  # folding under a body that is going down: the joints turn gently, the exact spot of the hoof does not matter there
                 from scipy.ndimage import gaussian_filter1d as gf
-                w = gf(step(-s.v('move')[:, 1], .16, .34), s.fps * .05, mode='nearest')[:, None]
+                w = gf(step(-s.v('move')[:, 1], *getattr(s, 'glide_at', (.16, .34))), s.fps * .05, mode='nearest')[:, None]
                 for b in l['n']: r = np.unwrap(vec(s.R[b]), axis=0); s.R[b] = turnvec(r + (gf(r, s.fps * s.glide, axis=0, mode='nearest') - r) * w)
             if s.loop and fo('air').any():  # in the air the joints glide: only slow harmonics are kept
                 a = np.array([float(q.get(k, {}).get('fly', q.get(k, {}).get('air', 0)) > .5) for q in s.K]); a = np.clip(smooth_loop(a, 10) * 1.3 - .10, 0, 1)[:, None]
-                for b in l['n'][:3]: r = vec(s.R[b]); s.R[b] = turnvec(r + (smooth_loop(r, 7) - r) * a * .9)
+                for b in l['n'][:3 if a.min() < .5 else None]: r = vec(s.R[b]); s.R[b] = turnvec(r + (smooth_loop(r, 7 if a.min() < .5 else 4) - r) * a * .9)
         for h, b in HELP.items():
             for x in 'lr':
                 if f'help_{h}_{x}' in sk.rest: s.R[f'help_{h}_{x}'] = turnvec(vec(s.R[f'{b}_{x}']) * .5)

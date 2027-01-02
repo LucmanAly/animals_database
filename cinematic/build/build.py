@@ -26,7 +26,14 @@ def build(a, tex=4096, hairs=1., out=None):
     def skin(o, d): d = np.broadcast_to(d, o.shape); loc, ray, _ = solid.ray.intersects_location(o, d, multiple_hits=False); r = np.full(o.shape, np.nan); r[ray] = loc; return r
     for e in eyes.values():  # the painted eyes go, real ones come
         x, y = e.sy(v); dep = (v - e.base) @ e.o; near = (np.abs(x - 10) < 60) & (np.abs(y) < 40) & (dep > -.045) & (dep < .03) & ((n @ e.o) > -.3); v, f, (n, uv, jaw, W) = mesh.cut(v, f, [n, uv, jaw, W], np.where(near, e.inside(v), -1.), np.ones(len(v), bool) if 0 else near)
-    lo_hi = jaw[f].max(1) - jaw[f].min(1); torn = (lo_hi > .6) if a in ('bear', 'zebra', 'sheep', 'cow', 'goat') else np.zeros(len(f), bool); print('  scraps across the mouth', int(torn.sum())); f = f[~torn]  # bits of the sculpt that would hang between the open jaws
+    if a in ('bear', 'zebra', 'sheep', 'cow', 'goat'):  # behind the corner of the mouth the cheek is one piece: what the jaw holds fades out smoothly there
+        q = spread(v, f, jaw[:, None], 10)[:, 0]; u = step(min(x[0] for x in mo['pts']) - v[:, 2], .0, .03 * sz); ln = np.array(sorted(mo['pts'])); u = np.maximum(u, step(v[:, 1] - np.interp(v[:, 2], ln[:, 0], ln[:, 1]), .004 * sz, .014 * sz) * (v[:, 2] < ln[0, 0] + .05 * sz)) if a == 'zebra' else u; jaw = jaw * (1 - u) + q * u
+    if a in ('bear', 'zebra', 'sheep', 'cow', 'goat'):  # skin folded away inside the closed mouth of the sculpt: unseen from outside, but it would hang in the open jaws
+        ln = np.array(sorted(mo['pts'])); chin = step(np.interp(v[:, 2], ln[:, 0], ln[:, 1]) - v[:, 1], .012 * sz, .045 * sz) * step(v[:, 2], ln[0, 0] - .03 * sz, ln[0, 0] + .03 * sz) * (v[:, 1] > ln[:, 1].min() - .22 * sz); chin = np.maximum(chin, step(ln[0, 1] - v[:, 1], .05 * sz, .085 * sz) * step(v[:, 2], ln[0, 0] - .11 * sz, ln[0, 0] - .05 * sz) * (v[:, 1] > ln[:, 1].min() - .22 * sz)); print('  chin given to the jaw', int((chin > jaw + .3).sum())); jaw = np.maximum(jaw, chin)
+        ce = v[f].mean(1); lz = [q[0] for q in mo['pts']]; fn = unit(np.cross(v[f[:, 1]] - v[f[:, 0]], v[f[:, 2]] - v[f[:, 0]])); k = np.where((ce[:, 2] > min(lz) - .12 * sz) & (ce[:, 2] < max(lz) + .05 * sz) & (ce[:, 1] > min(q[1] for q in mo['pts']) - .10 * sz) & (ce[:, 1] < max(q[1] for q in mo['pts']) + .10 * sz))[0]
+        i = np.arange(64) + .5; ph = np.arccos(1 - 2 * i / 64); th = np.pi * (1 + 5 ** .5) * i; D = np.c_[np.cos(th) * np.sin(ph), np.cos(ph), np.sin(th) * np.sin(ph)]; now = trimesh.Trimesh(v, f, process=False); seen = np.zeros(len(k))
+        for d in D: q = ce[k] + fn[k] * np.sign(fn[k] @ d)[:, None] * .0006 * sz; seen += ~now.ray.intersects_any(q, np.broadcast_to(d, q.shape))
+        inner = np.zeros(len(f), bool); inner[k[seen <= 1]] = 1; torn = (jaw[f].max(1) - jaw[f].min(1)) > .6; print('  hidden inside the mouth', int(inner.sum()), 'torn', int(torn.sum())); f = f[~(inner | torn)]
     n = unit(n); names = list(names); hd = names.index('head'); c['vcol'] = spread(v, f, paint.sample(color, uv), 2); c['vlow'] = spread(v, f, c['vcol'], 45)
     # skin around the eyes and lips belongs to the skull alone: otherwise it drifts off the eyeballs and the mouth when the head turns
     lip = np.array([0, mo['pts'][1][1], (mo['pts'][0][0] + mo['pts'][-1][0]) / 2]); hold = np.maximum.reduce([1 - step(np.linalg.norm(v - e.mid, axis=1), 1.9 * e.R, 3.8 * e.R) for e in eyes.values()] + [1 - step(np.linalg.norm((v - lip) * [1, 1.1, .8], axis=1), .105 * sz, .19 * sz)])[:, None]; W = W * (1 - hold); W[:, hd] += hold[:, 0]
@@ -46,6 +53,13 @@ def build(a, tex=4096, hairs=1., out=None):
     if a == 'goat':  # the beard swings by itself
         bd = blob(v, np.array([0, .80, .625]), np.array([.05, .09, .06])) * step(-v[:, 1], -.855, -.835) * j[:, 0]; J['beard'] = ('jaw', np.array([0, .845, .635])); W[:, -1] -= bd * W[:, -1]; W = np.c_[W, bd * 1.]; W /= W.sum(1, keepdims=True); names.append('beard')
     P, B = Parts(), Parts(); tg, E = mesh.mouth(P, v, jaw, c, mo, c['kind']); J.update(tg); turn = {}
+    if a == 'zebra':  # its cheeks are narrower than its lips: the bag is pressed in until it lies behind them
+        for i, q in enumerate(P.v):
+            q = np.array(q, float); k = np.where(q[:, 0] < 0, -1., 1.); h = skin(q * [0, 1, 1] + np.c_[k * .4, 0 * k, 0 * k], np.c_[-k, 0 * k, 0 * k])[:, 0]; lim = np.where(np.isnan(h), 9, np.abs(h)) - .009 * sz; m = np.abs(q[:, 0]) > lim; q[m, 0] = k[m] * np.maximum(lim[m], 0); P.v[i] = q
+    if a in ('bear', 'zebra', 'sheep', 'cow', 'goat'):  # the inside of the cheek, from the corner of the mouth back behind the skin, so that no daylight shows there
+        for k, e0 in ((-1, E[0]), (1, E[-1])):
+            U, Z = np.linspace(0, 1, 9), np.linspace(0, 1, 6); row = np.stack([[e0[0] * (1 + .30 * q), e0[1] + (mo['hinge'][1] - e0[1]) * .30 * q, e0[2] - .075 * sz * q] for q in Z]); h = skin(row + [k * .4, 0, 0], np.array([-k, 0, 0.])); row[1:, 0] = k * np.fmin(np.abs(row[1:, 0]), np.abs(h[1:, 0]) - .012 * sz)
+            P.grid(np.repeat(row[:, None], 9, 1), np.array([.07, .03, .03]), [('head', 'jaw', float(u)) for _ in Z for u in U]); P.grid(np.repeat(row[:, None], 9, 1), np.array([.07, .03, .03]), [('head', 'jaw', float(u)) for _ in Z for u in U], flip=True)
     for s, e in eyes.items():
         turn.update(e.build(skin, B, s)); [J.__setitem__(b + s, ('head', e.mid.copy())) for b in ('eye_', 'lid_', 'lidlow_')]
     coats.extras(a, P, B, skin, c)
