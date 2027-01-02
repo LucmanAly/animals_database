@@ -2,6 +2,10 @@
 
 Phases 2–8 are built and ready for review on `remaining-animals`. Only group 2 has group approval. All new files are drafts. Existing recordings keep their prior status. Illustrative audio is synthetic, including any young calls. The models use original geometry or credited CC0 meshes. Use view.html via a local server. The movements are hand animated. No Kirin data.
 
+## Cinematic upgrade v1 · January 2, 2027 · waiting for OK
+
+Branch `cinematic-upgrade-v1`, made from `remaining-animals`. New versions of lion, tiger, elephant, horse and arctic fox in `cinematic/`, with 122 movements and 40 faces. The first models and clips are unchanged. `play.js` gained `shift` and `reset`; older clips play as before. Start with [cinematic/README.md](cinematic/README.md) and [cinematic/QUALITY.md](cinematic/QUALITY.md). All new entries are drafts.
+
 ## New drafts · December 27, 2026
 
 - Ankylosaurus · club swing. Six actions, four imagined effects and a narrated introduction.

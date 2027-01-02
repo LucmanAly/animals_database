@@ -4,3 +4,4 @@ rigging/work/
 __pycache__/
 *.nbi
 *.nbc
+cinematic/_tmp/

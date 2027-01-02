@@ -34,6 +34,8 @@ def measure(b, c, fps=240):
     T = np.arange(0, c['seconds'], 1 / fps); H = b.high; b.pose(c, T); V = c.get('stride', 0) * H / c['seconds']; o = {}; sl, sk, fl = [], [], []; low = []
     for k, ix in b.soles.items():
         p = b.skin(ix); y = p[..., 1]; m = y.min(1); low.append(m); on = m < .010 * H; sk.append(-m.min()); p = p.copy(); p[..., 2] += V * T[:, None]
+        if c.get('travel'):
+            q = np.array(c['travel']); tx, tz, ty = (np.interp(T, q[:, 0], q[:, i])[:, None] for i in (1, 2, 3)); x, z = p[..., 0].copy(), p[..., 2].copy(); p[..., 0] = np.cos(ty) * x + np.sin(ty) * z + tx * H; p[..., 2] = -np.sin(ty) * x + np.cos(ty) * z + tz * H
         patch = y < (m[:, None] + .006 * H); d = np.diff(p, axis=0)[..., [0, 2]]; both = patch[1:] & patch[:-1]; u = (d * both[..., None]).sum(1) / np.maximum(both.sum(1), 1)[:, None]; g = on[1:] & on[:-1] & both.any(1); i = 0
         while i < len(g):
             if g[i]:

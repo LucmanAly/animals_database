@@ -32,7 +32,7 @@ def build(a, tex=4096, hairs=1., out=None):
         J[b] = (parent, np.array(at, float)); i = [names.index(x) for x in (take or names)]; m = np.clip(w, 0, 1)[:, None] * W[:, i].sum(1, keepdims=True); return b, m, i
     def give(b, m, i): nonlocal W; s = np.maximum(W[:, i].sum(1, keepdims=True), 1e-9); W[:, i] *= 1 - m / s * (s > 1e-6); W = np.c_[W, m]; names.append(b)
     for s, k in (('l', 1), ('r', -1)):
-        m3 = lambda q: np.array(q, float) * [k, 1, 1]; side = step(v[:, 0] * k, -.01 * sz, .02 * sz)
+        m3 = lambda q: np.array(q, float) * [k, 1, 1]; side = step(v[:, 0] * k, -.01 * sz, .02 * sz); rim = step(np.linalg.norm(v - eyes[s].mid, axis=1), 1.45 * eyes[s].R, 2.3 * eyes[s].R); side = side * rim  # the rim of the eye stays with the eye
         give(*soft('brow_' + s, 'head', m3(c['brow']), .85 * blob(v, m3(c['brow']), np.array([.055, .032, .06]) * sz) * side, ['head'])); give(*soft('cheek_' + s, 'head', m3(c['cheek']), .8 * blob(v, m3(c['cheek']), np.array([.05, .042, .07]) * sz) * side, ['head'])); give(*soft('corner_' + s, 'head', m3(c['corner']), .8 * blob(v, m3(c['corner']), np.array([.05, .035, .05]) * sz) * side, ['head']))
     give(*soft('nose', 'head', c['nose'], .8 * blob(v, np.array(c['nose']), np.array([.05, .035, .045]) * sz), ['head']))
     tr = [b for b in ('body', 'loin', 'chest', 'withers') if b in names]; L, Ch, Wi = (J[b][1] for b in ('loin', 'chest', 'withers')); top, zc = v[:, 1].max(), Ch[2] + .1 * sz
@@ -81,6 +81,7 @@ def build(a, tex=4096, hairs=1., out=None):
     if fv: roots.append(node('coat_fur', [o.prim(fv[0], fv[1], fv[2], fv[4], fu, col=fv[3] ** 2.2)])); print('  fur', len(fv[0]), 'points', len(fv[2]), 'triangles')
     tip = np.array([0, mo['pts'][1][1] - .02 * sz, mo['pts'][1][0]]); nodes.append(dict(name='mouth_tip', translation=(tip - J['head'][1]).tolist())); nodes[ix['head']]['children'].append(len(nodes) - 1)
     o.J['scenes'][0]['nodes'] = roots; o.J['asset']['extras'] = dict(lids={k: dict(axis=x.tolist(), close=float(th)) for k, (x, th) in turn.items()})
-    os.makedirs(C + '/models', exist_ok=True); dst = out or f'{C}/models/{a}.glb'; o.write(dst); json.dump({b: b for b in order}, open(f'{C}/maps/{a}.json', 'w'), indent=1); print(f'  written {os.path.getsize(dst) / 1e6:.1f} MB, {len(order)} bones, {time.time() - t0:.0f} s')
+    os.makedirs(C + '/models/lite', exist_ok=True); dst = out or f'{C}/models/{a}.glb'; o.write(dst); json.dump({b: b for b in order}, open(f'{C}/maps/{a}.json', 'w'), indent=1); print(f'  written {os.path.getsize(dst) / 1e6:.1f} MB, {len(order)} bones, {time.time() - t0:.0f} s')
 if __name__ == '__main__':
-    for x in sys.argv[1:]: build(x)
+    lite = '--lite' in sys.argv
+    for x in [q for q in sys.argv[1:] if q[:2] != '--']: build(x, **(dict(tex=1024, hairs=.35, out=f'{C}/models/lite/{x}.glb') if lite else {}))

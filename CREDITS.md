@@ -6,6 +6,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Test animals fox_simple, dog, horse_simple, eagle_simple, snake_simple, and the movements in `starter/mesh2motion`: Mesh2Motion, CC0, https://github.com/Mesh2Motion/mesh2motion-app
 - Test animal elephant: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 
+- Lion, cinematic version (`cinematic/models/lion.glb`, 25 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
 - Lion, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Lion, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Lion, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -15,6 +16,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Lion, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg
 - Lion, eat: craigsmith, CC0, https://freesound.org/s/675434
 - Lion, move: Nox_Sound, CC0, https://freesound.org/s/559082
+- Tiger, cinematic version (`cinematic/models/tiger.glb`, 25 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
 - Tiger, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Tiger, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Tiger, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -24,6 +26,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Tiger, call: videog, CC BY 4.0, https://freesound.org/s/149190
 - Tiger, eat: craigsmith, CC0, https://freesound.org/s/675434
 - Tiger, move: melle_teich, CC0, https://freesound.org/s/628400
+- Elephant, cinematic version (`cinematic/models/elephant.glb`, 21 movements, 8 faces): AnimalAnimator.com, changed here (hair, lids, maps, picture sizes), CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender. Movements: own work, made with cinematic/anim
 - Elephant, idle: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 - Elephant, walk: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
 - Elephant, run: AnimalAnimator.com, CC BY 4.0, https://github.com/animalanimator/african-elephant-rig-blender
@@ -33,6 +36,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Elephant, call: craigsmith, CC0, https://freesound.org/s/437949
 - Elephant, eat: Vrymaa, CC0, https://freesound.org/s/807393
 - Elephant, move: Edelhanie, CC BY 4.0, https://freesound.org/s/594664
+- Horse, cinematic version (`cinematic/models/horse.glb`, 23 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
 - Horse, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Horse, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Horse, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
@@ -42,6 +46,7 @@ Made by check.py from catalog.json. Keep these with any public copy, video or ga
 - Horse, call: author on the linked page, public domain, https://commons.wikimedia.org/wiki/File:Wiehern.ogg
 - Horse, eat: gibarroule, CC0, https://freesound.org/s/365138
 - Horse, move: craigsmith, CC0, https://freesound.org/s/675422
+- Arctic fox, cinematic version (`cinematic/models/fox.glb`, 28 movements, 8 faces): Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint), CC0 1.0, https://grab3d.com. Movements: own work, made with cinematic/anim
 - Arctic fox, idle: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Arctic fox, walk: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database
 - Arctic fox, run: made for this database with pose.py (moves/group1.py), own work, no outside source, https://github.com/LucmanAly/animals_database

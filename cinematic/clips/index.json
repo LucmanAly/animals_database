@@ -1,0 +1,756 @@
+{
+ "lion": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 1.36,
+    "loop": true,
+    "stride": 1.36
+   },
+   {
+    "name": "run",
+    "seconds": 0.56,
+    "loop": true,
+    "stride": 3.45
+   },
+   {
+    "name": "trot",
+    "seconds": 0.66,
+    "loop": true,
+    "stride": 1.95
+   },
+   {
+    "name": "stalk",
+    "seconds": 2.5,
+    "loop": true,
+    "stride": 1.1
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 5.6,
+    "loop": false,
+    "what": "roar"
+   },
+   {
+    "name": "drink",
+    "seconds": 5.0,
+    "loop": true
+   },
+   {
+    "name": "get_up",
+    "seconds": 2.1,
+    "loop": false
+   },
+   {
+    "name": "groom",
+    "seconds": 5.4,
+    "loop": true,
+    "what": "licks a paw, sitting"
+   },
+   {
+    "name": "jump",
+    "seconds": 2.1,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "lie_down",
+    "seconds": 2.4,
+    "loop": false
+   },
+   {
+    "name": "look",
+    "seconds": 5.0,
+    "loop": false
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "shake",
+    "seconds": 2.3,
+    "loop": false,
+    "what": "shakes its coat"
+   },
+   {
+    "name": "sit",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "sit_down",
+    "seconds": 1.7,
+    "loop": false
+   },
+   {
+    "name": "stand_up",
+    "seconds": 1.5,
+    "loop": false
+   },
+   {
+    "name": "startle",
+    "seconds": 2.4,
+    "loop": false,
+    "what": "startles, then relaxes"
+   },
+   {
+    "name": "stretch",
+    "seconds": 6.0,
+    "loop": false,
+    "what": "long stretch and yawn"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 3.1722,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 3.1722,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 2.97,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 2.8708,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
+ },
+ "tiger": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 1.45,
+    "loop": true,
+    "stride": 1.42
+   },
+   {
+    "name": "run",
+    "seconds": 0.54,
+    "loop": true,
+    "stride": 3.6
+   },
+   {
+    "name": "trot",
+    "seconds": 0.64,
+    "loop": true,
+    "stride": 2.0
+   },
+   {
+    "name": "stalk",
+    "seconds": 2.6,
+    "loop": true,
+    "stride": 1.16
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 6.0,
+    "loop": false,
+    "what": "long stretch and yawn"
+   },
+   {
+    "name": "chuff",
+    "seconds": 3.6,
+    "loop": false,
+    "what": "friendly chuffing and a head rub"
+   },
+   {
+    "name": "drink",
+    "seconds": 5.0,
+    "loop": true
+   },
+   {
+    "name": "get_up",
+    "seconds": 2.0,
+    "loop": false
+   },
+   {
+    "name": "groom",
+    "seconds": 5.4,
+    "loop": true,
+    "what": "licks a paw, sitting"
+   },
+   {
+    "name": "jump",
+    "seconds": 2.1,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "lie_down",
+    "seconds": 2.3,
+    "loop": false
+   },
+   {
+    "name": "look",
+    "seconds": 5.0,
+    "loop": false
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "shake",
+    "seconds": 2.2,
+    "loop": false,
+    "what": "shakes its coat"
+   },
+   {
+    "name": "sit",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "sit_down",
+    "seconds": 1.7,
+    "loop": false
+   },
+   {
+    "name": "stand_up",
+    "seconds": 1.5,
+    "loop": false
+   },
+   {
+    "name": "startle",
+    "seconds": 2.4,
+    "loop": false,
+    "what": "startles, then relaxes"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 3.3523,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 3.3523,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 3.15,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 3.031,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
+ },
+ "elephant": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 1.95,
+    "loop": true,
+    "stride": 0.98
+   },
+   {
+    "name": "run",
+    "seconds": 1.02,
+    "loop": true,
+    "stride": 1.42
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 8.0,
+    "loop": true
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 6.5,
+    "loop": false,
+    "what": "trunk lift"
+   },
+   {
+    "name": "drink",
+    "seconds": 8.0,
+    "loop": false
+   },
+   {
+    "name": "dust",
+    "seconds": 6.0,
+    "loop": false,
+    "what": "throws dust over its back"
+   },
+   {
+    "name": "ears",
+    "seconds": 5.0,
+    "loop": true,
+    "what": "fans itself with the ears"
+   },
+   {
+    "name": "get_up",
+    "seconds": 4.2,
+    "loop": false
+   },
+   {
+    "name": "greet",
+    "seconds": 5.0,
+    "loop": false,
+    "what": "stretches the trunk out to greet"
+   },
+   {
+    "name": "lie_down",
+    "seconds": 4.4,
+    "loop": false
+   },
+   {
+    "name": "look",
+    "seconds": 5.0,
+    "loop": false
+   },
+   {
+    "name": "reach",
+    "seconds": 7.0,
+    "loop": false,
+    "what": "reaches high for leaves and eats them"
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "sway",
+    "seconds": 6.0,
+    "loop": true,
+    "what": "rocks gently from foot to foot"
+   },
+   {
+    "name": "trumpet",
+    "seconds": 4.2,
+    "loop": false,
+    "what": "trumpets with spread ears"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 4.3531,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 4.3531,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 4.15,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 3.921,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
+ },
+ "horse": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 1.08,
+    "loop": true,
+    "stride": 1.24
+   },
+   {
+    "name": "run",
+    "seconds": 0.48,
+    "loop": true,
+    "stride": 3.75
+   },
+   {
+    "name": "trot",
+    "seconds": 0.66,
+    "loop": true,
+    "stride": 2.15
+   },
+   {
+    "name": "canter",
+    "seconds": 0.62,
+    "loop": true,
+    "stride": 2.25
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 4.4,
+    "loop": false,
+    "what": "rears up and calls"
+   },
+   {
+    "name": "doze",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "sleeps on its feet, one hind leg resting"
+   },
+   {
+    "name": "drink",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "get_up",
+    "seconds": 3.0,
+    "loop": false
+   },
+   {
+    "name": "jump",
+    "seconds": 2.1,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "lie_down",
+    "seconds": 3.4,
+    "loop": false
+   },
+   {
+    "name": "look",
+    "seconds": 5.0,
+    "loop": false
+   },
+   {
+    "name": "paw",
+    "seconds": 3.6,
+    "loop": false,
+    "what": "paws the ground"
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "shake",
+    "seconds": 2.6,
+    "loop": false,
+    "what": "shakes its coat"
+   },
+   {
+    "name": "startle",
+    "seconds": 2.4,
+    "loop": false,
+    "what": "startles, then relaxes"
+   },
+   {
+    "name": "toss",
+    "seconds": 3.0,
+    "loop": false,
+    "what": "tosses the head and mane"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 2.6117,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 2.6117,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 2.41,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 2.3724,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
+ },
+ "fox": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 0.8,
+    "loop": true,
+    "stride": 1.3
+   },
+   {
+    "name": "run",
+    "seconds": 0.4,
+    "loop": true,
+    "stride": 3.55
+   },
+   {
+    "name": "trot",
+    "seconds": 0.42,
+    "loop": true,
+    "stride": 2.05
+   },
+   {
+    "name": "stalk",
+    "seconds": 1.7,
+    "loop": true,
+    "stride": 1.0
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 4.2,
+    "loop": false,
+    "what": "play bow"
+   },
+   {
+    "name": "dig",
+    "seconds": 3.2,
+    "loop": true,
+    "what": "digs with quick paws"
+   },
+   {
+    "name": "drink",
+    "seconds": 5.0,
+    "loop": true
+   },
+   {
+    "name": "get_up",
+    "seconds": 1.5,
+    "loop": false
+   },
+   {
+    "name": "groom",
+    "seconds": 5.4,
+    "loop": true,
+    "what": "licks a paw, sitting"
+   },
+   {
+    "name": "howl",
+    "seconds": 4.6,
+    "loop": false,
+    "what": "sits and calls"
+   },
+   {
+    "name": "jump",
+    "seconds": 1.6,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "lie_down",
+    "seconds": 1.8,
+    "loop": false
+   },
+   {
+    "name": "look",
+    "seconds": 5.0,
+    "loop": false
+   },
+   {
+    "name": "pounce",
+    "seconds": 2.5,
+    "loop": false,
+    "travel": true,
+    "what": "the high dive of a mousing fox"
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "shake",
+    "seconds": 1.8,
+    "loop": false,
+    "what": "shakes its coat"
+   },
+   {
+    "name": "sit",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "sit_down",
+    "seconds": 1.7,
+    "loop": false
+   },
+   {
+    "name": "sniff",
+    "seconds": 4.0,
+    "loop": true,
+    "what": "sniffs along the ground"
+   },
+   {
+    "name": "stand_up",
+    "seconds": 1.5,
+    "loop": false
+   },
+   {
+    "name": "startle",
+    "seconds": 1.9,
+    "loop": false,
+    "what": "startles, then relaxes"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 2.0513,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 2.0513,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 1.85,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 1.874,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
+ }
+}

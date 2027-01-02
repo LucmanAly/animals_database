@@ -44,6 +44,9 @@ Inside a group, do not stop for small questions: choose, and note it.
 - `test_models/`: lion, tiger, horse, arctic fox (CC0, see Models), elephant (CC BY 4.0), and simple ones: fox_simple, horse_simple, dog, eagle_simple, snake_simple (CC0).
 - `rigging/`: gives a still model bones, a mouth that opens and eyelids that close. `starter/mesh2motion/`: free fox, horse, bird and snake movements. `lib/three`: Three.js, MIT.
 
+## Cinematic set
+Lion, tiger, elephant, horse and arctic fox also have a rebuilt version in `cinematic/` (see `cinematic/README.md`). Use it for films and close-ups.
+
 ## Clip format
 JSON: `animal`, `action`, `seconds`, `loop`, `bones: { name: [[time, x, y, z], ...] }`, and `move` if the body shifts. Turns in radians away from the resting pose, about the animal's own axes: x to its left, y up, z forward. In `move`, 1 is the height of the body bone above the ground.
 

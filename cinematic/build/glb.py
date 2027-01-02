@@ -28,7 +28,8 @@ class Out:
         while len(s.blob) % 4: s.blob.append(0)
         s.J['bufferViews'].append(dict(buffer=0, byteOffset=len(s.blob), byteLength=len(b), **({'target': target} if target else {}))); s.blob.extend(b); return len(s.J['bufferViews']) - 1
     def acc(s, x, typ, norm=False, mm=False, target=34962):
-        x = np.ascontiguousarray(x); ct = {v: k for k, v in CT.items()}[x.dtype.type]; a = dict(bufferView=s.view(x.tobytes(), target), componentType=ct, count=len(x), type=typ)
+        x = np.ascontiguousarray(x); ct = {v: k for k, v in CT.items()}[x.dtype.type]; a = dict(bufferView=s.view(x.tobytes(), target), componentType=ct, count=len(x), type='VEC3' if typ == 'N3' else typ)
+        if typ == 'N3': s.J['bufferViews'][-1]['byteStride'] = 4; s.ext.add('KHR_mesh_quantization')
         if norm: a['normalized'] = True
         if mm: a['min'], a['max'] = np.atleast_1d(x.min(0)).tolist(), np.atleast_1d(x.max(0)).tolist()
         s.J['accessors'].append(a); return len(s.J['accessors']) - 1
@@ -38,12 +39,12 @@ class Out:
         """W: (joint indices, weights) 4 per point, or one joint for all"""
         fl = lambda x: np.asarray(x, np.float32); v = fl(v); jn, w = W if isinstance(W, tuple) else (np.tile([W, 0, 0, 0], (len(v), 1)), np.tile([1., 0, 0, 0], (len(v), 1)))
         q = np.floor(w * 255 + .5); q[:, 0] += 255 - q.sum(1); jn = np.where(q > 0, jn, 0)
-        n = n / np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-9); at = dict(POSITION=s.acc(v, 'VEC3', mm=True), NORMAL=s.acc(fl(n), 'VEC3'), JOINTS_0=s.acc(jn.astype(np.uint8), 'VEC4'), WEIGHTS_0=s.acc(q.astype(np.uint8), 'VEC4', norm=True))
+        n = n / np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-9); at = dict(POSITION=s.acc(v, 'VEC3', mm=True), NORMAL=s.acc(np.c_[np.round(n * 127), np.zeros(len(n))].astype(np.int8), 'N3', norm=True), JOINTS_0=s.acc(jn.astype(np.uint8), 'VEC4'), WEIGHTS_0=s.acc(q.astype(np.uint8), 'VEC4', norm=True))
         if uv is not None: at['TEXCOORD_0'] = s.acc(fl(uv), 'VEC2')
         if col is not None: c = np.clip(col, 0, 1); at['COLOR_0'] = s.acc(np.c_[np.round(c * 255), np.full(len(c), 255)].astype(np.uint8), 'VEC4', norm=True)
         i = f.ravel(); i = i.astype(np.uint16 if len(v) < 65535 else np.uint32); return dict(attributes=at, indices=s.acc(i, 'SCALAR', target=34963), material=mat)
     def write(s, path):
         while len(s.blob) % 4: s.blob.append(0)
         s.J['buffers'] = [dict(byteLength=len(s.blob))]
-        if s.ext: s.J['extensionsUsed'] = sorted(s.ext)
+        if s.ext: s.J['extensionsUsed'] = sorted(s.ext); s.J['extensionsRequired'] = ['KHR_mesh_quantization']
         j = json.dumps({k: v for k, v in s.J.items() if v != []}, separators=(',', ':')).encode(); j += b' ' * (-len(j) % 4); open(path, 'wb').write(struct.pack('<III', 0x46546C67, 2, 28 + len(j) + len(s.blob)) + struct.pack('<II', len(j), 0x4E4F534A) + j + struct.pack('<II', len(s.blob), 0x004E4942) + bytes(s.blob))

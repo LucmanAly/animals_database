@@ -102,7 +102,332 @@
     "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
    ],
    "habitat": "savanna",
-   "model": "test_models/lion.glb"
+   "model": "test_models/lion.glb",
+   "cinematic": {
+    "status": "draft",
+    "model": "cinematic/models/lion.glb",
+    "lite": "cinematic/models/lite/lion.glb",
+    "map": "cinematic/maps/lion.json",
+    "license": "CC0 1.0",
+    "by": "Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint)",
+    "url": "https://grab3d.com",
+    "public_ok": true,
+    "motions": {
+     "walk": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/walk.json",
+      "seconds": 1.36,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "run": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/run.json",
+      "seconds": 0.56,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "trot": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/trot.json",
+      "seconds": 0.66,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "stalk": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/stalk.json",
+      "seconds": 2.5,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "idle": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/idle.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "eat": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/eat.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleep": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/sleep.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "special": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/special.json",
+      "seconds": 5.6,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "roar"
+     },
+     "drink": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/drink.json",
+      "seconds": 5.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "get_up": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/get_up.json",
+      "seconds": 2.1,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "groom": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/groom.json",
+      "seconds": 5.4,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "licks a paw, sitting"
+     },
+     "jump": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/jump.json",
+      "seconds": 2.1,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "lie_down": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/lie_down.json",
+      "seconds": 2.4,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "look": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/look.json",
+      "seconds": 5.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "rest": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/rest.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "shake": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/shake.json",
+      "seconds": 2.3,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "shakes its coat"
+     },
+     "sit": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/sit.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sit_down": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/sit_down.json",
+      "seconds": 1.7,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "stand_up": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/stand_up.json",
+      "seconds": 1.5,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "startle": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/startle.json",
+      "seconds": 2.4,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "startles, then relaxes"
+     },
+     "stretch": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/stretch.json",
+      "seconds": 6.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "long stretch and yawn"
+     },
+     "turn_l": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/turn_l.json",
+      "seconds": 3.1722,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "turn_r": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/turn_r.json",
+      "seconds": 3.1722,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_start": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/walk_start.json",
+      "seconds": 2.97,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_stop": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/walk_stop.json",
+      "seconds": 2.8708,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    },
+    "faces": {
+     "afraid": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/face_afraid.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "angry": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/face_angry.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "blink": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/face_blink.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "curious": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/face_curious.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "happy": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/face_happy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sad": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/face_sad.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleepy": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/face_sleepy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "surprised": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/face_surprised.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    }
+   }
   },
   {
    "id": "tiger",
@@ -205,7 +530,332 @@
     "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
    ],
    "habitat": "jungle",
-   "model": "test_models/tiger.glb"
+   "model": "test_models/tiger.glb",
+   "cinematic": {
+    "status": "draft",
+    "model": "cinematic/models/tiger.glb",
+    "lite": "cinematic/models/lite/tiger.glb",
+    "map": "cinematic/maps/tiger.json",
+    "license": "CC0 1.0",
+    "by": "Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint)",
+    "url": "https://grab3d.com",
+    "public_ok": true,
+    "motions": {
+     "walk": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/walk.json",
+      "seconds": 1.45,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "run": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/run.json",
+      "seconds": 0.54,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "trot": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/trot.json",
+      "seconds": 0.64,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "stalk": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/stalk.json",
+      "seconds": 2.6,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "idle": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/idle.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "eat": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/eat.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleep": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/sleep.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "special": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/special.json",
+      "seconds": 6.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "long stretch and yawn"
+     },
+     "chuff": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/chuff.json",
+      "seconds": 3.6,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "friendly chuffing and a head rub"
+     },
+     "drink": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/drink.json",
+      "seconds": 5.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "get_up": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/get_up.json",
+      "seconds": 2.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "groom": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/groom.json",
+      "seconds": 5.4,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "licks a paw, sitting"
+     },
+     "jump": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/jump.json",
+      "seconds": 2.1,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "lie_down": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/lie_down.json",
+      "seconds": 2.3,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "look": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/look.json",
+      "seconds": 5.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "rest": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/rest.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "shake": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/shake.json",
+      "seconds": 2.2,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "shakes its coat"
+     },
+     "sit": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/sit.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sit_down": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/sit_down.json",
+      "seconds": 1.7,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "stand_up": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/stand_up.json",
+      "seconds": 1.5,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "startle": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/startle.json",
+      "seconds": 2.4,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "startles, then relaxes"
+     },
+     "turn_l": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/turn_l.json",
+      "seconds": 3.3523,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "turn_r": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/turn_r.json",
+      "seconds": 3.3523,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_start": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/walk_start.json",
+      "seconds": 3.15,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_stop": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/walk_stop.json",
+      "seconds": 3.031,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    },
+    "faces": {
+     "afraid": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/face_afraid.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "angry": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/face_angry.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "blink": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/face_blink.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "curious": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/face_curious.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "happy": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/face_happy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sad": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/face_sad.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleepy": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/face_sleepy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "surprised": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/face_surprised.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    }
+   }
   },
   {
    "id": "elephant",
@@ -307,7 +957,294 @@
    "look_at": [
     "test_models/elephant.glb has its own Eating, Idle, Walk and Run (CC BY 4.0, AnimalAnimator.com)"
    ],
-   "habitat": "savanna"
+   "habitat": "savanna",
+   "cinematic": {
+    "status": "draft",
+    "model": "cinematic/models/elephant.glb",
+    "lite": "cinematic/models/lite/elephant.glb",
+    "map": "cinematic/maps/elephant.json",
+    "license": "CC BY 4.0",
+    "by": "AnimalAnimator.com, changed here (hair, lids, maps, picture sizes)",
+    "url": "https://github.com/animalanimator/african-elephant-rig-blender",
+    "public_ok": true,
+    "motions": {
+     "walk": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/walk.json",
+      "seconds": 1.95,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "run": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/run.json",
+      "seconds": 1.02,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "idle": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/idle.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "eat": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/eat.json",
+      "seconds": 8.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleep": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/sleep.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "special": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/special.json",
+      "seconds": 6.5,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "trunk lift"
+     },
+     "drink": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/drink.json",
+      "seconds": 8.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "dust": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/dust.json",
+      "seconds": 6.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "throws dust over its back"
+     },
+     "ears": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/ears.json",
+      "seconds": 5.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "fans itself with the ears"
+     },
+     "get_up": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/get_up.json",
+      "seconds": 4.2,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "greet": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/greet.json",
+      "seconds": 5.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "stretches the trunk out to greet"
+     },
+     "lie_down": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/lie_down.json",
+      "seconds": 4.4,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "look": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/look.json",
+      "seconds": 5.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "reach": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/reach.json",
+      "seconds": 7.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "reaches high for leaves and eats them"
+     },
+     "rest": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/rest.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sway": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/sway.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "rocks gently from foot to foot"
+     },
+     "trumpet": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/trumpet.json",
+      "seconds": 4.2,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "trumpets with spread ears"
+     },
+     "turn_l": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/turn_l.json",
+      "seconds": 4.3531,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "turn_r": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/turn_r.json",
+      "seconds": 4.3531,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_start": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/walk_start.json",
+      "seconds": 4.15,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_stop": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/walk_stop.json",
+      "seconds": 3.921,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    },
+    "faces": {
+     "afraid": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/face_afraid.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "angry": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/face_angry.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "blink": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/face_blink.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "curious": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/face_curious.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "happy": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/face_happy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sad": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/face_sad.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleepy": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/face_sleepy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "surprised": {
+      "status": "draft",
+      "file": "cinematic/clips/elephant/face_surprised.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    }
+   }
   },
   {
    "id": "horse",
@@ -410,7 +1347,313 @@
     "starter/mesh2motion/horse: walk, run, trot, eating, sleep, lay-to-idle, rear, idle"
    ],
    "habitat": "farm",
-   "model": "test_models/horse.glb"
+   "model": "test_models/horse.glb",
+   "cinematic": {
+    "status": "draft",
+    "model": "cinematic/models/horse.glb",
+    "lite": "cinematic/models/lite/horse.glb",
+    "map": "cinematic/maps/horse.json",
+    "license": "CC0 1.0",
+    "by": "Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint)",
+    "url": "https://grab3d.com",
+    "public_ok": true,
+    "motions": {
+     "walk": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/walk.json",
+      "seconds": 1.08,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "run": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/run.json",
+      "seconds": 0.48,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "trot": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/trot.json",
+      "seconds": 0.66,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "canter": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/canter.json",
+      "seconds": 0.62,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "idle": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/idle.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "eat": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/eat.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleep": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/sleep.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "special": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/special.json",
+      "seconds": 4.4,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "rears up and calls"
+     },
+     "doze": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/doze.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "sleeps on its feet, one hind leg resting"
+     },
+     "drink": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/drink.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "get_up": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/get_up.json",
+      "seconds": 3.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "jump": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/jump.json",
+      "seconds": 2.1,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "lie_down": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/lie_down.json",
+      "seconds": 3.4,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "look": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/look.json",
+      "seconds": 5.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "paw": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/paw.json",
+      "seconds": 3.6,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "paws the ground"
+     },
+     "rest": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/rest.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "shake": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/shake.json",
+      "seconds": 2.6,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "shakes its coat"
+     },
+     "startle": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/startle.json",
+      "seconds": 2.4,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "startles, then relaxes"
+     },
+     "toss": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/toss.json",
+      "seconds": 3.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "tosses the head and mane"
+     },
+     "turn_l": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/turn_l.json",
+      "seconds": 2.6117,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "turn_r": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/turn_r.json",
+      "seconds": 2.6117,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_start": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/walk_start.json",
+      "seconds": 2.41,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_stop": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/walk_stop.json",
+      "seconds": 2.3724,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    },
+    "faces": {
+     "afraid": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/face_afraid.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "angry": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/face_angry.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "blink": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/face_blink.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "curious": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/face_curious.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "happy": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/face_happy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sad": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/face_sad.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleepy": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/face_sleepy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "surprised": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/face_surprised.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    }
+   }
   },
   {
    "id": "fox",
@@ -513,7 +1756,365 @@
     "starter/mesh2motion/fox: walk, run, trot, sleep, sit, jump, play-bow, shake-off, scratch-ear, howl, swim, sneak, idle"
    ],
    "habitat": "ice",
-   "model": "test_models/fox.glb"
+   "model": "test_models/fox.glb",
+   "cinematic": {
+    "status": "draft",
+    "model": "cinematic/models/fox.glb",
+    "lite": "cinematic/models/lite/fox.glb",
+    "map": "cinematic/maps/fox.json",
+    "license": "CC0 1.0",
+    "by": "Grab3D still model (AI-assisted), rebuilt here (rig, skin weights, eyes, mouth, fur, paint)",
+    "url": "https://grab3d.com",
+    "public_ok": true,
+    "motions": {
+     "walk": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/walk.json",
+      "seconds": 0.8,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "run": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/run.json",
+      "seconds": 0.4,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "trot": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/trot.json",
+      "seconds": 0.42,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "stalk": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/stalk.json",
+      "seconds": 1.7,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "idle": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/idle.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "eat": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/eat.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleep": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/sleep.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "special": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/special.json",
+      "seconds": 4.2,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "play bow"
+     },
+     "dig": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/dig.json",
+      "seconds": 3.2,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "digs with quick paws"
+     },
+     "drink": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/drink.json",
+      "seconds": 5.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "get_up": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/get_up.json",
+      "seconds": 1.5,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "groom": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/groom.json",
+      "seconds": 5.4,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "licks a paw, sitting"
+     },
+     "howl": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/howl.json",
+      "seconds": 4.6,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "sits and calls"
+     },
+     "jump": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/jump.json",
+      "seconds": 1.6,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "lie_down": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/lie_down.json",
+      "seconds": 1.8,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "look": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/look.json",
+      "seconds": 5.0,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "pounce": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/pounce.json",
+      "seconds": 2.5,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "the high dive of a mousing fox"
+     },
+     "rest": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/rest.json",
+      "seconds": 7.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "shake": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/shake.json",
+      "seconds": 1.8,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "shakes its coat"
+     },
+     "sit": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/sit.json",
+      "seconds": 6.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sit_down": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/sit_down.json",
+      "seconds": 1.7,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sniff": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/sniff.json",
+      "seconds": 4.0,
+      "loop": true,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "sniffs along the ground"
+     },
+     "stand_up": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/stand_up.json",
+      "seconds": 1.5,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "startle": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/startle.json",
+      "seconds": 1.9,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "startles, then relaxes"
+     },
+     "turn_l": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/turn_l.json",
+      "seconds": 2.0513,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "turn_r": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/turn_r.json",
+      "seconds": 2.0513,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_start": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/walk_start.json",
+      "seconds": 1.85,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "walk_stop": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/walk_stop.json",
+      "seconds": 1.874,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    },
+    "faces": {
+     "afraid": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/face_afraid.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "angry": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/face_angry.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "blink": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/face_blink.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "curious": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/face_curious.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "happy": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/face_happy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sad": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/face_sad.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "sleepy": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/face_sleepy.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     },
+     "surprised": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/face_surprised.json",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true
+     }
+    }
+   }
   },
   {
    "id": "cow",
