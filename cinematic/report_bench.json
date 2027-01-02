@@ -1,0 +1,115 @@
+{
+ "graphics": "ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)",
+ "size": "1280x720, one shadow 1024",
+ "note": "software rendering on two processor cores; not a real device",
+ "runs": [
+  {
+   "edition": "web",
+   "animals": 1,
+   "ms": 415.5,
+   "ms95": 471.6,
+   "code": 0.4,
+   "calls": 13,
+   "triangles": 632186,
+   "geometryMB": 11.04,
+   "picturesMB": 185.95,
+   "downloadMB": 10.72
+  },
+  {
+   "edition": "web",
+   "animals": 5,
+   "ms": 1625.4,
+   "ms95": 2024.6,
+   "code": 0.8,
+   "calls": 61,
+   "triangles": 3292830,
+   "geometryMB": 57.05,
+   "picturesMB": 929.74,
+   "downloadMB": 45.03
+  },
+  {
+   "edition": "web",
+   "animals": 10,
+   "ms": 3021.5,
+   "ms95": 4734.2,
+   "code": 1.4,
+   "calls": 119,
+   "triangles": 6403518,
+   "geometryMB": 110.02,
+   "picturesMB": 1880.45,
+   "downloadMB": 93.16
+  },
+  {
+   "edition": "lite",
+   "animals": 1,
+   "ms": 311.9,
+   "ms95": 342.2,
+   "code": 0.2,
+   "calls": 13,
+   "triangles": 431326,
+   "geometryMB": 6.75,
+   "picturesMB": 18.18,
+   "downloadMB": 4.39
+  },
+  {
+   "edition": "lite",
+   "animals": 5,
+   "ms": 1060.3,
+   "ms95": 1325.3,
+   "code": 0.8,
+   "calls": 61,
+   "triangles": 2071854,
+   "geometryMB": 30.78,
+   "picturesMB": 90.88,
+   "downloadMB": 20.3
+  },
+  {
+   "edition": "lite",
+   "animals": 10,
+   "ms": 2277.1,
+   "ms95": 2947.2,
+   "code": 1.2,
+   "calls": 119,
+   "triangles": 4352470,
+   "geometryMB": 65.25,
+   "picturesMB": 215.31,
+   "downloadMB": 44.51
+  },
+  {
+   "edition": "game",
+   "animals": 1,
+   "ms": 192.2,
+   "ms95": 245.1,
+   "code": 0.2,
+   "calls": 9,
+   "triangles": 114232,
+   "geometryMB": 1.94,
+   "picturesMB": 17.13,
+   "downloadMB": 2.41
+  },
+  {
+   "edition": "game",
+   "animals": 5,
+   "ms": 463.4,
+   "ms95": 590.3,
+   "code": 0.8,
+   "calls": 41,
+   "triangles": 526170,
+   "geometryMB": 8.51,
+   "picturesMB": 85.63,
+   "downloadMB": 10.35
+  },
+  {
+   "edition": "game",
+   "animals": 10,
+   "ms": 898.1,
+   "ms95": 1066.3,
+   "code": 1.2,
+   "calls": 83,
+   "triangles": 1044930,
+   "geometryMB": 16.08,
+   "picturesMB": 133.52,
+   "downloadMB": 19.83
+  }
+ ]
+}
