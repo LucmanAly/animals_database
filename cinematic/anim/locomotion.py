@@ -19,8 +19,7 @@ put('horse', 'walk', 1.08, 1.24, LAT(.23), fb(.62, .63), fb(.075, .065), fb(-.06
 if __name__ == '__main__':
     import importlib
     sys.modules["locomotion"] = sys.modules["__main__"]
-    try: importlib.import_module("runs")
-    except ImportError: pass
+    importlib.import_module("runs"); importlib.import_module("gaits2")
     sk = {}
     for (a, n), (f, extra) in CLIPS.items():
         if a in (sys.argv[1:2] or [a]) and n in (sys.argv[2:3] or [n]): sk.setdefault(a, Skel(a)); sec, g = f(sk[a]); Move(sk[a], sec, True, g, fps=60 if sec > .9 else 90).solve().write(n, **extra)

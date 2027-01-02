@@ -42,13 +42,23 @@ def segments(a, J):
     for b, q in c['seg'].items():
         for s, k in ((('l', 1), ('r', -1)) if b.endswith('_') else (('', 1),)): G[b + s] = [(np.array(x) * [k, 1, 1], np.array(y) * [k, 1, 1], r) for x, y, r in q]
     return G
-EAR = dict(lion=((.17, 1.47, 1.11), (.215, 1.56, 1.12), .035), tiger=((.115, 1.15, .885), (.16, 1.23, .895), .03), horse=((.065, 1.95, .86), (.08, 2.10, .86), .03), fox=((.10, .90, .585), (.115, .98, .60), .022))
+EAR = dict(lion=((.17, 1.47, 1.11), (.215, 1.56, 1.12), .035), tiger=((.115, 1.15, .885), (.16, 1.23, .895), .03), horse=((.065, 1.95, .86), (.08, 2.10, .86), .03), fox=((.10, .90, .585), (.115, .98, .60), .022),
+  bear=((.175, 1.045, .78), (.235, 1.10, .79), .05), zebra=((.085, 1.52, .86), (.145, 1.69, .94), .03), sheep=((.085, .865, .445), (.205, .866, .40), .024), cow=((.135, 1.29, .93), (.33, 1.30, .93), .05), goat=((.088, .985, .45), (.215, 1.0, .435), .022))
 def rigged(a, v, f, J, res=120):
     c = S[a]; G = segments(a, J); only = {}
     for s, k in (('l', 1), ('r', -1)):
         p, q, r = EAR[a]; p, q = np.array(p) * [k, 1, 1], np.array(q) * [k, 1, 1]; G['ear_' + s] = [(p + (q - p) * .25, q, r)]; only['ear_' + s] = (lambda p, q, r: lambda P: step((P - p) @ (q - p) / ((q - p) @ (q - p)), -.15, .15) * step(-dist(P, p, q + (q - p)), -2.6 * r, -1.9 * r))(p, q, r)
+    if a in ('bear', 'zebra', 'sheep', 'cow', 'goat'):  # the tail is only what lies close to its own line
+        tb = [b for b in G if b.startswith('tail')]; near = lambda P: np.min([dist(P, np.array(p, float), np.array(q, float)) / r for b in tb for p, q, r in G[b]], 0)
+        for b in tb: only[b] = lambda P: step(-near(P), -2.6, -1.5)
+        if 'rigid' in c:  # horns: hard, part of the skull
+            for b in G:
+                if b != 'head' and G[b]: f0 = only.get(b); only[b] = lambda P, f0=f0: (f0(P) if f0 else 1.) * step(-P[:, 1], -c['rigid'] - .01, -c['rigid'] + .01)
     if a == 'horse':  # the tail hangs close to the rump, and the mane on the neck
         for b in G:
             if b.startswith('tail'): only[b] = lambda P: np.maximum(step(-P[:, 2], .68, .76), step(P[:, 1], 1.36, 1.44) * step(-P[:, 2], .60, .70))
             elif b.startswith(('back', 'body')): only[b] = lambda P: 1 - step(-P[:, 2], .80, .86)
-    return heat(v, f, {b: G[b] for b in J if G.get(b)}, v[:, 1].max(), res, 1.0, only), [b for b in J if G.get(b)]
+    names = [b for b in J if G.get(b)]; W = heat(v, f, {b: G[b] for b in names}, v[:, 1].max(), res, 1.0, only)
+    if a in ('bear', 'zebra', 'sheep', 'cow', 'goat'):  # warmth of the tail that crept into the thighs goes back to them
+        t = [i for i, b in enumerate(names) if b.startswith('tail')]; W[:, t] *= step(-near(v), -3.0, -1.9)[:, None]; W /= np.maximum(W.sum(1, keepdims=True), 1e-9)
+    return W, names

@@ -1,7 +1,7 @@
 """python3 cinematic/anim/actions.py [ANIMAL] [ACTION]: everything that is not a steady gait. Writes cinematic/clips/<id>/<action>.json and the faces in cinematic/clips/<id>/face_*.json"""
 import sys
 from plan import *
-import locomotion, runs
+import locomotion, runs, gaits2
 from locomotion import CLIPS, LAT, W, PAR
 MOVES = {}; HEEL = dict(lion=.8, tiger=.8, fox=.8, horse=.65, elephant=.5)
 def act(a, name, sec, loop=False, **extra):
@@ -9,7 +9,7 @@ def act(a, name, sec, loop=False, **extra):
         for x in (a if isinstance(a, tuple) else (a,)): MOVES[x, name] = (sec[x] if isinstance(sec, dict) else sec, loop, f, extra)
         return f
     return deco
-CAT = ('lion', 'tiger', 'fox'); BIG = ('lion', 'tiger'); ALL = ('lion', 'tiger', 'elephant', 'horse', 'fox')
+HOOF = ('horse', 'zebra', 'sheep', 'cow', 'goat'); CAT = ('lion', 'tiger', 'fox'); BIG = ('lion', 'tiger'); ALL = ('lion', 'tiger', 'elephant', 'horse', 'fox')
 def flow(keys):
     """through poses in time; a foot that has to go to another place is lifted there, one foot after the other"""
     def f(t):
@@ -111,15 +111,15 @@ def _(sk, t, T):
 def _(sk, t, T): return leap(sk, t, T, L=1.9, h=.95, crouch=.75, push=.97, land=1.62, hind=1.80, dive=.95)
 def leap(sk, t, T, L, h, crouch, push, land, hind, dive=.35, up=.30):
     """feet stand in the world; between push and land the body flies a ballistic arc"""
-    a = sk.id; S = pose(sk, 'stand'); C_ = pose(sk, 'low') if a != 'horse' else plus(S, dict(move=[0, -.10, -.05], body=[-.08, 0, 0], bend=[.06, 0, 0], neck=[-.05, 0, 0])); F = push - crouch; z = float(curve([(0, 0), (crouch, -.05), (push, .34 * min(1, L / 1.9) + .05), (land, L - .30), (hind, L - .05), (T - .15, L), (T, L)])(t)) if not push < t < land else None
+    a = sk.id; S = pose(sk, 'stand'); C_ = pose(sk, 'low') if a not in HOOF else plus(S, dict(move=[0, -.10, -.05], body=[-.08, 0, 0], bend=[.06, 0, 0], neck=[-.05, 0, 0])); F = push - crouch; z = float(curve([(0, 0), (crouch, -.05), (push, .34 * min(1, L / 1.9) + .05), (land, L - .30), (hind, L - .05), (T - .15, L), (T, L)])(t)) if not push < t < land else None
     z1, z2 = .34 * min(1, L / 1.9) + .05, L - .30; fl = (t - push) / (land - push); z = z if z is not None else z1 + (z2 - z1) * fl; air = 4 * h * fl * (1 - fl) if 0 < fl < 1 else 0.; c = c01(t, (0, 0), (crouch - .12, 1), (crouch, 1), (push, 0), (T, 0)); p = mix(S, C_, c); pit = c01(t, (0, 0), (crouch, .02), (push, -up), (push + (land - push) * .45, -.05), (land, dive * .55), (hind, .12), (T - .2, 0), (T, 0)); flex = c01(t, (0, 0), (crouch, .10), (push, -.22), (push + (land - push) * .5, .10), (land, -.10), (hind + .03, .22), (T - .1, 0), (T, 0)); ab = c01(t, (0, 0), (land, 0), (hind, 1), (T - .15, 0), (T, 0)); p = plus(p, dict(move=[0, air + .10 * c01(t, (0, 0), (crouch, 0), (push, 1), (push + .001, 1), (land, .6), (hind, 0), (T, 0)) - .09 * ab, 0], body=[pit, 0, 0], bend=[flex, 0, 0], neck=[-pit * .2 + (dive > .6) * .5 * hop(t, push, hind, 1), 0, 0], tail_base=[.5 * hop(t, crouch, T, 1), 0, 0], ear_p=-.1 * hop(t, push, land, 1), lid=pulse(t, land)))
     tx = L
     for k in FEET:
         fore = k[0] == 'f'; lo, td = (push - (push - crouch) * .55, land) if fore else (push, hind); off = .05 * (k[-1] == 'l') * (1 if fore else -1); lo += .03 * (k[-1] == 'l'); td += .035 * (k[-1] == 'l'); d = dict(S.get(k, {})); q = np.asarray(d.get('pos', [0, 0, 0]), float); v = (t - lo) / (td - lo)
         if v <= 0: rl = float(np.clip((t - lo + .24) / .24, 0, 1)) ** 2; d.update(pos=[q[0], 0, q[2] - z], roll=.9 * rl * (not fore) + .5 * rl * fore, plant=1 - float(step(rl, 0, .15)), bias=-.45 * rl if not fore else 0.)
-        elif v < 1: e = float(quint(v)); tuck = math.sin(math.pi * v) ** 1.1; hz = (0 * (1 - e) + tx * e) - z; yb = (air + .10 * float(step(v, 0, .3))) * (1 - float(step(v, .80, 1.)) * .0) - .10 * float(step(v, .55, 1.)); d.update(pos=[q[0], yb * .92 + (.30 if fore else .26) * tuck * (1 - .35 * (dive > .6)) * (1.0 if a != 'horse' else 1.15), q[2] + hz * (.75 if 0 < fl < 1 else 1) if False else q[2] + hz], air=1. - float(step(v, .85, 1)), plant=0., pitch=.9 * tuck * (1 - .6 * v), fold=(1.4 if fore else .5) * tuck, bias=.35 * tuck - (.45 * (1 - float(step(v, 0, .35))) if not fore else 0), past=1.1 * tuck, roll=(.9 if not fore else .5) * (1 - float(step(v, 0, .45))))
+        elif v < 1: e = float(quint(v)); tuck = math.sin(math.pi * v) ** 1.1; hz = (0 * (1 - e) + tx * e) - z; yb = (air + .10 * float(step(v, 0, .3))) * (1 - float(step(v, .80, 1.)) * .0) - .10 * float(step(v, .55, 1.)); d.update(pos=[q[0], yb * .92 + (.30 if fore else .26) * tuck * (1 - .35 * (dive > .6)) * (1.0 if a not in HOOF else 1.15), q[2] + hz * (.75 if 0 < fl < 1 else 1) if False else q[2] + hz], air=1. - float(step(v, .85, 1)), plant=0., pitch=.9 * tuck * (1 - .6 * v), fold=(1.4 if fore else .5) * tuck, bias=.35 * tuck - (.45 * (1 - float(step(v, 0, .35))) if not fore else 0), past=1.1 * tuck, roll=(.9 if not fore else .5) * (1 - float(step(v, 0, .45))))
         else: d.update(pos=[q[0], 0, q[2] + tx - z], plant=1.)
-        d['ratio'] = 1. if a == 'horse' else .8; p[k] = d
+        d['ratio'] = 1. if a in HOOF else .8; p[k] = d
     return p
 def leap_travel(L, crouch, push, land, hind, T):
     z1, z2 = .34 * min(1, L / 1.9) + .05, L - .30; f = curve([(0, 0), (crouch, -.05), (push, z1), (land, z2), (hind, L - .05), (T - .15, L), (T, L)]); g = lambda t: z1 + (z2 - z1) * (t - push) / (land - push) if push < t < land else float(f(t)); return [[round(float(t), 4), 0., round(g(t), 4), 0.] for t in np.linspace(0, T, int(T * 40) + 1)]
@@ -181,9 +181,10 @@ FACES = dict(blink=lambda t, T: dict(lid=pulse(t, .5)), curious=lambda t, T: dic
  happy=lambda t, T: dict(smile=1.2, low=.45, lid=.28 + pulse(t, 1.4, 3.2), brow=.45, jaw=.13 + .03 * wave(t, T, 5), tongue=.30, ear_y=.10, ear_p=.05 * wave(t, T, 2), snarl=.15), afraid=lambda t, T: dict(lid=-.16 + pulse(t, 2.6), brow=1.1, tilt=-.7, smile=-.7, jaw=.05 + .012 * wave(t, T, 26), ear_p=-.50, ear_y=.45, look_y=.35 * wave(t, T, 2), nose=.2, breath=.5 * wave(t, T, 7)),
  sad=lambda t, T: dict(lid=.40 + pulse(t, 2.4) * .6, brow=.45, tilt=-1.1, smile=-1.1, look_p=.45, ear_p=-.18, ear_y=.40, breath=1.2 * wave(t, T, 1)), surprised=lambda t, T: dict(lid=-.16 + pulse(t, 2.9), brow=1.5, jaw=.26, smile=-.25, ear_p=.28, ear_y=-.20, nose=.4),
  angry=lambda t, T: dict(frown=1.2, lid=.26, low=.25, snarl=1.3 + .1 * wave(t, T, 9), nose=1., jaw=.17 + .015 * wave(t, T, 20), smile=-.35, ear_p=-.50, ear_y=.35), sleepy=lambda t, T: dict(lid=.58 + .36 * max(0, wave(t, T, 1)) ** 2, low=.15, brow=-.35, jaw=.03, smile=.1, ear_y=.30, ear_p=-.14, breath=1.2 * wave(t, T, 1)))
+FACE_OF = {}
 def soft(m, k=.955): m.soften = k; return m
 FACE_BONES = ('jaw', 'lid', 'lidlow', 'eye', 'brow', 'cheek', 'corner', 'nose', 'ear', 'tongue', 'rib', 'lip')
-if __name__ == '__main__':
+def main():
     sk = {}; pick = sys.argv[1:]; get = lambda a: sk.get(a) or sk.setdefault(a, Skel(a)); want = lambda a, n: a in (pick[:1] or [a]) and n in (pick[1:] or [n])
     for (a, n), (T, loop, f, ex) in MOVES.items():
         if not want(a, n): continue
@@ -197,10 +198,11 @@ if __name__ == '__main__':
             if want(a, 'walk_stop'): T, f, tr = planned(s, g, lg, du, li, sec, 1.78, lambda p: st * (1 - float(step(p, .25, 1.6))), last=.85, hold=.45, begin='walk', centre=ce, heel=hl, w_in=lambda p: 1 - float(step(p, .5, 1.75))); Move(s, T, False, f, 60).solve().write('walk_stop', tol=.003, travel=tr, before='walk')
             for n, sg in (('turn_l', 1), ('turn_r', -1)):
                 if want(a, n):
-                    k = math.pi / 2 if a != 'elephant' else math.pi / 4; N = 2.78; T, f, tr = planned(s, g, lg if sg == 1 else {q: (lg[q[:-1] + ('r' if q[-1] == 'l' else 'l')]) for q in lg}, du, li, sec * .72, N, lambda p: .0, turn=lambda p: sg * k / 2.0 * float(step(p, 0, .5)) * (1 - float(step(p, 2.0, 2.5))), last=1.85, lead=.15, hold=.3, heel=.35, w_in=lambda p: .0, extra=lambda p: dict(bend=[0, sg * .22 * hop(p, -.1, 2.4, 1), 0], neck=[0, sg * .35 * hop(p, -.1, 2.3, 1), 0], head=[0, sg * .2 * hop(p, -.1, 2.2, 1), 0], look_y=sg * .4 * hop(p, -.1, 2.2, 1), tail_base=[0, -sg * .25 * hop(p, 0, 2.6, 1), 0], lid=pulse(p, .2))); Move(s, T, False, f, 60).solve().write(n, tol=.003, travel=tr)
+                    k = math.pi / 2 if a not in ('elephant', 'cow') else math.pi / 4; N = 2.78; T, f, tr = planned(s, g, lg if sg == 1 else {q: (lg[q[:-1] + ('r' if q[-1] == 'l' else 'l')]) for q in lg}, du, li, sec * .72, N, lambda p: .0, turn=lambda p: sg * k / 2.0 * float(step(p, 0, .5)) * (1 - float(step(p, 2.0, 2.5))), last=1.85, lead=.15, hold=.3, heel=.35, w_in=lambda p: .0, extra=lambda p: dict(bend=[0, sg * .22 * hop(p, -.1, 2.4, 1), 0], neck=[0, sg * .35 * hop(p, -.1, 2.3, 1), 0], head=[0, sg * .2 * hop(p, -.1, 2.2, 1), 0], look_y=sg * .4 * hop(p, -.1, 2.2, 1), tail_base=[0, -sg * .25 * hop(p, 0, 2.6, 1), 0], lid=pulse(p, .2))); Move(s, T, False, f, 60).solve().write(n, tol=.003, travel=tr)
             if (a, 'trot') in PAR and want(a, 'trot_stop'):  # slows from a trot: the weight runs forward onto the braced forelegs, the hindquarters sink, then it settles back
                 sec, g = CLIPS[a, 'trot'][0](s); q = PAR[a, 'trot']; ce = dict(front=q['centre']['front'] - .04, back=q['centre']['back'] + .02, w=(q['width']['front'] + PAR[a, 'walk']['width']['front']) / 2); br = lambda p: hop(p, .35, 2.5, 1)
-                T, f, tr = planned(s, g, q['legs'], q['duty'], dict(front=q['lift']['front'] * 1.5, back=q['lift']['back'] * 1.7), sec, 2.55, lambda p: q['stride'] * (1 - float(step(p, .0, 2.35))), last=1.55, hold=.55, begin='walk', centre=ce, heel=hl * .8, curl=.5, w_in=lambda p: 1 - float(step(p, .2, 2.0)), extra=lambda p: dict(move=[0, -.035 * br(p), -.035 * br(p) + .012 * hop(p, 2.0, 2.55, 1)], body=[-.035 * br(p), 0, 0], bend=[.05 * br(p), 0, 0], neck=[-.16 * br(p), 0, 0], head=[.13 * br(p), 0, 0], ear_p=-.1 * br(p))); soft(Move(s, T, False, f, 60), .955 if a in ('horse', 'fox') else 0).solve().write('trot_stop', tol=.003, travel=tr, before='trot', what='slows from a trot and stands')
-        for n, f in FACES.items():
+                T, f, tr = planned(s, g, q['legs'], q['duty'], dict(front=q['lift']['front'] * 1.5, back=q['lift']['back'] * 1.7), sec, 2.55, lambda p: q['stride'] * (1 - float(step(p, .0, 2.35))), last=1.55, hold=.55, begin='walk', centre=ce, heel=hl * .8, curl=.5, w_in=lambda p: 1 - float(step(p, .2, 2.0)), extra=lambda p: dict(move=[0, -.035 * br(p), -.035 * br(p) + .012 * hop(p, 2.0, 2.55, 1)], body=[-.035 * br(p), 0, 0], bend=[.05 * br(p), 0, 0], neck=[-.16 * br(p), 0, 0], head=[.13 * br(p), 0, 0], ear_p=-.1 * br(p))); soft(Move(s, T, False, f, 60), .955 if a not in ('lion', 'tiger') else 0).solve().write('trot_stop', tol=.003, travel=tr, before='trot', what='slows from a trot and stands')
+        for n, f0 in FACES.items():
             if want(a, 'face_' + n):
-                s = get(a); T = 1. if n == 'blink' else 4.; m = Move(s, T, True, lambda t: f(t, T), 60); m.bones(); m.face(); m.miss = {'-': np.zeros(1)}; m.R = {b: r for b, r in m.R.items() if b.startswith(FACE_BONES) and (n != 'blink' or b.startswith('lid'))}; m.sh = {b: r for b, r in m.sh.items() if b.startswith(FACE_BONES) and n != 'blink'}; m.write('face_' + n, tol=.003, face=True)
+                f = FACE_OF.get((a, n), f0); s = get(a); T = 1. if n == 'blink' else 4.; m = Move(s, T, True, lambda t: f(t, T), 60); m.bones(); m.face(); m.miss = {'-': np.zeros(1)}; m.R = {b: r for b, r in m.R.items() if b.startswith(FACE_BONES) and (n != 'blink' or b.startswith('lid'))}; m.sh = {b: r for b, r in m.sh.items() if b.startswith(FACE_BONES) and n != 'blink'}; m.write('face_' + n, tol=.003, face=True)
+if __name__ == '__main__': import actions, group2; actions.main()

@@ -35,7 +35,7 @@ def gait(sk, sec, stride, legs, duty, lift, centre, width, style, loop_fps=None,
     def at(x, u): i = (u % 1) * n; j = int(i) % n; q = i - int(i); return x[j] * (1 - q) + x[(j + 1) % n] * q
     def f(t):
         u = (t / sec) % 1; a = {k: at(x, u) for k, x in arr.items()}; o = dict(move=[a['mx'], a['my'], a['mz']], body=[a['pit'] - a['bp'] * st.get('pelvis', .45) + hp, a['yawb'], a['rb']], bend=[a['bp'], a['byaw'], a['broll']], neck=[neck + a['nod'], st.get('neck_sway', .0) * at(F['x'], u), 0], head=[head - a['nod'] * .8, 0, 0], breath=math.sin(TAU * u * st.get('breaths', 1)))
-        for k in FEET: q = tr[k]; g = {x: at(q[x], u) for x in ('roll', 'pitch', 'past', 'plant', 'air', 'fly')}; fo = at(q['fold'], u); g.update(pos=[at(q['x'], u), at(q['y'], u), at(q['z'], u)], fold=fo, bias=fo, rise=st['rise'] * (at(q['rise'], u) - .45) if k[0] == 'f' else 0, ratio=st.get('ratio', .8), scap_k=st.get('scap', .38)); o[k] = g
+        for k in FEET: q = tr[k]; g = {x: at(q[x], u) for x in ('roll', 'pitch', 'past', 'plant', 'air', 'fly')}; fo = at(q['fold'], u); g.update(pos=[at(q['x'], u), at(q['y'], u), at(q['z'], u)], fold=fo, bias=fo, rise=st['rise'] * (at(q['rise'], u) - .45) if k[0] == 'f' else 0, ratio=st.get('ratio', .8), yaw=-sk.leg[k]['sign'] * get(st.get('toe_in', 0.), k), scap_k=st.get('scap', .38)); o[k] = g
         for k, v in st.get('extra', lambda u: {})(u).items(): o[k] = v
         return o
     f.tr, f.n = tr, n; return f

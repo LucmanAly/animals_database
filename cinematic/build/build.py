@@ -14,10 +14,10 @@ def build(a, tex=4096, hairs=1., out=None):
     t0 = time.time(); print(a); c = S[a]; mo = {k: v for k, v in MOUTH[a].items()}; g, J, jn = rig.skeleton(a); p = g.prim(0, 0); v, n, uv, f = p['POSITION'].astype(float), p['NORMAL'].astype(float), p['TEXCOORD_0'].astype(float), p['f']; old = np.zeros((len(v), len(jn))); [np.add.at(old, (np.arange(len(v)), p['JOINTS_0'][:, i]), p['WEIGHTS_0'][:, i]) for i in range(4)]; jaw = old[:, jn.index('jaw')]
     color = paint.load(g.image(0)); normal = paint.load(g.image(1)); sz = c['size']
     eyes = {s: Eye(c, s) for s in 'lr'}
-    fine = lambda M: np.minimum.reduce([np.full(len(M), .034 * sz)] + [.0032 * sz + .22 * np.maximum(np.linalg.norm(M - e.pole, axis=1) - 1.5 * e.R, 0) for e in eyes.values()] + [.010 * sz + .25 * np.maximum(np.linalg.norm((M - [0, mo['pts'][1][1], mo['pts'][1][0]]) * [1, 1.2, .8], axis=1) - .12 * sz, 0)] + [np.where(M[:, 1] < .62 * v[:, 1].max() * .6, .022 * sz, 1)])
+    fine = lambda M: np.minimum.reduce([np.full(len(M), c.get('fine', .034) * sz)] + [.0032 * sz + .22 * np.maximum(np.linalg.norm(M - e.pole, axis=1) - 1.5 * e.R, 0) for e in eyes.values()] + [.010 * sz + .25 * np.maximum(np.linalg.norm((M - [0, mo['pts'][1][1], mo['pts'][1][0]]) * [1, 1.2, .8], axis=1) - .12 * sz, 0)] + [np.where(M[:, 1] < .62 * v[:, 1].max() * .6, .022 * sz, 1)])
     v, n, uv, f, jaw, J = coats.reshape(a, v, n, uv, f, jaw, J, eyes, mo, c)
     v, f, (n, uv, jaw) = mesh.refine(v, f, [n, uv, jaw], fine); n = unit(n); print('  refined', len(v), 'points', len(f), 'triangles')
-    key = f'/tmp/heat_{a}.pkl'; sig = ('v3', len(v), float(v.sum()), json.dumps({k: list(map(float, q[1])) for k, q in J.items()}), json.dumps(c['seg'], default=str), c['limb'], c['trunk'])
+    key = f'/tmp/heat_{a}.pkl'; sig = ('v5', len(v), float(v.sum()), json.dumps({k: list(map(float, q[1])) for k, q in J.items()}), json.dumps(c['seg'], default=str), c['limb'], c['trunk'])
     if os.path.exists(key) and (q := pickle.load(open(key, 'rb')))[0] == sig: W, names = q[1], q[2]
     else: W, names = rig.rigged(a, v, f, J); W = spread(v, f, W, 3); pickle.dump((sig, W, names), open(key, 'wb'))
     for e in eyes.values():  # skin lies over the ball, never inside it
@@ -26,7 +26,8 @@ def build(a, tex=4096, hairs=1., out=None):
     def skin(o, d): d = np.broadcast_to(d, o.shape); loc, ray, _ = solid.ray.intersects_location(o, d, multiple_hits=False); r = np.full(o.shape, np.nan); r[ray] = loc; return r
     for e in eyes.values():  # the painted eyes go, real ones come
         x, y = e.sy(v); dep = (v - e.base) @ e.o; near = (np.abs(x - 10) < 60) & (np.abs(y) < 40) & (dep > -.045) & (dep < .03) & ((n @ e.o) > -.3); v, f, (n, uv, jaw, W) = mesh.cut(v, f, [n, uv, jaw, W], np.where(near, e.inside(v), -1.), np.ones(len(v), bool) if 0 else near)
-    n = unit(n); names = list(names); hd = names.index('head')
+    lo_hi = jaw[f].max(1) - jaw[f].min(1); torn = (lo_hi > .6) if a in ('bear', 'zebra', 'sheep', 'cow', 'goat') else np.zeros(len(f), bool); print('  scraps across the mouth', int(torn.sum())); f = f[~torn]  # bits of the sculpt that would hang between the open jaws
+    n = unit(n); names = list(names); hd = names.index('head'); c['vcol'] = spread(v, f, paint.sample(color, uv), 2); c['vlow'] = spread(v, f, c['vcol'], 45)
     # skin around the eyes and lips belongs to the skull alone: otherwise it drifts off the eyeballs and the mouth when the head turns
     lip = np.array([0, mo['pts'][1][1], (mo['pts'][0][0] + mo['pts'][-1][0]) / 2]); hold = np.maximum.reduce([1 - step(np.linalg.norm(v - e.mid, axis=1), 1.9 * e.R, 3.8 * e.R) for e in eyes.values()] + [1 - step(np.linalg.norm((v - lip) * [1, 1.1, .8], axis=1), .105 * sz, .19 * sz)])[:, None]; W = W * (1 - hold); W[:, hd] += hold[:, 0]
     # face and breath: bones that slide
@@ -42,6 +43,8 @@ def build(a, tex=4096, hairs=1., out=None):
     give(*soft('belly', 'loin', [0, L[1] - .02, (L[2] + Ch[2]) / 2], .75 * np.exp(-((v[:, 2] - (L[2] + Ch[2]) / 2 - .02) / (.30 * sz)) ** 2) * step(-v[:, 1], -Ch[1] + .08 * sz, -Ch[1] + .30 * sz), tr))
     # jaw last: it takes its share of everything in the head
     j = jaw[:, None] * np.minimum(1, W[:, [names.index(b) for b in names if b in ('head', 'nose') or b.startswith(('brow', 'cheek', 'corner'))]].sum(1, keepdims=True) * 4); W = np.c_[W * (1 - j), j]; names.append('jaw')
+    if a == 'goat':  # the beard swings by itself
+        bd = blob(v, np.array([0, .80, .625]), np.array([.05, .09, .06])) * step(-v[:, 1], -.855, -.835) * j[:, 0]; J['beard'] = ('jaw', np.array([0, .845, .635])); W[:, -1] -= bd * W[:, -1]; W = np.c_[W, bd * 1.]; W /= W.sum(1, keepdims=True); names.append('beard')
     P, B = Parts(), Parts(); tg, E = mesh.mouth(P, v, jaw, c, mo, c['kind']); J.update(tg); turn = {}
     for s, e in eyes.items():
         turn.update(e.build(skin, B, s)); [J.__setitem__(b + s, ('head', e.mid.copy())) for b in ('eye_', 'lid_', 'lidlow_')]
@@ -54,7 +57,8 @@ def build(a, tex=4096, hairs=1., out=None):
     for b in J: put(b)
     # pictures
     pos, hit = paint.where(uv, v, f, tex); ok = hit; up = lambda im: np.stack([zoom(im[..., i], tex / im.shape[0], order=1) for i in range(3)], -1) if im.shape[0] != tex else im
-    c['_eyes'] = [e.pole for e in eyes.values()]; field = coats.fields(a, v, n, W, names, J, c); flow = np.zeros_like(pos); paint.raster(uv % 1., field['flow'].astype(float), f, tex, flow, np.zeros((tex, tex), np.uint8)); grain = np.zeros((tex, tex, 1), np.float32); paint.raster(uv % 1., field['grain'][:, None].astype(float), f, tex, grain, np.zeros((tex, tex), np.uint8)); grain = grain[..., 0]
+    def ras(x): r = np.zeros((tex, tex, x.shape[1]), np.float32); paint.raster(uv % 1., x.astype(float), f, tex, r, np.zeros((tex, tex), np.uint8)); return r
+    c['ras'] = ras; c['_eyes'] = [e.pole for e in eyes.values()]; field = coats.fields(a, v, n, W, names, J, c); c['wool'] = field['mane']; flow = np.zeros_like(pos); paint.raster(uv % 1., field['flow'].astype(float), f, tex, flow, np.zeros((tex, tex), np.uint8)); grain = np.zeros((tex, tex, 1), np.float32); paint.raster(uv % 1., field['grain'][:, None].astype(float), f, tex, grain, np.zeros((tex, tex), np.uint8)); grain = grain[..., 0]
     h, gx, gy = lic.hair(pos, ok, flow, L=int(14 * tex / 4096) + 3); col = coats.grade(a, up(color), pos, c)
     for e in eyes.values():  # what is left of the painted eye becomes the dark rim
         x, y = e.sy(pos.reshape(-1, 3).astype(float)); q = (np.linalg.norm(pos.reshape(-1, 3) - e.pole, axis=1) < 2.2 * e.R) & ok.ravel(); k = np.zeros(len(x)); k[q] = step(e.inside(pos.reshape(-1, 3)[q].astype(float)), -4.2 if a != 'horse' else -3, -1.8); k = k.reshape(tex, tex, 1); col = col * (1 - k) + np.array(c['rim']) * 1.3 * k

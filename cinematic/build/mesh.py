@@ -85,17 +85,17 @@ def rot(ax, th): x, y, z = unit(np.asarray(ax, float)); K = np.array([[0, -z, y]
 def eye_picture(c, n=512, seed=1):
     """iris with fibres, pupil in the shape of the species, dark ring, dull white behind it"""
     rng = np.random.default_rng(seed); y, x = np.mgrid[0:n, 0:n] / (n - 1) * 2 - 1; y = -y; r = np.hypot(x, y); th = np.arctan2(y, x); ang = r * np.pi * .62; ir = np.arcsin(c['eye']['iris']); q = ang / ir; fib = sum(np.sin(th * k + rng.uniform(0, 6.3) + 1.5 * np.sin(q * rng.uniform(2, 5) + rng.uniform(0, 6))) * rng.uniform(.3, 1) for k in rng.integers(18, 140, 26)) / 9
-    o, i = (np.array(z) for z in c['iris_col']); kind = c['kind']; k = {'cat': np.hypot(x, y) / .999, 'horse': np.hypot(x * .62, y * 1.35), 'fox': np.hypot(x * 1.5, y * .8)}[kind] * np.pi * .62 / ir; size = {'cat': .36, 'horse': .42, 'fox': .44}[kind]
+    o, i = (np.array(z) for z in c['iris_col']); kind = c['kind']; k = {'cat': np.hypot(x, y) / .999, 'horse': np.hypot(x * .62, y * 1.35), 'fox': np.hypot(x * 1.5, y * .8), 'bear': np.hypot(x, y), 'goat': (np.abs(x * .62) ** 4 + np.abs(y * 1.75) ** 4) ** .25}[kind] * np.pi * .62 / ir; size = {'cat': .36, 'horse': .42, 'fox': .44, 'bear': .40, 'goat': .40}[kind]
     col = o * (1 - step(q, .30, .62))[..., None] * 1.0 + i * step(q, .30, .62)[..., None] if kind != 'cat' else i * (1 - step(q, .36, .55))[..., None] + o * step(q, .36, .55)[..., None]
     col = col * (1 + .28 * fib * step(q, .3, .5))[..., None]; col *= (.62 + .5 * step(-y, -.5, .35))[..., None]  # light falls into the iris from above and glows below
     col *= (1 - .85 * step(q, .84, 1.0))[..., None]; white = np.array([.30, .22, .17]) * (1 - .6 * step(q, 1.2, 2.1))[..., None]; col = np.where((q > 1)[..., None], white * step(q, 1.0, 1.12)[..., None] + .02, col); col *= step(k, size * .88, size * 1.06)[..., None]; col += .008; return (np.clip(col, 0, 1) * 255).astype(np.uint8)
 def mouth(P, v, jaw, c, mo, kind):
     """a closed bag from lip to throat, gums, rooted teeth and a tongue. v, jaw: skin and how much the jaw holds it"""
-    k, inv = weld(v); lo, hi = np.full(k, 9.), np.full(k, -9.); np.minimum.at(lo, inv, jaw); np.maximum.at(hi, inv, jaw); pos = np.zeros((k, 3)); pos[inv] = v; lip = pos[(lo < .05) & (hi > .9)]; cz, cy = mo['pts'][-1]; hz, hy = mo['hinge']; lip = lip[lip[:, 2] > cz]; size = c['size']
+    k, inv = weld(v); lo, hi = np.full(k, 9.), np.full(k, -9.); np.minimum.at(lo, inv, jaw); np.maximum.at(hi, inv, jaw); pos = np.zeros((k, 3)); pos[inv] = v; lip = pos[(lo < .05) & (hi > .9)]; cz, cy = mo['pts'][-1]; hz, hy = mo['hinge']; lip = lip[lip[:, 2] > cz]; size = c['size']; zy = np.array(sorted(mo['pts'])); lip = lip[np.abs(lip[:, 1] - np.interp(lip[:, 2], zy[:, 0], zy[:, 1])) < .045 * size]; teeth = c.get('teeth', 'horse' if kind == 'horse' else 'meat')
     an = np.arctan2(lip[:, 0], lip[:, 2] - cz + .012 * size); o = np.argsort(an); bins = np.linspace(an.min(), an.max(), 41); w = .055; E = np.stack([(lip * (g := np.exp(-((an - b) / w) ** 2))[:, None]).sum(0) / g.sum() for b in bins]); half = (E[-1, 0] - E[0, 0]) / 2; front = E[20, 2]; print('  lips', len(lip), 'half width', round(half, 3), 'length', round(front - cz, 3))
     back = np.array([0, cy + (hy - cy) * .55, cz + (hz - cz) * .55]); K = np.linspace(0, 1, 12); gum, dark, pal = np.array([.50, .20, .19]), np.array([.10, .03, .03]), np.array([.62, .32, .30]); lipc = np.array(c.get('lips', (.06, .04, .04)))
-    if kind == 'horse': gum, pal = np.array([.42, .24, .23]), np.array([.50, .28, .27])
-    mid = np.linspace(-1, 1, 41); edge = {}; lips = E; E = E * [.955, 1, 1] - [0, 0, .005 * size]
+    if teeth != 'meat': gum, pal = np.array([.42, .24, .23]), np.array([.50, .28, .27])
+    mid = np.linspace(-1, 1, 41); edge = {}; lips = E; E = E * [c.get('inset', .955), 1, 1] - [0, 0, .005 * size]
     for sg, bone, arch in ((1, 'head', .62 * half), (-1, 'jaw', .50 * half)):
         Q = np.c_[mid * half * .62, np.full(41, back[1]), back[2] + .0 * mid]; F = np.stack([E * (1 - x) + Q * x + [0, sg * arch * np.sin(np.pi * np.clip(x, 0, 1)) ** .7 * .9 + sg * .004 * size * step(x, 0, .1), 0] for x in K ** 1.15]); F[1] = E * [.94, 1, 1] + [0, sg * .012 * size, -.007 * size]
         ridge = 1 + .10 * np.sin(K * 60) * (sg > 0); C = np.stack([lipc if i < 2 else (gum if x < .25 else pal) * (1 - step(x, .50, 1.05)) * ridge[i] + dark * step(x, .50, 1.05) for i, x in enumerate(K)])[:, None]; far = (step(np.abs(mid), .60, .86)[None, :] * (1 - step(K, .35, .9))[:, None])[..., None]; C = C * (1 - far) + lipc * far; P.grid(F, C, bone, flip=sg > 0); edge[sg] = np.vstack([F[:, 0], F[-1], F[::-1, -1]])
@@ -104,7 +104,10 @@ def mouth(P, v, jaw, c, mo, kind):
     def tooth(p, sg, L, r, bone, curve=0., flat=1., side=None, tip=.06):
         h = np.linspace(-.35, 1, 8); path = np.stack([p + [0, -sg * L * x, -curve * L * max(x, 0) ** 2] for x in h]); rad = r * np.array([.95, 1.05, 1.08, 1.0, .85, .62, .36, tip]); P.tube(path, rad, np.stack([root + (ivory - root) * min(1, max(0, x * 2.5 + .3)) for x in h]), bone, 10, flat, side)
     L = mo['canine']
-    if kind == 'horse':
+    if teeth == 'ruminant':  # no front teeth above: a hard pad. Eight small ones below
+        p = np.stack([at(q, .26) + [0, .006 * size, 0] for q in np.linspace(-.42, .42, 15)]); P.tube(p, .011 * size * np.sin(np.linspace(.35, np.pi - .35, 15)) ** .5, np.array([.62, .42, .40]), 'head', 8, .8)
+        for q in np.linspace(-.36, .36, 8): p = at(q, .30); h = np.linspace(-.3, 1, 6); P.tube(np.stack([p + [0, -.016 * size + .020 * size * x, -.008 * size * (1 - x)] for x in h]), .0062 * size * np.array([.7, .8, .95, 1.1, 1.15, .8]), ivory * .90, 'jaw', 8, .5, np.array([1., 0, 0]))
+    elif teeth == 'horse':
         for bone, sg, inn in (('head', 1, .30), ('jaw', -1, .44)):
             for q in np.linspace(-.40, .40, 6):
                 p = at(q, inn); h = np.linspace(-.3, 1, 6); path = np.stack([p + [0, (.038 if sg > 0 else -.018) * size - sg * (.024 if sg > 0 else .015) * size * x, -.012 + .004 * (1 - x)] for x in h]); P.tube(path, .0098 * size * np.array([.9, 1, 1.03, 1.03, 1.0, .86]), ivory * .93, bone, 10, .62, np.array([1., 0, 0]))

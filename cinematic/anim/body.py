@@ -8,12 +8,17 @@ TRUNK = ('trunk_1', 'trunk_1b', 'trunk_1c', 'trunk_2', 'trunk_2b', 'trunk_2c', '
 HANG = (.44, .13, .155, .13, .05, 0.)
 HELP = dict(wrist='front_knee', elbow='front_elbow', shoulder='front_leg', knee='back_knee', ankle='back_hock', hip='back_leg')  # bones that turn half as far as the joint and keep it full
 SP = dict(
+ bear=dict(springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip'), 3.0, .3, .25), (('belly',), 1.8, .16, .75), (('ear_l', 'ear_r'), 7, .3, .2)], follow=(.40, .15, .0), tail_r=.05),
+ zebra=dict(springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip'), 1.25, .20, .55), (('mane_1', 'mane_2', 'mane_3'), 5.5, .22, .16), (('belly',), 3.2, .25, .20), (('ear_l', 'ear_r'), 7, .3, .2)], follow=(.5, .2, .0), tail_r=.06),
+ sheep=dict(springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip'), 2.6, .22, .45), (('belly',), 2.8, .20, .55), (('ear_l', 'ear_r'), 4.2, .24, .40)], follow=(.45, .18, .0), tail_r=.05),
+ cow=dict(springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip'), 1.0, .18, .55), (('udder',), 1.9, .18, .65), (('dewlap',), 2.2, .20, .9), (('belly',), 2.0, .20, .35), (('ear_l', 'ear_r'), 3.8, .24, .40)], follow=(.45, .18, .0), tail_r=.05),
+ goat=dict(springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip'), 4.5, .25, .25), (('beard',), 2.0, .16, 1.0), (('skirt_l', 'skirt_r'), 1.9, .18, .75), (('ruff',), 2.0, .18, .8), (('belly',), 2.4, .20, .45), (('ear_l', 'ear_r'), 5, .26, .30)], follow=(.45, .18, .0), tail_r=.05),
  lion=dict(tip=dict(front=.105, back=.085), springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip'), 1.05, .16, .55), (('mane_top',), 2.6, .22, .30), (('mane_l', 'mane_r'), 2.1, .20, .55), (('mane_low',), 1.7, .20, .60), (('belly',), 2.6, .22, .35), (('ear_l', 'ear_r'), 6, .3, .25)], follow=(.35, .12, .0), tail_r=.05),
  tiger=dict(tip=dict(front=.10, back=.08), springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip'), 1.05, .16, .50), (('belly',), 2.3, .20, .55), (('ear_l', 'ear_r'), 6, .3, .25)], follow=(.35, .12, .0), tail_r=.05),
  horse=dict(tip=dict(front=.065, back=.055), springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip'), 1.15, .20, .55), (('mane_1', 'mane_2', 'mane_3'), 2.3, .18, .7), (('forelock',), 2.6, .2, .6), (('belly',), 3.0, .25, .22), (('ear_l', 'ear_r'), 7, .3, .2)], follow=(.5, .2, .0), tail_r=.06),
  fox=dict(tip=dict(front=.055, back=.065), springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip'), 1.5, .22, .50), (('belly',), 3.2, .22, .40), (('ear_l', 'ear_r'), 7, .3, .2)], follow=(.35, .12, .0), tail_r=.09),
  elephant=dict(tip=dict(front=.17, back=.16), springs=[(('tail', 'tail_2', 'tail_3', 'tail_tip', 'tail_5', 'tail_6', 'tail_7', 'tail_8'), .80, .16, .30), (('belly',), 1.6, .20, .30), (('ear_l',), 1.3, .28, .25), (('ear_r',), 1.3, .28, .25), *[((f'ear_{p}{i}_{s}',), 1.9 - .25 * i, .22, .35) for s in 'lr' for p in ('top', 'mid', 'low') for i in (1, 2, 3)], (TRUNK, .75, .34, .16)], jaw0=-.14, follow=(.4, .15, .0), tail_r=.05))
-CHANNEL = ('jaw', 'lid_l', 'lid_r', 'low', 'look_y', 'look_p', 'brow', 'frown', 'smile', 'snarl', 'nose', 'ear_p', 'ear_y', 'ear_ly', 'ear_ry', 'ear_lp', 'ear_rp', 'tongue', 'tongue_up', 'breath')
+CHANNEL = ('jaw', 'lid_l', 'lid_r', 'low', 'look_y', 'look_p', 'brow', 'frown', 'smile', 'snarl', 'nose', 'ear_p', 'ear_y', 'ear_ly', 'ear_ry', 'ear_lp', 'ear_rp', 'tongue', 'tongue_up', 'breath', 'ear_up', 'ear_lu', 'ear_ru')
 class Move:
     """one clip. f(t) -> dict of wishes; everything left out rests"""
     def __init__(s, sk, seconds, loop, f, fps=FPS):
@@ -38,9 +43,9 @@ class Move:
         for b in sk.rest:
             if b.startswith(('trunk_', 'mane', 'rib', 'belly')) and b not in R: R[b] = E(v(b))
         for i, b in enumerate(('ear_l', 'ear_r')):
-            if has(b): k = 1 - 2 * i; x = 'lr'[i]; R[b] = E(np.stack([g('ear_p') + g(f'ear_{x}p'), k * (g('ear_y') + g(f'ear_{x}y')), k * g('ear_z')], -1))
+            if has(b): k = 1 - 2 * i; x = 'lr'[i]; R[b] = E(np.stack([g('ear_p') + g(f'ear_{x}p'), k * (g('ear_y') + g(f'ear_{x}y')), k * (g('ear_z') + g('ear_up') + g(f'ear_{x}u'))], -1))
         for side in 'lr':
-            q = f'front_{side}'; leg = sk.leg[q]; pos = s.foot(q, 'pos', np.zeros(3)); f0 = s.foot(q, 'scap', None) if s.K[0].get(q, {}).get('scap') is not None else None; L = leg['full'] / sk.high; reach = np.arctan2(pos[:, 2], L) if f0 is None else f0
+            q = f'front_{side}'; leg = sk.leg[q]; pos = s.foot(q, 'pos', np.zeros(3)); f0 = s.foot(q, 'scap', None) if s.K[0].get(q, {}).get('scap') is not None else None; L = leg['full'] / sk.high; reach = np.arctan2(pos[:, 2], L); reach = reach if f0 is None else np.where(np.isnan(f0), reach, f0)
             if has(f'scapula_{side}'): R[f'scapula_{side}'] = E(np.stack([-reach * s.foot(q, 'scap_k', .38), 0 * reach, 0 * reach], -1)); sh[f'scapula_{side}'] = np.stack([0 * reach, s.foot(q, 'rise', 0.), 0 * reach], -1)
         s.R, s.sh = R, sh; return R, sh
     def legs(s):
@@ -69,7 +74,7 @@ class Move:
             for x in 'lr':
                 if f'help_{h}_{x}' in sk.rest: s.R[f'help_{h}_{x}'] = turnvec(vec(s.R[f'{b}_{x}']) * .5)
     def face(s):
-        sk, g, R, sh = s.sk, s.g, s.R, s.sh; has = lambda b: b in sk.rest; z = 0 * s.t; E = lambda *a: euler(np.stack([z + x for x in a], -1)); size = (sk.rest['head'][1] - 0) / sk.high * .0 + .028 * {'lion': 1.45, 'tiger': 1.35, 'horse': 1.3, 'fox': 1.55, 'elephant': 1.0}[sk.id]; R['jaw'] = E(np.maximum(g('jaw'), -.2) + SP[sk.id].get('jaw0', 0), 0, 0)
+        sk, g, R, sh = s.sk, s.g, s.R, s.sh; has = lambda b: b in sk.rest; z = 0 * s.t; E = lambda *a: euler(np.stack([z + x for x in a], -1)); size = (sk.rest['head'][1] - 0) / sk.high * .0 + .028 * {'lion': 1.45, 'tiger': 1.35, 'horse': 1.3, 'fox': 1.55, 'elephant': 1.0, 'bear': 1.3, 'zebra': 1.25, 'sheep': 1.15, 'cow': 1.25, 'goat': 1.1}[sk.id]; R['jaw'] = E(np.maximum(g('jaw'), -.2) + SP[sk.id].get('jaw0', 0), g('jaw_y'), 0)
         for i, x in enumerate('lr'):
             k = 1 - 2 * i; eye = euler(np.stack([z + g('look_p') * .45, z + g('look_y') * .5, z], -1))
             if has('eye_' + x): R['eye_' + x] = eye
