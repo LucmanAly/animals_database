@@ -19,5 +19,5 @@ class Catalog(unittest.TestCase):
         before = json.load(open(s.t + '/catalog.json')); one = s.make(); two = s.make(); s.assertEqual(one, two); s.assertEqual(before, json.loads(one[0]), 'catalog.json is not what index_clips.py makes: run it and commit'); r = s.run_('check.py'); s.assertEqual(r.returncode, 0, r.stdout[:600] + r.stderr[-600:]); s.assertIn('No faults.', r.stdout)
     def test_every_edition_is_listed(s):
         for a in json.loads(s.make()[0])['animals']:
-            for k in ('model', 'web', 'lite', 'map') if 'cinematic' in a else (): s.assertTrue(os.path.isfile(os.path.join(R, a['cinematic'][k])), (a['id'], k))
+            for k in ('model', 'web', 'lite', 'game', 'map') if 'cinematic' in a else (): s.assertTrue(os.path.isfile(os.path.join(R, a['cinematic'][k])), (a['id'], k))
 if __name__ == '__main__': unittest.main()

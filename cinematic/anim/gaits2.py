@@ -1,5 +1,6 @@
 """Gaits of group 2: polar bear, zebra, sheep, cow, goat. Where the numbers come from: cinematic/RESEARCH.md"""
 from locomotion import *
+from poses import plus
 from runs import co, DIA, ROT, hg, hx, gal
 L_ = dict(fit=1, soft=1)
 # polar bear: never trots (Shine 2015). Flat feet turned in, a rolling trunk, shoulder blades that climb, a low swinging head

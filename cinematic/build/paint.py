@@ -5,7 +5,7 @@ from PIL import Image
 from scipy.ndimage import gaussian_filter, distance_transform_edt, map_coordinates
 from weights import solid, step
 @nb.njit(cache=True)
-def raster(uv, v, f, n, out, hit):
+def _raster(uv, v, f, n, out, hit):
     for k in range(len(f)):
         a, b, c = f[k]; x0, y0 = uv[a] * n - .5; x1, y1 = uv[b] * n - .5; x2, y2 = uv[c] * n - .5; d = (y1 - y2) * (x0 - x2) + (x2 - x1) * (y0 - y2)
         if abs(d) < 1e-12: continue
@@ -16,6 +16,13 @@ def raster(uv, v, f, n, out, hit):
                     if hit[y, x] == 1 and min(p, q, r) < 0: continue
                     hit[y, x] = 1
                     for i in range(v.shape[1]): out[y, x, i] = p * v[a, i] + q * v[b, i] + r * v[c, i]
+def raster(uv, v, f, n, out, hit):
+    """paints every triangle; triangles smaller than a pixel still get the pixels under their middle and their corners, else they would take the colour of whatever lies next to them"""
+    _raster(uv, v, f, n, out, hit)
+    if hit.any() and hit.max() > 0:
+        for w in ((1 / 3, 1 / 3, 1 / 3), (.9, .05, .05), (.05, .9, .05), (.05, .05, .9)):
+            c = sum(uv[f[:, k]] * w[k] for k in range(3)); X = np.clip((c[:, 0] * n).astype(int), 0, n - 1); Y = np.clip((c[:, 1] * n).astype(int), 0, n - 1); k = np.where((hit[Y, X] == 0) & (np.ptp(uv[f][..., 0], axis=1) < .5) & (np.ptp(uv[f][..., 1], axis=1) < .5))[0]
+            out[Y[k], X[k]] = sum(v[f[k, q]] * w[q] for q in range(3)); hit[Y[k], X[k]] = 2
 def where(uv, v, f, n=2048): o = np.zeros((n, n, v.shape[1]), np.float32); h = np.zeros((n, n), np.uint8); raster(uv % 1.0, v.astype(np.float64), f, n, o, h); return o, h > 0
 def grow(im, h): i = distance_transform_edt(~h, return_distances=False, return_indices=True); return im[tuple(i)]
 def load(b): return np.asarray(Image.open(io.BytesIO(b)).convert('RGB'), np.float32) / 255

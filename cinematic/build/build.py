@@ -104,4 +104,4 @@ def build(a, tex=4096, hairs=1., out=None):
     os.makedirs(C + '/_tmp/lite', exist_ok=True); dst = out or f'{C}/models/{a}.glb'; o.write(dst); json.dump({b: b for b in order}, open(f'{C}/maps/{a}.json', 'w'), indent=1); print(f'  written {os.path.getsize(dst) / 1e6:.1f} MB, {len(order)} bones, {time.time() - t0:.0f} s')
 if __name__ == '__main__':
     lite = '--lite' in sys.argv
-    for x in [q for q in sys.argv[1:] if q[:2] != '--']: build(x, **(dict(tex=1024, hairs=.35, out=f'{C}/_tmp/lite/{x}.glb') if lite else {}))
+    for x in [q for q in sys.argv[1:] if q[:2] != '--']: build(x, **(dict(tex=2048 if x == 'goat' else 1024, hairs=.35, out=f'{C}/_tmp/lite/{x}.glb') if lite else {}))

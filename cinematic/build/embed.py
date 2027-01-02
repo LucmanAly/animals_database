@@ -48,6 +48,6 @@ def embed(a, path):
     while len(blob) % 4: blob.append(0)
     J['buffers'] = [dict(byteLength=len(blob))]; j = json.dumps(J, separators=(',', ':')).encode(); j += b' ' * (-len(j) % 4); open(path, 'wb').write(struct.pack('<III', 0x46546C67, 2, 28 + len(j) + len(blob)) + struct.pack('<II', len(j), 0x4E4F534A) + j + struct.pack('<II', len(blob), 0x004E4942) + bytes(blob)); print(a, len(J['animations']), 'animations', round(os.path.getsize(path) / 1e6, 1), 'MB')
 if __name__ == '__main__':
-    for a in [q for q in sys.argv[1:]] or ('lion', 'tiger', 'elephant', 'horse', 'fox'):
+    for a in [q for q in sys.argv[1:]] or ('lion', 'tiger', 'elephant', 'horse', 'fox', 'bear', 'zebra', 'sheep', 'cow', 'goat'):
         for p in (f'{C}/models/{a}.glb', f'{C}/_tmp/lite/{a}.glb'):
             if os.path.exists(p): embed(a, p)

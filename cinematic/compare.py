@@ -4,7 +4,7 @@ import numpy as np
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from shoot import Studio
 from scipy.ndimage import uniform_filter as uf
-CLOSE = dict(lion=(.5, [0, -.04, .2], .52), tiger=(.5, [0, -.04, .2], .5), elephant=(1.0, [0, -.08, .15], .85), horse=(.75, [0, -.08, .18], .56), fox=(.5, [0, -.01, .12], .6))
+CLOSE = dict(lion=(.5, [0, -.04, .2], .52), tiger=(.5, [0, -.04, .2], .5), elephant=(1.0, [0, -.08, .15], .85), horse=(.75, [0, -.08, .18], .56), fox=(.5, [0, -.01, .12], .6), bear=(.55, [0, -.06, .25], .55), zebra=(.85, [0, -.14, .16], .5), sheep=(.7, [0, -.02, .12], .48), cow=(.75, [0, -.08, .2], .52), goat=(.75, [0, .0, .10], .52))
 def ssim(a, b):
     a, b = [x.astype(float).mean(2) for x in (a, b)]; m, n = uf(a, 7), uf(b, 7); va, vb, c = uf(a * a, 7) - m * m, uf(b * b, 7) - n * n, uf(a * b, 7) - m * n; return ((2 * m * n + 6.5) * (2 * c + 58.5) / ((m * m + n * n + 6.5) * (va + vb + 58.5))).mean()
 def compare(s, a, A, B, out=None, W=1280, H=720):

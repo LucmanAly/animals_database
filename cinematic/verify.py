@@ -7,7 +7,7 @@ import numpy as np
 C = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(C); sys.path[:0] = [C + '/anim', C + '/build']
 from engine import euler, mv, vec
 from glb import Glb
-IDS = ('lion', 'tiger', 'elephant', 'horse', 'fox')
+IDS = ('lion', 'tiger', 'elephant', 'horse', 'fox', 'bear', 'zebra', 'sheep', 'cow', 'goat')
 class Body:
     def __init__(s, a, ver):
         g = Glb(f'{R}/test_models/{a}.glb' if ver == 'old' else f'{C}/models/{a}.glb'); m = json.load(open(f'{R}/maps/{a}{"_rig" if a == "elephant" else ""}.json' if ver == 'old' else f'{C}/maps/{a}.json')); nm = [n.get('name') for n in g.nodes]; s.j = g.j['skins'][0]['joints']; s.ib = g.acc(g.j['skins'][0]['inverseBindMatrices']).reshape(-1, 4, 4).transpose(0, 2, 1); s.w = g.world; s.par = g.parent; s.lib = {nm.index(b): l for l, b in m.items() if b in nm}; s.ix = {l: i for i, l in s.lib.items()}; s.high = g.world[s.ix['body']][1, 3]; s.g = g

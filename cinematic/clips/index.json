@@ -780,5 +780,894 @@
    "sleepy",
    "surprised"
   ]
+ },
+ "bear": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 1.34,
+    "loop": true,
+    "stride": 1.34
+   },
+   {
+    "name": "run",
+    "seconds": 0.6,
+    "loop": true,
+    "stride": 2.95
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 6.0,
+    "loop": true,
+    "what": "holds the food down and tears pieces off"
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 7.4,
+    "loop": false,
+    "what": "rises on its hind legs and looks over the ice"
+   },
+   {
+    "name": "amble",
+    "seconds": 0.8,
+    "loop": true,
+    "stride": 1.72,
+    "what": "the running walk of a bear: fast, but no moment in the air"
+   },
+   {
+    "name": "drink",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "get_up",
+    "seconds": 2.5,
+    "loop": false
+   },
+   {
+    "name": "lie_down",
+    "seconds": 2.9,
+    "loop": false,
+    "what": "lets itself down, forequarters first, with a sigh"
+   },
+   {
+    "name": "look",
+    "seconds": 5.4,
+    "loop": false,
+    "what": "hears something and looks"
+   },
+   {
+    "name": "play",
+    "seconds": 4.4,
+    "loop": false,
+    "what": "bows, bounces and bats with a paw"
+   },
+   {
+    "name": "pounce",
+    "seconds": 2.3,
+    "loop": false,
+    "travel": true,
+    "what": "jumps on something with both fore paws"
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "lies awake; cow, sheep and goat chew the cud"
+   },
+   {
+    "name": "roar",
+    "seconds": 3.8,
+    "loop": false,
+    "what": "huffs and roars"
+   },
+   {
+    "name": "shake",
+    "seconds": 3.0,
+    "loop": false,
+    "what": "shakes its coat from nose to tail"
+   },
+   {
+    "name": "sit",
+    "seconds": 6.0,
+    "loop": true,
+    "what": "sits like a big dog and looks around"
+   },
+   {
+    "name": "sit_down",
+    "seconds": 2.1,
+    "loop": false
+   },
+   {
+    "name": "smash",
+    "seconds": 3.4,
+    "loop": false,
+    "what": "rears and breaks the ice with both fore paws"
+   },
+   {
+    "name": "sniff",
+    "seconds": 4.6,
+    "loop": true,
+    "what": "lifts the nose and tests the wind"
+   },
+   {
+    "name": "stand_up",
+    "seconds": 1.9,
+    "loop": false
+   },
+   {
+    "name": "startle",
+    "seconds": 2.8,
+    "loop": false,
+    "what": "startles, then relaxes"
+   },
+   {
+    "name": "stretch",
+    "seconds": 5.4,
+    "loop": false,
+    "what": "long stretch and yawn"
+   },
+   {
+    "name": "swim",
+    "seconds": 1.5,
+    "loop": true,
+    "stride": 0.95,
+    "what": "paddles with the fore paws, hind legs trail as a rudder. water: height of the surface"
+   },
+   {
+    "name": "track",
+    "seconds": 4.0,
+    "loop": true,
+    "what": "follows a scent on the ground"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 3.1321,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 3.1321,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 2.93,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 2.8352,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
+ },
+ "zebra": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 1.04,
+    "loop": true,
+    "stride": 1.24
+   },
+   {
+    "name": "run",
+    "seconds": 0.44,
+    "loop": true,
+    "stride": 3.7
+   },
+   {
+    "name": "trot",
+    "seconds": 0.6,
+    "loop": true,
+    "stride": 2.1
+   },
+   {
+    "name": "canter",
+    "seconds": 0.56,
+    "loop": true,
+    "stride": 2.35
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 6.0,
+    "loop": true,
+    "what": "grazes, lifts the head to watch while chewing"
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 2.6,
+    "loop": false,
+    "what": "kicks out with both hind legs"
+   },
+   {
+    "name": "bark",
+    "seconds": 3.0,
+    "loop": false,
+    "what": "calls: a barking bray"
+   },
+   {
+    "name": "doze",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "sleeps on its feet, one hind leg resting"
+   },
+   {
+    "name": "drink",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "get_up",
+    "seconds": 2.3,
+    "loop": false,
+    "what": "fore legs first, then a push from behind"
+   },
+   {
+    "name": "jump",
+    "seconds": 2.0,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "lie_down",
+    "seconds": 3.1,
+    "loop": false
+   },
+   {
+    "name": "look",
+    "seconds": 4.6,
+    "loop": false,
+    "what": "hears something and looks"
+   },
+   {
+    "name": "nibble",
+    "seconds": 6.0,
+    "loop": true,
+    "what": "grooms a friend: nibbles along mane and withers"
+   },
+   {
+    "name": "rear",
+    "seconds": 4.0,
+    "loop": false,
+    "what": "rears and strikes"
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "lies awake; cow, sheep and goat chew the cud"
+   },
+   {
+    "name": "shake",
+    "seconds": 2.4,
+    "loop": false,
+    "what": "shakes its coat from nose to tail"
+   },
+   {
+    "name": "startle",
+    "seconds": 2.1,
+    "loop": false,
+    "what": "startles, then relaxes"
+   },
+   {
+    "name": "swish",
+    "seconds": 5.0,
+    "loop": true,
+    "what": "drives off flies: tail, ears, a stamp"
+   },
+   {
+    "name": "trot_stop",
+    "seconds": 2.08,
+    "loop": false,
+    "travel": true,
+    "what": "slows from a trot and stands"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 2.5317,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 2.5317,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 2.33,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 2.3012,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
+ },
+ "sheep": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 0.77,
+    "loop": true,
+    "stride": 1.14
+   },
+   {
+    "name": "run",
+    "seconds": 0.4,
+    "loop": true,
+    "stride": 2.55
+   },
+   {
+    "name": "trot",
+    "seconds": 0.46,
+    "loop": true,
+    "stride": 1.62
+   },
+   {
+    "name": "follow",
+    "seconds": 0.88,
+    "loop": true,
+    "stride": 0.98,
+    "what": "walks close behind another sheep, head low and swinging: the gait of a flock on the move"
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "grazes: pulls, chews, moves the head to the next tuft"
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 2.6,
+    "loop": false,
+    "what": "bleats"
+   },
+   {
+    "name": "chew",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "chews the cud standing, eyes half shut"
+   },
+   {
+    "name": "drink",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "get_up",
+    "seconds": 3.0,
+    "loop": false,
+    "what": "swings the head forward, hindquarters first, then off the knees"
+   },
+   {
+    "name": "head_shake",
+    "seconds": 1.7,
+    "loop": false,
+    "what": "shakes off a fly"
+   },
+   {
+    "name": "hop",
+    "seconds": 2.5,
+    "loop": false,
+    "what": "playful leaps on stiff legs"
+   },
+   {
+    "name": "huddle",
+    "seconds": 6.0,
+    "loop": true,
+    "what": "stands pressed against the flock and shuffles"
+   },
+   {
+    "name": "jump",
+    "seconds": 1.6,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "lie_down",
+    "seconds": 3.1,
+    "loop": false,
+    "what": "fore knees first, then the hindquarters"
+   },
+   {
+    "name": "look",
+    "seconds": 4.6,
+    "loop": false,
+    "what": "hears something and looks"
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "lies awake; cow, sheep and goat chew the cud"
+   },
+   {
+    "name": "shake",
+    "seconds": 1.9,
+    "loop": false,
+    "what": "shakes its coat from nose to tail"
+   },
+   {
+    "name": "stamp",
+    "seconds": 2.6,
+    "loop": false,
+    "what": "stamps a fore foot as a warning"
+   },
+   {
+    "name": "startle",
+    "seconds": 1.9,
+    "loop": false,
+    "what": "startles, then relaxes"
+   },
+   {
+    "name": "trot_stop",
+    "seconds": 1.723,
+    "loop": false,
+    "travel": true,
+    "what": "slows from a trot and stands"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 1.9912,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 1.9912,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 1.79,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 1.8206,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
+ },
+ "cow": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 1.34,
+    "loop": true,
+    "stride": 1.28
+   },
+   {
+    "name": "run",
+    "seconds": 0.62,
+    "loop": true,
+    "stride": 2.5,
+    "what": "the heavy canter of a cow with its tail up"
+   },
+   {
+    "name": "trot",
+    "seconds": 0.76,
+    "loop": true,
+    "stride": 1.72
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "grazes: pulls, chews, moves the head to the next tuft"
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 3.8,
+    "loop": false,
+    "what": "moos"
+   },
+   {
+    "name": "buck",
+    "seconds": 2.8,
+    "loop": false,
+    "what": "kicks up its heels for joy"
+   },
+   {
+    "name": "chew",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "chews the cud standing, eyes half shut"
+   },
+   {
+    "name": "drink",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "get_up",
+    "seconds": 4.6,
+    "loop": false,
+    "what": "swings the head forward, hindquarters first, then off the knees"
+   },
+   {
+    "name": "head_shake",
+    "seconds": 2.2,
+    "loop": false,
+    "what": "shakes off a fly"
+   },
+   {
+    "name": "jump",
+    "seconds": 2.2,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "lick",
+    "seconds": 6.4,
+    "loop": false,
+    "what": "turns and licks its flank"
+   },
+   {
+    "name": "lie_down",
+    "seconds": 4.8,
+    "loop": false,
+    "what": "fore knees first, then the hindquarters"
+   },
+   {
+    "name": "look",
+    "seconds": 6.0,
+    "loop": false,
+    "what": "hears something and looks"
+   },
+   {
+    "name": "nose_lick",
+    "seconds": 2.4,
+    "loop": false,
+    "what": "licks its own nose"
+   },
+   {
+    "name": "nuzzle",
+    "seconds": 5.0,
+    "loop": false,
+    "what": "stretches out and sniffs with a soft nose"
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "lies awake; cow, sheep and goat chew the cud"
+   },
+   {
+    "name": "shake",
+    "seconds": 2.8,
+    "loop": false,
+    "what": "shakes its coat from nose to tail"
+   },
+   {
+    "name": "startle",
+    "seconds": 2.6,
+    "loop": false,
+    "what": "startles, then relaxes"
+   },
+   {
+    "name": "swish",
+    "seconds": 6.0,
+    "loop": true,
+    "what": "drives off flies with tail and ears"
+   },
+   {
+    "name": "trot_stop",
+    "seconds": 2.488,
+    "loop": false,
+    "travel": true,
+    "what": "slows from a trot and stands"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 3.1321,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 3.1321,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 2.93,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 2.8352,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
+ },
+ "goat": {
+  "actions": [
+   {
+    "name": "walk",
+    "seconds": 0.8,
+    "loop": true,
+    "stride": 1.22
+   },
+   {
+    "name": "run",
+    "seconds": 0.38,
+    "loop": true,
+    "stride": 3.05
+   },
+   {
+    "name": "trot",
+    "seconds": 0.46,
+    "loop": true,
+    "stride": 1.85
+   },
+   {
+    "name": "climb",
+    "seconds": 0.98,
+    "loop": true,
+    "stride": 0.86,
+    "what": "climbs a steep slope: tilt the animal and the ground by slope (radians, nose up)"
+   },
+   {
+    "name": "idle",
+    "seconds": 7.0,
+    "loop": true
+   },
+   {
+    "name": "eat",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "grazes: pulls, chews, moves the head to the next tuft"
+   },
+   {
+    "name": "sleep",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "special",
+    "seconds": 3.2,
+    "loop": false,
+    "what": "holds its head on one side, then on the other"
+   },
+   {
+    "name": "balance",
+    "seconds": 5.0,
+    "loop": true,
+    "what": "stands with all four feet on one small spot"
+   },
+   {
+    "name": "beard_shake",
+    "seconds": 2.2,
+    "loop": false,
+    "what": "wags beard and chin"
+   },
+   {
+    "name": "bleat",
+    "seconds": 2.3,
+    "loop": false,
+    "what": "bleats, tongue showing"
+   },
+   {
+    "name": "browse",
+    "seconds": 7.0,
+    "loop": false,
+    "what": "stands on its hind legs and picks leaves"
+   },
+   {
+    "name": "butt",
+    "seconds": 2.9,
+    "loop": false,
+    "what": "rises and drops into a head butt"
+   },
+   {
+    "name": "chew",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "chews the cud standing, eyes half shut"
+   },
+   {
+    "name": "drink",
+    "seconds": 6.0,
+    "loop": true
+   },
+   {
+    "name": "get_up",
+    "seconds": 2.8,
+    "loop": false,
+    "what": "swings the head forward, hindquarters first, then off the knees"
+   },
+   {
+    "name": "head_shake",
+    "seconds": 1.6,
+    "loop": false,
+    "what": "shakes off a fly"
+   },
+   {
+    "name": "hop",
+    "seconds": 2.3,
+    "loop": false,
+    "what": "bounces sideways on springy legs"
+   },
+   {
+    "name": "jump",
+    "seconds": 1.7,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "lie_down",
+    "seconds": 3.0,
+    "loop": false,
+    "what": "fore knees first, then the hindquarters"
+   },
+   {
+    "name": "look",
+    "seconds": 4.4,
+    "loop": false,
+    "what": "hears something and looks"
+   },
+   {
+    "name": "perch",
+    "seconds": 5.2,
+    "loop": false,
+    "what": "puts its fore feet on a rock and looks out. ledge: height of the rock"
+   },
+   {
+    "name": "rest",
+    "seconds": 7.0,
+    "loop": true,
+    "what": "lies awake; cow, sheep and goat chew the cud"
+   },
+   {
+    "name": "shake",
+    "seconds": 1.9,
+    "loop": false,
+    "what": "shakes its coat from nose to tail"
+   },
+   {
+    "name": "startle",
+    "seconds": 1.9,
+    "loop": false,
+    "what": "startles, then relaxes"
+   },
+   {
+    "name": "trot_stop",
+    "seconds": 1.723,
+    "loop": false,
+    "travel": true,
+    "what": "slows from a trot and stands"
+   },
+   {
+    "name": "turn_l",
+    "seconds": 2.0513,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "turn_r",
+    "seconds": 2.0513,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_start",
+    "seconds": 1.85,
+    "loop": false,
+    "travel": true
+   },
+   {
+    "name": "walk_stop",
+    "seconds": 1.874,
+    "loop": false,
+    "travel": true
+   }
+  ],
+  "faces": [
+   "afraid",
+   "angry",
+   "blink",
+   "curious",
+   "happy",
+   "sad",
+   "sleepy",
+   "surprised"
+  ]
  }
 }
