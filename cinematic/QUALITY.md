@@ -21,7 +21,7 @@ The last column got **worse** in the lion, tiger, horse and fox runs and the ele
 - Skin tore at the belly and rump of the horse and behind the tiger's thighs. Cause: skin weights that changed abruptly.
 - Eyes were flat painted pictures. Mouths were open strips with holes, and loose teeth.
 - Runs had short steps. The cats' backs hardly bent and the shoulder blades did not move.
-- Elephant: 77 of 107 bones were not connected, among them those that keep the joints full, the eyelids and the ear folds.
+- Elephant: 76 of 107 bones were not connected, among them those that keep the joints full, the eyelids and the ear folds.
 - Fox: fur like roof shingles, a seam around the chest, the face of a wolf and a crooked tail.
 
 ## Three passes on each animal
