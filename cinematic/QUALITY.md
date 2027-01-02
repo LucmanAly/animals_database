@@ -62,7 +62,7 @@ The cause of the snap: the paw was set down farther away than the leg could reac
 | Goat | 4 → 7.5 | 4 → 8 | 4 → 7.5 | 2 → 6.5 |
 
 ## Weaknesses of group 2
-- **Polar bear**: with the mouth wide open a small dark nick shows at the corner. Single thick hairs stand out on forehead and neck close up. It walks like a grizzly: no gait measurements of polar bears were used.
+- **Polar bear**: with the mouth wide open a hairline crack shows behind the corner in close-up. Single thick hairs stand out on forehead and neck close up. It walks like a grizzly: no gait measurements of polar bears were used.
 - **Zebra**: lips and cheeks move little. Read its mood from the ears and neck.
 - **Sheep**: a fine seam in the sculpt's picture runs up from the corner of the mouth. The wool does not press flat when it lies.
 - **Cow**: the hooves creep 3.7% in the walk, more than the other four. The coat is a picture, not hair.
