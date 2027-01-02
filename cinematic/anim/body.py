@@ -47,13 +47,21 @@ class Move:
         sk = s.sk; D, P = sk.fk(s.R, s.v('move'), s.sh); s.miss = {}; s.info = {}
         for k in FEET:
             l = sk.leg[k]; fore = k[:5] == 'front'; hip = P[l['n'][0]]; u = sk.up[l['n'][0]]; fo = lambda a, d=0.: s.foot(k, a, d); girdle = D['withers' if fore and 'withers' in D else 'chest' if fore else 'body']; side = mv(girdle @ euler(np.stack([0 * fo('splay'), 0 * fo('splay'), fo('splay')], -1)), np.array([1., 0, 0]))
-            spec = dict(pos=fo('pos', np.zeros(3)) + np.outer(s.fix[k] if hasattr(s, 'fix') else 0 * s.t, [0, 1, 0]), roll=fo('roll'), pitch=fo('pitch'), yaw=fo('yaw'), lean=fo('lean'), fold=fo('fold') if fore else fo('bias'), past=fo('past'), air=fo('air', 0.), ratio=s.K[0].get(k, {}).get('ratio', .8)); W, m, inf = solve_leg(sk, k, hip, side, spec, s.loop); s.miss[k] = m; s.info[k] = inf; prev = D[u]
+            spec = dict(pos=fo('pos', np.zeros(3)) + np.outer(s.fix[k] if hasattr(s, 'fix') else 0 * s.t, [0, 1, 0]), roll=fo('roll'), pitch=fo('pitch'), yaw=fo('yaw'), lean=fo('lean'), fold=fo('fold') if fore else fo('bias'), past=fo('past'), air=fo('air', 0.), ratio=s.K[0].get(k, {}).get('ratio', .8)); 
+            if getattr(s, 'soften', 0):  # a foot that would have to reach farther than its leg is long comes down a little later, in one smooth curve, instead of hanging on a stretched leg
+                from scipy.ndimage import gaussian_filter1d as gf, maximum_filter1d as mf
+                j = (spec['pos'] * sk.high + l['r'][3]) - hip; d = np.linalg.norm(j, axis=1); ex = np.maximum(d - s.soften * l['full'], 0); ex = gf(mf(ex, 2 * int(s.fps * .035) + 1, mode='nearest'), s.fps * .022, mode='nearest'); spec['pos'] = spec['pos'] - (ex / d)[:, None] * j / sk.high
+            W, m, inf = solve_leg(sk, k, hip, side, spec, s.loop); s.miss[k] = m; s.info[k] = inf; prev = D[u]
             for b in l['n']: s.R[b] = np.swapaxes(prev, -1, -2) @ W[b]; prev = W[b]
             if not s.loop:  # single actions: no joint may snap while its foot is free
                 from scipy.ndimage import gaussian_filter1d as gf
                 free = gf((s.foot(k, 'plant', 1.) < .5).astype(float), s.fps * .03, mode='nearest')[:, None]
                 if free.max() > .01:
                     for b in l['n'][:3]: r = np.unwrap(vec(s.R[b]), axis=0); s.R[b] = turnvec(r + (gf(r, s.fps * .045, axis=0, mode='nearest') - r) * np.clip(free * 1.5, 0, 1))
+            if getattr(s, 'glide', 0):  # folding under a body that is going down: the joints turn gently, the exact spot of the hoof does not matter there
+                from scipy.ndimage import gaussian_filter1d as gf
+                w = gf(step(-s.v('move')[:, 1], .16, .34), s.fps * .05, mode='nearest')[:, None]
+                for b in l['n']: r = np.unwrap(vec(s.R[b]), axis=0); s.R[b] = turnvec(r + (gf(r, s.fps * s.glide, axis=0, mode='nearest') - r) * w)
             if s.loop and fo('air').any():  # in the air the joints glide: only slow harmonics are kept
                 a = np.array([float(q.get(k, {}).get('fly', q.get(k, {}).get('air', 0)) > .5) for q in s.K]); a = np.clip(smooth_loop(a, 10) * 1.3 - .10, 0, 1)[:, None]
                 for b in l['n'][:3]: r = vec(s.R[b]); s.R[b] = turnvec(r + (smooth_loop(r, 7) - r) * a * .9)

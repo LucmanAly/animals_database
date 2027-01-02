@@ -1,0 +1,1528 @@
+{
+ "elephant/run_root": {
+  "ahead": 1.42,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 1.14,
+  "blender_sink": 0.07,
+  "ok": true
+ },
+ "elephant/turn_l": {
+  "ahead": 0.0,
+  "turn": 45.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.002
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 0.86,
+  "blender_sink": 0.3,
+  "ok": true
+ },
+ "elephant/turn_r": {
+  "ahead": 0.0,
+  "turn": -45.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.002
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 1.11,
+  "blender_sink": 0.31,
+  "ok": true
+ },
+ "elephant/walk_root": {
+  "ahead": 0.98,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 2.18,
+  "blender_sink": 0.03,
+  "ok": true
+ },
+ "elephant/walk_start": {
+  "ahead": 1.47,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.13,
+  "blender_sink": 0.04,
+  "ok": true
+ },
+ "elephant/walk_stop": {
+  "ahead": 0.906,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.17,
+  "blender_sink": 0.12,
+  "ok": true
+ },
+ "fox/jump": {
+  "ahead": 2.2,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 6.47,
+  "blender_sink": 0.69,
+  "ok": true
+ },
+ "fox/pounce": {
+  "ahead": 1.9,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 8.43,
+  "blender_sink": 0.59,
+  "ok": true
+ },
+ "fox/run_root": {
+  "ahead": 3.55,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 1.3,
+  "blender_sink": 0.28,
+  "ok": true
+ },
+ "fox/stalk_root": {
+  "ahead": 1.0,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 4.82,
+  "blender_sink": 0.21,
+  "ok": true
+ },
+ "fox/trot_root": {
+  "ahead": 2.05,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 2.78,
+  "blender_sink": 0.21,
+  "ok": true
+ },
+ "fox/trot_stop": {
+  "ahead": 2.409,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 1.83,
+  "blender_sink": 0.57,
+  "ok": true
+ },
+ "fox/turn_l": {
+  "ahead": 0.0,
+  "turn": 90.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.53,
+  "blender_sink": 0.17,
+  "ok": true
+ },
+ "fox/turn_r": {
+  "ahead": 0.0,
+  "turn": -90.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 4.54,
+  "blender_sink": 0.11,
+  "ok": true
+ },
+ "fox/walk_root": {
+  "ahead": 1.3,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 3.83,
+  "blender_sink": 0.12,
+  "ok": true
+ },
+ "fox/walk_start": {
+  "ahead": 1.95,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 4.09,
+  "blender_sink": 0.16,
+  "ok": true
+ },
+ "fox/walk_stop": {
+  "ahead": 1.202,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 4.07,
+  "blender_sink": 0.35,
+  "ok": true
+ },
+ "horse/canter_root": {
+  "ahead": 2.25,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 1.4,
+  "blender_sink": 0.23,
+  "ok": true
+ },
+ "horse/jump": {
+  "ahead": 2.3,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 4.11,
+  "blender_sink": 0.85,
+  "ok": true
+ },
+ "horse/run_root": {
+  "ahead": 3.75,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 0.43,
+  "blender_sink": 0.37,
+  "ok": true
+ },
+ "horse/trot_root": {
+  "ahead": 2.15,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 0.69,
+  "blender_sink": 0.08,
+  "ok": true
+ },
+ "horse/trot_stop": {
+  "ahead": 2.526,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 0.93,
+  "blender_sink": 0.04,
+  "ok": true
+ },
+ "horse/turn_l": {
+  "ahead": 0.0,
+  "turn": 90.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 5.32,
+  "blender_sink": 0.06,
+  "ok": true
+ },
+ "horse/turn_r": {
+  "ahead": 0.0,
+  "turn": -90.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 5.31,
+  "blender_sink": 0.03,
+  "ok": true
+ },
+ "horse/walk_root": {
+  "ahead": 1.24,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 1.13,
+  "blender_sink": 0.09,
+  "ok": true
+ },
+ "horse/walk_start": {
+  "ahead": 1.86,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 1.86,
+  "blender_sink": 0.17,
+  "ok": true
+ },
+ "horse/walk_stop": {
+  "ahead": 1.147,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 1.42,
+  "blender_sink": 0.19,
+  "ok": true
+ },
+ "lion/jump": {
+  "ahead": 2.3,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.78,
+  "blender_sink": 0.56,
+  "ok": true
+ },
+ "lion/run_root": {
+  "ahead": 3.45,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 0.83,
+  "blender_sink": 0.59,
+  "ok": true
+ },
+ "lion/stalk_root": {
+  "ahead": 1.1,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 2.68,
+  "blender_sink": 0.12,
+  "ok": true
+ },
+ "lion/trot_root": {
+  "ahead": 1.95,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 0.77,
+  "blender_sink": 0.15,
+  "ok": true
+ },
+ "lion/trot_stop": {
+  "ahead": 2.291,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.28,
+  "blender_sink": 0.33,
+  "ok": true
+ },
+ "lion/turn_l": {
+  "ahead": 0.0,
+  "turn": 90.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.3,
+  "blender_sink": 0.14,
+  "ok": true
+ },
+ "lion/turn_r": {
+  "ahead": 0.0,
+  "turn": -90.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.93,
+  "blender_sink": 0.05,
+  "ok": true
+ },
+ "lion/walk_root": {
+  "ahead": 1.36,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 1.38,
+  "blender_sink": 0.06,
+  "ok": true
+ },
+ "lion/walk_start": {
+  "ahead": 2.04,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 1.81,
+  "blender_sink": 0.18,
+  "ok": true
+ },
+ "lion/walk_stop": {
+  "ahead": 1.258,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.05,
+  "blender_sink": 0.18,
+  "ok": true
+ },
+ "tiger/jump": {
+  "ahead": 2.5,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.36,
+  "blender_sink": 0.66,
+  "ok": true
+ },
+ "tiger/run_root": {
+  "ahead": 3.6,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 0.55,
+  "blender_sink": 0.59,
+  "ok": true
+ },
+ "tiger/stalk_root": {
+  "ahead": 1.16,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 1.67,
+  "blender_sink": 0.23,
+  "ok": true
+ },
+ "tiger/trot_root": {
+  "ahead": 2.0,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 0.92,
+  "blender_sink": 0.23,
+  "ok": true
+ },
+ "tiger/trot_stop": {
+  "ahead": 2.35,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 2.64,
+  "blender_sink": 0.45,
+  "ok": true
+ },
+ "tiger/turn_l": {
+  "ahead": 0.0,
+  "turn": 90.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 1.74,
+  "blender_sink": 0.15,
+  "ok": true
+ },
+ "tiger/turn_r": {
+  "ahead": 0.0,
+  "turn": -90.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.001
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 1.67,
+  "blender_sink": 0.07,
+  "ok": true
+ },
+ "tiger/walk_root": {
+  "ahead": 1.42,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": null,
+  "blender_slide": 0.96,
+  "blender_sink": 0.12,
+  "ok": true
+ },
+ "tiger/walk_start": {
+  "ahead": 2.13,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 1.36,
+  "blender_sink": 0.22,
+  "ok": true
+ },
+ "tiger/walk_stop": {
+  "ahead": 1.313,
+  "turn": 0.0,
+  "blender_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_end": {
+   "master": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "web": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lite": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "actor_end": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "blender_slide": 1.52,
+  "blender_sink": 0.21,
+  "ok": true
+ }
+}

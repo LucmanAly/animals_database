@@ -329,6 +329,17 @@
       "public_ok": true,
       "what": "long stretch and yawn"
      },
+     "trot_stop": {
+      "status": "draft",
+      "file": "cinematic/clips/lion/trot_stop.json",
+      "seconds": 2.233,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "slows from a trot and stands"
+     },
      "turn_l": {
       "status": "draft",
       "file": "cinematic/clips/lion/turn_l.json",
@@ -757,6 +768,17 @@
       "url": "https://github.com/LucmanAly/animals_database",
       "public_ok": true,
       "what": "startles, then relaxes"
+     },
+     "trot_stop": {
+      "status": "draft",
+      "file": "cinematic/clips/tiger/trot_stop.json",
+      "seconds": 2.182,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "slows from a trot and stands"
      },
      "turn_l": {
       "status": "draft",
@@ -1558,6 +1580,17 @@
       "public_ok": true,
       "what": "tosses the head and mane"
      },
+     "trot_stop": {
+      "status": "draft",
+      "file": "cinematic/clips/horse/trot_stop.json",
+      "seconds": 2.233,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "slows from a trot and stands"
+     },
      "turn_l": {
       "status": "draft",
       "file": "cinematic/clips/horse/turn_l.json",
@@ -2019,6 +2052,17 @@
       "url": "https://github.com/LucmanAly/animals_database",
       "public_ok": true,
       "what": "startles, then relaxes"
+     },
+     "trot_stop": {
+      "status": "draft",
+      "file": "cinematic/clips/fox/trot_stop.json",
+      "seconds": 1.621,
+      "loop": false,
+      "source": "made for this database (cinematic/anim)",
+      "license": "own work, no outside source",
+      "url": "https://github.com/LucmanAly/animals_database",
+      "public_ok": true,
+      "what": "slows from a trot and stands"
      },
      "turn_l": {
       "status": "draft",

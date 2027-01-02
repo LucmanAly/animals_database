@@ -117,6 +117,13 @@
     "what": "long stretch and yawn"
    },
    {
+    "name": "trot_stop",
+    "seconds": 2.233,
+    "loop": false,
+    "travel": true,
+    "what": "slows from a trot and stands"
+   },
+   {
     "name": "turn_l",
     "seconds": 3.1722,
     "loop": false,
@@ -268,6 +275,13 @@
     "seconds": 2.4,
     "loop": false,
     "what": "startles, then relaxes"
+   },
+   {
+    "name": "trot_stop",
+    "seconds": 2.182,
+    "loop": false,
+    "travel": true,
+    "what": "slows from a trot and stands"
    },
    {
     "name": "turn_l",
@@ -546,6 +560,13 @@
     "what": "tosses the head and mane"
    },
    {
+    "name": "trot_stop",
+    "seconds": 2.233,
+    "loop": false,
+    "travel": true,
+    "what": "slows from a trot and stands"
+   },
+   {
     "name": "turn_l",
     "seconds": 2.6117,
     "loop": false,
@@ -716,6 +737,13 @@
     "seconds": 1.9,
     "loop": false,
     "what": "startles, then relaxes"
+   },
+   {
+    "name": "trot_stop",
+    "seconds": 1.621,
+    "loop": false,
+    "travel": true,
+    "what": "slows from a trot and stands"
    },
    {
     "name": "turn_l",

@@ -3,13 +3,14 @@ import sys
 from gaits import *
 W = lambda u, n=1, off=0.: math.sin(TAU * (n * u - off))
 LAT = lambda lag: dict(back_l=0., front_l=lag, back_r=.5, front_r=.5 + lag)   # lateral sequence walk: hind foot, then the fore foot of the same side
-CLIPS = {}
+CLIPS = {}; PAR = {}
 def clip(a, name, **extra):
     def deco(f): CLIPS[a, name] = (f, extra); return f
     return deco
-def put(a, name, sec, stride, legs, duty, lift, centre, width, style, **extra): CLIPS[a, name] = (lambda sk: (sec, gait(sk, sec, stride, legs, duty, lift, centre, width, style)), dict(stride=stride, **extra))
+def put(a, name, sec, stride, legs, duty, lift, centre, width, style, **extra):
+    PAR[a, name] = dict(sec=sec, stride=stride, legs=legs, duty=duty, lift=lift, centre=centre, width=width); CLIPS[a, name] = (lambda sk: (sec, (fitted if style.get('fit') else gait)(sk, sec, stride, legs, duty, lift, centre, width, style)), dict(stride=stride, **extra))
 fb = lambda f, b: dict(front=f, back=b)
-cat = dict(heel=fb(.75, .85), off=.30, curl=fb(.95, .55), fold=fb(1.25, .25), give=fb(.10, .10), bob=.55, hip_yaw=.24, sh_yaw=.20, hip_roll=.055, sh_roll=.06, sway=.022, low=-.005, neck=.18, head=-.10, nod=.02, rise=.050, scap=.72, ratio=.75, hock=fb(0., -.12), push=fb(-.05, -.42))
+cat = dict(fit=1, soft=1, heel=fb(.75, .85), off=.30, curl=fb(.95, .55), fold=fb(1.25, .25), give=fb(.10, .10), bob=.55, hip_yaw=.24, sh_yaw=.20, hip_roll=.055, sh_roll=.06, sway=.022, low=-.005, neck=.18, head=-.10, nod=.02, rise=.050, scap=.72, ratio=.75, hock=fb(0., -.12), push=fb(-.05, -.42))
 put('lion', 'walk', 1.36, 1.36, LAT(.23), fb(.66, .66), fb(.085, .07), fb(-.07, .0), fb(.045, .035), {**cat, 'extra': lambda u: dict(tail_base=[.10, .10 * W(u, 1, .1), 0], tail_curl=[.10, .16 * W(u, 1, .3), 0], lid=.12)})
 put('tiger', 'walk', 1.45, 1.42, LAT(.22), fb(.67, .66), fb(.075, .06), fb(-.06, .0), fb(.05, .04), {**cat, 'low': -.040, 'hock': fb(0., -.34), 'neck': .34, 'head': -.26, 'rise': .075, 'scap': .78, 'sh_yaw': .24, 'hip_roll': .07, 'sh_roll': .08, 'sway': .028, 'extra': lambda u: dict(tail_base=[.16, .12 * W(u, 1, .1), 0], tail_curl=[.16, .22 * W(u, 1, .3), 0], lid=.15)})
 put('fox', 'walk', .80, 1.30, LAT(.22), fb(.62, .62), fb(.095, .08), fb(-.05, .05), fb(.11, .11), {**cat, 'low': .0, 'hock': fb(0., -.28), 'neck': .22, 'head': -.14, 'rise': .03, 'scap': .5, 'hip_roll': .05, 'sh_roll': .045, 'sway': .02, 'bob': .6, 'extra': lambda u: dict(tail_base=[.12, .07 * W(u, 1, .1), 0], tail_curl=[.05, .10 * W(u, 1, .3), 0])})
