@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>studio</title>
+<script type="importmap">{"imports":{"three":"../lib/three/three.module.min.js","three/addons/":"../lib/three/addons/"}}</script>
+<body style="margin:0;background:#222"><canvas id="c"></canvas>
+<script type="module">
+// Fixed review studio used by shoot.py and film.py: same light, lens and scale for every model that is put in front of it.
+import * as T from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'; import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { bind, play } from '../play.js'; import { studioLight } from './light.js';
+const out = document.getElementById('c'), x = out.getContext('2d'), g = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }), L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder);
+const scene = new T.Scene(), light = studioLight(T, g, scene), cam = new T.PerspectiveCamera(24, 1, .02, 400), M = {}, C = {};
+g.outputColorSpace = T.SRGBColorSpace;
+window.load = async (key, model, map) => { const gl = await L.loadAsync('../' + model), m = gl.scene; m.updateMatrixWorld(true); m.traverse(o => { o.frustumCulled = false; if (o.isMesh) { o.castShadow = o.receiveShadow = true; if (o.material.map) o.material.map.anisotropy = 4; } });
+  const rig = bind(T, m, await (await fetch('../' + map)).json()), box = new T.Box3().setFromObject(m), s = box.getSize(new T.Vector3()), c = box.getCenter(new T.Vector3()); m.visible = false; scene.add(m);
+  M[key] = { m, rig, high: rig.high, h: s.y, len: Math.max(s.z, s.y * 1.1), c }; return { high: rig.high, h: s.y, len: s.z }; };
+window.clip = async (key, file) => { C[key] = typeof file === 'string' ? await (await fetch('../' + file)).json() : file; return { seconds: C[key].seconds, stride: C[key].stride || 0, loop: C[key].loop }; };
+const AZ = { side: 1.5708, side2: -1.5708, front: 0, rear: 3.1416, tq: .95, tq2: -.95, rq: 2.3, face: .0, face3: .7, face4: 1.25, top: 1.5708 };
+window.draw = (cells, W, H, cols, bg) => { const rows = Math.ceil(cells.length / cols); out.width = W * cols; out.height = H * rows; g.setSize(W, H); cam.aspect = W / H;
+  cells.forEach((e, i) => { const a = M[e.model]; for (const k in M) M[k].m.visible = k === e.model;
+    a.rig.reset?.(); const q = e.clip ? C[e.clip] : { seconds: 1, loop: true, bones: {} }; if (!e.clip) for (const k in a.rig.bones) { const r = a.rig.bones[k]; r.b.quaternion.copy(r.rest); r.b.position.copy(r.at); r.b.scale.set(1, 1, 1); } else play(a.rig, q, e.t || 0);
+    if (e.face) window.face?.(a, e.face);
+    a.m.updateMatrixWorld(true); const go = q.stride ? q.stride * a.high * (e.t || 0) / q.seconds : 0; light.ground(go, a.len, e.plain);
+    const face = /face|eye|mouth/.test(e.view) || e.on, az = e.az ?? AZ[e.view] ?? 1, ph = e.ph ?? (e.view === 'top' ? 1.35 : face ? .05 : .1), look = new T.Vector3(a.c.x, a.h * (e.cy ?? .47), a.c.z + (e.cz || 0) * a.len); let R = a.len * 1.5 * (e.zoom || 1); R *= Math.max(1, 1.45 / cam.aspect);
+    if (face) { const b = a.rig.bones[e.on || 'head'].b; b.getWorldPosition(look); const f = new T.Vector3(...(e.off || [0, 0, .1])).multiplyScalar(a.high); look.add(f); R = a.high * 1.35 * (e.zoom || 1); }
+    cam.position.set(look.x + R * 1.55 * Math.sin(az) * Math.cos(ph), look.y + R * 1.55 * Math.sin(ph), look.z + R * 1.55 * Math.cos(az) * Math.cos(ph)); cam.lookAt(look); cam.updateProjectionMatrix(); light.aim(a.len, look);
+    g.render(scene, cam); x.drawImage(g.domElement, (i % cols) * W, Math.floor(i / cols) * H, W, H);
+    if (e.label) { x.font = `600 ${Math.round(H * .055)}px system-ui,sans-serif`; x.fillStyle = '#17242c'; x.fillText(e.label, (i % cols) * W + 10, Math.floor(i / cols) * H + H * .075); } }); };
+window.pic = (type = 'image/jpeg', q = .9) => out.toDataURL(type, q); window.M = M; window.T = T; document.title = 'ready';
+</script>

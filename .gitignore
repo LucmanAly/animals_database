@@ -1,2 +1,6 @@
 __pycache__/
 rigging/work/
+
+__pycache__/
+*.nbi
+*.nbc
