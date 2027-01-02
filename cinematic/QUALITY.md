@@ -33,6 +33,8 @@ The last column got **worse** in the lion, tiger, horse and fox runs and the ele
 | Horse | new rig, hanging tail, strands | hair over the eyes, teeth showing, lumpy tail root | hind hooves pass outside the fore hooves, smoother landing |
 | Fox | new face, straight tail, fur | dark crest, lumpy body | sleeping pose with a twisted head made again |
 
+A last pass on all but the elephant: the skin around the eyes and lips drifted off the eyeballs when the head turned and left a white gap. It now belongs to the skull alone. The dark colour on the fox's and tiger's eyelids was extended too.
+
 ## Assessment, 0 to 10 (my judgement)
 | | Look | Walk and run | Other actions | Face |
 |---|---|---|---|---|

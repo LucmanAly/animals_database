@@ -33,3 +33,5 @@ Steady gaits start when the left hind foot lands (horse canter and gallop: the r
 ## What is where
 `build/` models (`species.py` has the numbers of each animal) · `anim/` movement (`engine.py` joints and springs, `gaits.py` walks and runs, `locomotion.py` and `runs.py` their numbers, `poses.py`, `plan.py` steps in the world, `actions.py` all other actions and faces) · `verify.py` measures clips on the real skin · `shoot.py`, `film.py`, `studio.html` pictures and film · `report.json` all measurements · `RESEARCH.md` sources · `QUALITY.md` assessment and weaknesses.
 Python packages: numpy, scipy, numba, pillow, trimesh, rtree, embreex, playwright.
+
+`before_after.mp4` is the before-and-after film, 171 s, made by `film.py`. It is joined from two renders and compressed further.
