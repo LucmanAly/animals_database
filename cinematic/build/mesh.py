@@ -71,7 +71,7 @@ class Eye:
         w = np.array([s.e['b'][0] - s.e['a'][0], s.e['top'] - s.e['bot']], float); th = {}
         U = np.linspace(0, 1, 17); V = np.linspace(0, 1, 11); up = almond(s.e, U * .5); lo = almond(s.e, 1 - U * .5); low = lo.copy(); low[:, 1] += .16 * w[1] * np.sin(np.pi * U)
         for nm, A, B, color in (('lid_', up + [0, .55 * w[1]], low - [0, .05 * w[1]], c['lid'][0]), ('lidlow_', lo - [0, .55 * w[1]], low, c['lid'][1])):
-            A = A.copy(); A[:, 0] = mid[0] + (A[:, 0] - mid[0]) * 1.12; B = B.copy(); B[:, 0] = mid[0] + (B[:, 0] - mid[0]) * 1.10; G = np.stack([s.ball(A + (B - A) * k, 1.06 if nm == 'lid_' else 1.045) for k in V]); G[-1] += s.o * .0012; C = np.tile(np.array(color), (11, 17, 1)); C *= (1 - .88 * step(V, .80, .93))[:, None, None]
+            A = A.copy(); A[:, 0] = mid[0] + (A[:, 0] - mid[0]) * 1.12; B = B.copy(); B[:, 0] = mid[0] + (B[:, 0] - mid[0]) * 1.10; G = np.stack([s.ball(A + (B - A) * k, 1.06 if nm == 'lid_' else 1.045) for k in V]); G[-1] += s.o * .0012; C = np.tile(np.array(color), (11, 17, 1)); d0, d1 = c['eye'].get('dark', (.80, .93)); C *= (1 - .88 * step(V, d0, d1))[:, None, None]
             ang = lambda y: np.arcsin(np.clip((y * .001 - (s.mid - s.base) @ s.up) / (s.R * 1.055), -1, 1)); m = 8; th[nm] = (ang(up[m, 1] - c['eye'].get('droop', .14) * w[1]) - ang(B[m, 1])) if nm == 'lid_' else -(ang(B[m, 1]) - ang(lo[m, 1]) + .12)
             T = rot(s.r * s.k, -th[nm]); P.grid((G - s.mid) @ T.T + s.mid, C, nm + side, flip=(s.k > 0) == (nm == 'lid_'))
         return {nm + side: (s.r * s.k, th[nm]) for nm in th}

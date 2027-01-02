@@ -27,6 +27,8 @@ def build(a, tex=4096, hairs=1., out=None):
     for e in eyes.values():  # the painted eyes go, real ones come
         x, y = e.sy(v); dep = (v - e.base) @ e.o; near = (np.abs(x - 10) < 60) & (np.abs(y) < 40) & (dep > -.045) & (dep < .03) & ((n @ e.o) > -.3); v, f, (n, uv, jaw, W) = mesh.cut(v, f, [n, uv, jaw, W], np.where(near, e.inside(v), -1.), np.ones(len(v), bool) if 0 else near)
     n = unit(n); names = list(names); hd = names.index('head')
+    # skin around the eyes and lips belongs to the skull alone: otherwise it drifts off the eyeballs and the mouth when the head turns
+    lip = np.array([0, mo['pts'][1][1], (mo['pts'][0][0] + mo['pts'][-1][0]) / 2]); hold = np.maximum.reduce([1 - step(np.linalg.norm(v - e.mid, axis=1), 1.9 * e.R, 3.8 * e.R) for e in eyes.values()] + [1 - step(np.linalg.norm((v - lip) * [1, 1.1, .8], axis=1), .105 * sz, .19 * sz)])[:, None]; W = W * (1 - hold); W[:, hd] += hold[:, 0]
     # face and breath: bones that slide
     def soft(b, parent, at, w, take=None):
         J[b] = (parent, np.array(at, float)); i = [names.index(x) for x in (take or names)]; m = np.clip(w, 0, 1)[:, None] * W[:, i].sum(1, keepdims=True); return b, m, i
