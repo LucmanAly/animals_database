@@ -107,9 +107,9 @@ def _(sk, t, T):
 @act('bear', 'special', 7.4, what='rises on its hind legs and looks over the ice')
 def _(sk, t, T):
     k = c01(t, (0, 0), (.5, 0), (2.0, 1), (5.2, 1), (6.7, 0), (T, 0)); cr = hop(t, .05, 1.0, 1) + .6 * hop(t, 6.2, 7.2, 1); s = math.sin(2.1 * t) * k; L = c01(t, (0, 0), (2.4, 0), (3.1, .5), (3.9, .5), (4.5, -.45), (5.1, -.2), (6.0, 0), (T, 0)); p = raised(sk, plus(pose(sk, 'stand'), dict(move=[0, -.05 * cr, -.04 * cr], bend=[.05 * cr, 0, 0])), 1.22, k, hipz=-.02, hipy=-.05, bend=-.10, neck=.34, head=-.22, fwd=.22, down=.84, fold=.55, w=(.03 * s, -.03 * s)); return plus(p, dict(body=[.02 * s, 0, .02 * s], neck=[0, .5 * L, 0], head=[-.05 * k, .5 * L, 0], look_y=.5 * L, nose=.7 * k * max(0, math.sin(15 * t)), breath=math.sin(3 * t) * k, brow=.4 * k, lid=pulse(t, 1.2, 3.5, 6.0), ear_p=.12 * k))
-@act('bear', 'swim', 1.5, True, stride=.95, water=.70, what='paddles with the fore paws, hind legs trail as a rudder. water: height of the surface')
+@act('bear', 'swim', 1.5, True, stride=.95, water=.74, what='paddles with the fore paws, hind legs trail as a rudder. water: height of the surface')
 def _(sk, t, T):
-    u = t / T; p = dict(move=[.012 * W(u, 1), -.28 + .012 * W(u, 2, .1), 0], body=[.02 + .015 * W(u, 2), .03 * W(u, 1), .06 * W(u, 1, .05)], bend=[-.04, .04 * W(u, 1, .1), -.03 * W(u, 1)], neck=[-.20 + .02 * W(u, 2), -.05 * W(u, 1), 0], head=[.14, -.05 * W(u, 1), -.05 * W(u, 1)], breath=W(u, 1), lid=.10 + pulse(t, .7), nose=.5, ear_p=-.15, smile=.1)
+    u = t / T; p = dict(move=[.012 * W(u, 1), -.28 + .012 * W(u, 2, .1), 0], body=[.02 + .015 * W(u, 2), .03 * W(u, 1), .06 * W(u, 1, .05)], bend=[-.04, .04 * W(u, 1, .1), -.03 * W(u, 1)], neck=[-.40 + .02 * W(u, 2), -.05 * W(u, 1), 0], head=[.26, -.05 * W(u, 1), -.05 * W(u, 1)], breath=W(u, 1), lid=.10 + pulse(t, .7), nose=.5, ear_p=-.15, smile=.1)
     for s, g, o in (('l', 1, 0.), ('r', -1, .5)):
         v = (u + o) % 1; c, d = math.cos(TAU * v), math.sin(TAU * v); p['front_' + s] = dict(pos=[.02 * g, .33 + .16 * d, .16 + .38 * c], fold=.55 + .75 * (.5 + .5 * d) ** 2, pitch=.45 + .55 * d, roll=0., air=1., plant=0., yaw=-.2 * g, rise=.03 * d); e, h = math.cos(TAU * v + .6), math.sin(TAU * v + .6); p['back_' + s] = dict(pos=[.06 * g, .33 + .05 * h, -.34 + .10 * e], bias=.25, pitch=1.1 + .2 * h, air=1., plant=0., yaw=.15 * g)
     return p
